@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bugathon Scoring Sheet</title>
+<style>
+  @page { size: A4; margin: 20mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 11px; color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 24px; font-weight: 700; margin-bottom: 4px; }
+  h2 { font-size: 14px; font-weight: 600; margin: 20px 0 6px; border-bottom: 2px solid #111; padding-bottom: 3px; }
+  h3 { font-size: 12px; font-weight: 600; margin: 14px 0 4px; color: #333; }
+  .subtitle { font-size: 13px; color: #555; margin-bottom: 18px; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 14px; }
+  th, td { border: 1px solid #bbb; padding: 6px 10px; text-align: left; }
+  th { background: #f0f0f0; font-weight: 600; font-size: 10px; text-transform: uppercase; letter-spacing: 0.3px; }
+  td { font-size: 11px; }
+  .pts { font-weight: 700; color: #1a6b3c; }
+  .empty-cell { min-width: 50px; height: 24px; }
+  .section-hard th { background: #fee2e2; }
+  .section-medium th { background: #fef3c7; }
+  .section-easy th { background: #d1fae5; }
+  .section-present th { background: #dbeafe; }
+  .page-break { page-break-before: always; }
+  .date-field { font-size: 13px; border-bottom: 1px solid #999; min-width: 200px; display: inline-block; }
+  .note { font-size: 10.5px; color: #555; font-style: italic; margin: 4px 0 10px; }
+  .grand-total th { background: #111; color: #fff; }
+  .grand-total td { font-weight: 700; font-size: 14px; }
+  .how-to { background: #f8f9fa; border: 1px solid #ddd; padding: 10px 14px; margin: 8px 0 14px; border-radius: 6px; font-size: 11px; }
+  .how-to strong { color: #111; }
+</style>
+</head>
+<body>
+
+<h1>ARECHS Bugathon -- Scoring Sheet</h1>
+<div class="subtitle">Date: <span class="date-field">&nbsp;</span></div>
+
+<div class="how-to">
+  <strong>How this works:</strong> Teams have 2 hours to find and fix bugs in a software system.
+  There are 13 hidden bugs total. For each bug they find, they must show you:
+  (1) a screenshot of the bug happening, (2) steps to make it happen again,
+  (3) where in the code the problem is, (4) how they fixed it, and (5) a screenshot proving it works after the fix.
+  <strong>If any of these 5 parts are missing, that bug scores 0.</strong>
+  After 2 hours, each team presents their findings for 15 minutes.
+</div>
+
+<h2>Teams</h2>
+<table>
+  <tr><th style="width:80px">Team</th><th>Members</th></tr>
+  <tr><td>Team 1</td><td class="empty-cell"></td></tr>
+  <tr><td>Team 2</td><td class="empty-cell"></td></tr>
+  <tr><td>Team 3</td><td class="empty-cell"></td></tr>
+  <tr><td>Team 4</td><td class="empty-cell"></td></tr>
+</table>
+
+<h2>Bug Tracker</h2>
+<p class="note">Put a checkmark when a team submits a COMPLETE report for that bug. First team to find each bug gets +1 bonus point.</p>
+
+<h3>Hard Bugs <span class="pts">(5 points each)</span></h3>
+<p class="note">These are the toughest. Teams need to actually run the system and test different user accounts to find these.</p>
+<table class="section-hard">
+  <tr><th style="width:35px">ID</th><th>What the bug looks like to the team</th><th style="width:45px">T1</th><th style="width:45px">T2</th><th style="width:45px">T3</th><th style="width:45px">T4</th><th style="width:45px">1st?</th></tr>
+  <tr>
+    <td><strong>H1</strong></td>
+    <td><strong>Approval workflow is stuck.</strong> When someone creates a purchase request and submits it, the approver never sees it in their pending list. It's stuck forever and nobody can approve it.</td>
+    <td></td><td></td><td></td><td></td><td></td>
+  </tr>
+  <tr>
+    <td><strong>H2</strong></td>
+    <td><strong>One user can't do anything.</strong> When you login as "neha@rmc.in" (a procurement executive), every single action gives a "Forbidden" error. She can't create, view, or do anything. Other users work fine.</td>
+    <td></td><td></td><td></td><td></td><td></td>
+  </tr>
+  <tr>
+    <td><strong>H3</strong></td>
+    <td><strong>Regular users see less data than they should.</strong> When the admin logs in and views customer contacts, they see contacts from two companies (RMCPL + SCPL). But when a regular manager logs in, they only see one company's contacts. The business rule says both should see the same combined list.</td>
+    <td></td><td></td><td></td><td></td><td></td>
+  </tr>
+</table>
+
+<h3>Medium Bugs <span class="pts">(3 points each)</span></h3>
+<p class="note">Teams will likely hit the first two during setup. The rest require clicking through the app or testing workflows.</p>
+<table class="section-medium">
+  <tr><th style="width:35px">ID</th><th>What the bug looks like to the team</th><th style="width:45px">T1</th><th style="width:45px">T2</th><th style="width:45px">T3</th><th style="width:45px">T4</th><th style="width:45px">1st?</th></tr>
+  <tr>
+    <td><strong>M3</strong></td>
+    <td><strong>Status colors are backwards.</strong> On the procurement indents page, approved items show in RED and rejected items show in GREEN. Colors are swapped.</td>
+    <td></td><td></td><td></td><td></td><td></td>
+  </tr>
+  <tr>
+    <td><strong>M4</strong></td>
+    <td><strong>Dashboard is blank.</strong> When you first login and land on the home dashboard, all the numbers and pending items sections are empty. No error message shown.</td>
+    <td></td><td></td><td></td><td></td><td></td>
+  </tr>
+  <tr>
+    <td><strong>M5</strong></td>
+    <td><strong>Server crashes when approving invalid items.</strong> If you try to approve something that doesn't exist (bad ID), the server crashes with a 500 error instead of showing a helpful message.</td>
+    <td></td><td></td><td></td><td></td><td></td>
+  </tr>
+  <tr>
+    <td><strong>M6</strong></td>
+    <td><strong>Purchase orders page crashes.</strong> When you open the Purchase Orders list, the page either crashes completely or shows purchase orders with missing item details.</td>
+    <td></td><td></td><td></td><td></td><td></td>
+  </tr>
+</table>
+
+<h3>Easy Bugs <span class="pts">(1 point each)</span></h3>
+<p class="note">These are code-level issues found by searching the code. Teams using AI tools will find these quickly.</p>
+<table class="section-easy">
+  <tr><th style="width:35px">ID</th><th>What the bug is (simplified)</th><th style="width:45px">T1</th><th style="width:45px">T2</th><th style="width:45px">T3</th><th style="width:45px">T4</th></tr>
+  <tr><td><strong>E1</strong></td><td>Timestamps stored incorrectly in quality module (missing timezone info)</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td><strong>E2</strong></td><td>Timestamps stored incorrectly in admin module (same issue, different file)</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td><strong>E3</strong></td><td>System accepts impossible time values like "99:99" without any error</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td><strong>E4</strong></td><td>A "timeout" safety feature exists in the code but is never actually turned on</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td><strong>E5</strong></td><td>Changing a filter on page 2 of any list doesn't take you back to page 1</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td><strong>E6</strong></td><td>When the vendor list fails to load, users see a blank page with no error message</td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+<h2>Hints Given <span style="font-weight:400;font-size:11px">(-1 point per hint)</span></h2>
+<p class="note">Teams can ask for a hint on any bug. Each hint costs 1 point. See the Answer Key for the exact hint text to read aloud.</p>
+<table>
+  <tr><th style="width:70px">Team</th><th style="width:50px">Bug ID</th><th>Time</th></tr>
+  <tr><td></td><td></td><td class="empty-cell"></td></tr>
+  <tr><td></td><td></td><td class="empty-cell"></td></tr>
+  <tr><td></td><td></td><td class="empty-cell"></td></tr>
+  <tr><td></td><td></td><td class="empty-cell"></td></tr>
+  <tr><td></td><td></td><td class="empty-cell"></td></tr>
+  <tr><td></td><td></td><td class="empty-cell"></td></tr>
+  <tr><td></td><td></td><td class="empty-cell"></td></tr>
+  <tr><td></td><td></td><td class="empty-cell"></td></tr>
+</table>
+
+<div class="page-break"></div>
+
+<h1>Final Scores</h1>
+
+<h2>Bug Finding (2 hours)</h2>
+<table>
+  <tr>
+    <th>Team</th>
+    <th>Easy<br>(/6 pts)</th>
+    <th>Medium<br>(/12 pts)</th>
+    <th>Hard<br>(/15 pts)</th>
+    <th>First-Find<br>Bonus</th>
+    <th>Hints<br>Penalty</th>
+    <th>Bug Total<br>(/33)</th>
+  </tr>
+  <tr><td>Team 1</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Team 2</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Team 3</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Team 4</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+<h2>Presentations (1 hour -- 15 min each team)</h2>
+<p class="note">Score each category from 1 (poor) to 10 (excellent)</p>
+<table class="section-present">
+  <tr>
+    <th>What to evaluate</th>
+    <th style="width:55px">T1</th>
+    <th style="width:55px">T2</th>
+    <th style="width:55px">T3</th>
+    <th style="width:55px">T4</th>
+  </tr>
+  <tr><td><strong>Approach:</strong> Did they have a clear strategy? Did they divide work smartly?</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td><strong>Debugging skill:</strong> Did they use the right tools? Did they investigate root causes, not just symptoms?</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td><strong>Speed:</strong> How efficiently did they work? Did they waste time or move fast?</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td><strong>Communication:</strong> Can they explain what they found clearly to a non-technical audience?</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td><strong>Teamwork:</strong> Did everyone contribute? Did they coordinate well?</td><td></td><td></td><td></td><td></td></tr>
+  <tr style="font-weight:700"><td>Presentation Total (/50)</td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+<h2>Grand Total</h2>
+<table class="grand-total">
+  <tr>
+    <th>Team</th>
+    <th>Bug Score (/33)</th>
+    <th>Presentation (/50)</th>
+    <th>Grand Total (/83)</th>
+    <th>Rank</th>
+  </tr>
+  <tr><td>Team 1</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Team 2</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Team 3</td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Team 4</td><td></td><td></td><td></td><td></td></tr>
+</table>
+
+<br>
+<p class="note">Tiebreaker: Team that submitted their last complete bug report earliest wins.</p>
+
+</body>
+</html>

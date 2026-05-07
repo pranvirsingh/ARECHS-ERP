@@ -1,0 +1,2298 @@
+{
+  "description": "US distributors \u2014 search for sales/BD people",
+  "title_keywords": [
+    "account",
+    "sales",
+    "business development",
+    "distribution",
+    "territory",
+    "commercial",
+    "channel"
+  ],
+  "companies": [
+    {
+      "name": "Abelei Flavors",
+      "domain": "abeleiflavors.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Aceto",
+      "domain": "aceto.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Aceto / Actylis",
+      "domain": "actylis.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Acme-Hardesty",
+      "domain": "acme-hardesty.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Advanced Biotech",
+      "domain": "adv-bio.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Agan Aroma & Fine Chemicals",
+      "domain": "aganaroma.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Agilex Fragrances",
+      "domain": "agilexfragrances.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "AK Scientific",
+      "domain": "aksci.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Alfa Aesar",
+      "domain": "alfa.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Allan Chemical",
+      "domain": "allanchem.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Alzo International",
+      "domain": "alzointernational.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "American International Chemical",
+      "domain": "lbbspecialties.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "American International Ingredients",
+      "domain": "americaninternationalingredients.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Americhem Sales",
+      "domain": "americheminc.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Ampac Fine Chemicals",
+      "domain": "skbiotek.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Aphena Pharma Solutions - Tennessee",
+      "domain": "aphenapharma.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Applechem",
+      "domain": "applechem.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Arxada",
+      "domain": "arxada.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Ascend Performance Materials",
+      "domain": "ascendmaterials.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Ashland Specialty Ingredients",
+      "domain": "ashland.com",
+      "verticals": [
+        "hpc",
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "A-S Medication Solutions",
+      "domain": "a-smeds.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": "http://www.linkedin.com/company/a-s-medication-solutions"
+    },
+    {
+      "name": "Augustus Oils",
+      "domain": "augustusoils.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Aust & Hachmann",
+      "domain": "austhachmann.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Avantor",
+      "domain": "avantorsciences.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Azelis Americas",
+      "domain": "azelis.com",
+      "verticals": [
+        "hpc",
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Balchem",
+      "domain": "balchem.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Barentz North America",
+      "domain": "barentz.com",
+      "verticals": [
+        "hpc",
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Barton Solvents",
+      "domain": "bartonsolvents.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Basf Care Chemicals",
+      "domain": "personal-care.basf.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Basf Pharma Solutions",
+      "domain": "pharma.basf.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Beantown Chemical",
+      "domain": "beantownchemical.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Bedoukian Research",
+      "domain": "bedoukian.com",
+      "verticals": [
+        "ff",
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Berje",
+      "domain": "berje.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "BIG Lots Stores",
+      "domain": "thenewstribune.com",
+      "verticals": [
+        "pharma",
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Biospectra",
+      "domain": "biospectra.us",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Biosynth",
+      "domain": "biosynth.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "BRB International",
+      "domain": "brb-international.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Brenntag Great Lakes",
+      "domain": "brenntag.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Brenntag Mid-South",
+      "domain": "brenntag.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Brenntag Northeast",
+      "domain": "brenntag.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Brenntag Pacific",
+      "domain": "brenntag.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Brenntag Southeast",
+      "domain": "brenntag.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Brenntag Specialties",
+      "domain": "brenntag.com",
+      "verticals": [
+        "ff",
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Campo Research",
+      "domain": "campo-research.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Cayman Chemical",
+      "domain": "caymanchem.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Centerchem",
+      "domain": "lbbspecialties.com",
+      "verticals": [
+        "hpc",
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Charkit Chemical",
+      "domain": "charkit.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Charkit Chemical Company",
+      "domain": "charkit.com",
+      "verticals": [
+        "ff",
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Chemical Distributors",
+      "domain": "cdibuffalo.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Chem-Impex International",
+      "domain": "chemimpex.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Chempoint",
+      "domain": "chempoint.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Citromax Flavors",
+      "domain": "citromaxgroup.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Citrus AND Allied Essences",
+      "domain": "citrusandallied.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Clariant",
+      "domain": "clariant.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Coast Southwest",
+      "domain": "coastsouthwest.com",
+      "verticals": [
+        "hpc",
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Colonial Chemical",
+      "domain": "colonialchemical.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Columbus Chemical Industries",
+      "domain": "columbuschemical.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Combi-Blocks",
+      "domain": "combi-blocks.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Connection Chemical",
+      "domain": "connectionchemical.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Cordenpharma",
+      "domain": "cordenpharma.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Cosmetix West",
+      "domain": "cosmetixwest.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Coupler",
+      "domain": "uscoupler.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": "http://www.linkedin.com/company/us-coupler-inc."
+    },
+    {
+      "name": "Covalent Chemical",
+      "domain": "covalentchemical.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Croda",
+      "domain": "crodabeauty.com",
+      "verticals": [
+        "pharma",
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "David Michael &",
+      "domain": "dmflavors.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Deveraux Specialties",
+      "domain": "deverauxspecialties.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Dewolf Chemical",
+      "domain": "dewolfchem.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Dksh Performance Materials North America",
+      "domain": "dksh.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "DOW Chemical",
+      "domain": "dow.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Dsm-Firmenich",
+      "domain": "dsm-firmenich.com",
+      "verticals": [
+        "pharma",
+        "hpc",
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Eastman Chemical Company",
+      "domain": "eastman.com",
+      "verticals": [
+        "pharma",
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Eden Botanicals",
+      "domain": "edenbotanicals.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Elementis Global",
+      "domain": "elementis.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "EMD Millipore",
+      "domain": "emdmillipore.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Enamine",
+      "domain": "enamine.net",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Ernesto Ventos SA",
+      "domain": "ventos.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Essential Ingredients",
+      "domain": "essentialingredients.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Essential Materials",
+      "domain": "essentialmaterialsinc.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Evonik",
+      "domain": "personal-care.evonik.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Evonik Care Solutions",
+      "domain": "evonik.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Evonik Health Care",
+      "domain": "evonik.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Excellentia International",
+      "domain": "excellentia-intl.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Fagron US",
+      "domain": "fagron.us",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Fisher Scientific",
+      "domain": "fishersci.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Fitz Chem",
+      "domain": "fitzchem.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Fleurchem",
+      "domain": "fleurchem.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Floratech",
+      "domain": "floratech.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Frey+Lau",
+      "domain": "freylau.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Frinton Laboratories",
+      "domain": "frinton.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Frontier Scientific",
+      "domain": "frontiersci.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Frutarom USA",
+      "domain": "iff.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Gattefosse USA",
+      "domain": "gattefosse.com",
+      "verticals": [
+        "pharma",
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Gelest",
+      "domain": "gelest.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Generichem",
+      "domain": "generichem.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "George UHE Company",
+      "domain": "georgeuhe.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Glenn",
+      "domain": "glenncorp.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Grant Industries",
+      "domain": "grantinc.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Haihang Industry",
+      "domain": "haihangchem.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Hallstar Beauty",
+      "domain": "hallstarbeauty.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Hallstar Company",
+      "domain": "hallstar.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Hawkins",
+      "domain": "hawkinsinc.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Hawkins Pharmaceutical Group",
+      "domain": "hawkinsinc.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "HF Acquisition CO , DBA Healthfirst",
+      "domain": "healthfirst.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "H. Foster &",
+      "domain": "hfoster.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Hydrite Chemical",
+      "domain": "hydrite.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "ICC Chemical",
+      "domain": "iccchem.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Ikeda OF America",
+      "domain": "ikeda-corp.co.jp",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Imcd US",
+      "domain": "imcdus.com",
+      "verticals": [
+        "ff",
+        "hpc",
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Indesso",
+      "domain": "indesso.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Indukern",
+      "domain": "grupoindukern.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Indukern F&F",
+      "domain": "indukern.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Innospec Performance Chemicals",
+      "domain": "innospecpersonalcare.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Inolex",
+      "domain": "inolex.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Integrity Ingredients",
+      "domain": "integrityingredients.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Jarchem Industries",
+      "domain": "jarchem.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Jarchem Innovative Ingredients",
+      "domain": "jarchem.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Jeen International",
+      "domain": "jeen.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Kensing",
+      "domain": "kensingsolutions.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Kobo Products",
+      "domain": "koboproductsinc.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Koda Distribution Group",
+      "domain": "azelis.com",
+      "verticals": [
+        "hpc",
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Koster Keunen",
+      "domain": "kosterkeunen.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "LBB Specialties",
+      "domain": "lbbspecialties.com",
+      "verticals": [
+        "hpc",
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Liberty Natural Products",
+      "domain": "libertynatural.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Lluch Essence",
+      "domain": "lluch.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Lonza Consumer Product Ingredients",
+      "domain": "lonza.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Lonza Personal Care",
+      "domain": "lonza.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Lotioncrafter",
+      "domain": "lotioncrafter.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Lubrizol",
+      "domain": "lubrizol.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Maroon Group",
+      "domain": "maroongrp.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Materion",
+      "domain": "materion.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Matrix Scientific",
+      "domain": "matrixscientific.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Mcintyre Group",
+      "domain": "mcintyregroup.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Mckesson Pharmaceutical",
+      "domain": "mckesson.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Milliporesigma",
+      "domain": "sigmaaldrich.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Mil-Spec Industries",
+      "domain": "milspecindustries.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Minerals Technologies",
+      "domain": "mineralstech.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Moellhausen",
+      "domain": "moellhausen.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Momentive Performance Materials",
+      "domain": "momentive.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Morre-Tec Industries",
+      "domain": "morretec.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Mountain Rose Herbs",
+      "domain": "mountainroseherbs.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Mount Vernon Chemicals",
+      "domain": "mvmills.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "MTC Industries",
+      "domain": "mtcindustries.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "M&U International",
+      "domain": "mui-intl.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Mutchler",
+      "domain": "mutchlerinc.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Nagase Specialty Materials",
+      "domain": "nsm-na.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Navajo Manufacturing Company",
+      "domain": "navajoinc.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Northwind Health Company",
+      "domain": "ifebp.org",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "NOW Health Group",
+      "domain": "nowfoods.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Oakwood Chemical",
+      "domain": "oakwoodchemical.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Palmer Holland",
+      "domain": "palmerholland.com",
+      "verticals": [
+        "hpc",
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Paradigm Science",
+      "domain": "paradigmscience.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Parchem Fine & Specialty Chemicals",
+      "domain": "parchem.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Pcca",
+      "domain": "pccarx.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "PCI Pharma Services",
+      "domain": "pciservices.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Penta International",
+      "domain": "pfrsite.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Penta Manufacturing",
+      "domain": "pentamfg.com",
+      "verticals": [
+        "ff",
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Pfaltz & Bauer",
+      "domain": "pfaltzandbauer.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Phibro Animal Health",
+      "domain": "pahc.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Phibro-Tech",
+      "domain": "pahc.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Phoenix Aromas & Essential Oils",
+      "domain": "phoenix-aromas.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Polarome International",
+      "domain": "polarome.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Preferred Pharmaceuicals",
+      "domain": "preferredpharmaceuticals.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Protameen Chemicals",
+      "domain": "protameen.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Ravago Chemicals North America",
+      "domain": "na.ravagochemicals.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Research Products International",
+      "domain": "rpicorp.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Robertet USA",
+      "domain": "robertet.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Ross Organic",
+      "domain": "rossorg.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Sandream Specialties",
+      "domain": "vivifybeautycare.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Sea-Land Chemical Company",
+      "domain": "sealandchem.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Sensient Beauty",
+      "domain": "sensient-beauty.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Sensient Cosmetic Technologies",
+      "domain": "sensient-beauty.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Seppic",
+      "domain": "seppic.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Seqens",
+      "domain": "seqens.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Serina Trading Company",
+      "domain": "serinatrading.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Sharp Packaging Solutions",
+      "domain": "sharpservices.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Shay AND Company",
+      "domain": "shayandcompany.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Shin-Etsu Silicones OF America",
+      "domain": "shinetsusilicones.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Siegfried USA",
+      "domain": "siegfried.ch",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Sozio",
+      "domain": "sozio.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Spectrum Chemical MFG",
+      "domain": "spectrumchemical.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Strem Chemicals",
+      "domain": "strem.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "SUN Chemical",
+      "domain": "sunchemical.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Sunjin Beauty Science USA",
+      "domain": "sunjinus.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Superior Solvents & Chemicals",
+      "domain": "superiorsolvents.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Symrise USA",
+      "domain": "symrise.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Sytheon",
+      "domain": "sytheonltd.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "TCI America",
+      "domain": "tcichemicals.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "TER Chemicals",
+      "domain": "tergroup.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Thermo Fisher Scientific Chemicals",
+      "domain": "thermofisher.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Tilley Distribution",
+      "domain": "tilleydistribution.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Treatt USA",
+      "domain": "treatt.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Tri-K Industries",
+      "domain": "tri-k.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Trilogy Ingredients",
+      "domain": "trilogyingredients.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Univar Solutions",
+      "domain": "univarsolutions.com",
+      "verticals": [
+        "ff",
+        "hpc",
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Valtris Specialty Chemicals",
+      "domain": "vfrchemicals.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Vantage Specialty Chemicals",
+      "domain": "vantagegrp.com",
+      "verticals": [
+        "pharma",
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Ventos",
+      "domain": "ventos.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Vigon International",
+      "domain": "vigon.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Vinchem",
+      "domain": "vinchem.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Vivify Beauty Care",
+      "domain": "vivifybeautycare.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Vivify Specialty Ingredients",
+      "domain": "vivifycompany.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Vivion",
+      "domain": "vivioninc.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "VWR",
+      "domain": "avantorsciences.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Wego Chemical & Mineral",
+      "domain": "wegochem.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Westco Chemicals",
+      "domain": "westcochemicals.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "West Pharmaceutical Services",
+      "domain": "westpharma.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "W.R. Grace Fine Chemicals",
+      "domain": "grace.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    }
+  ],
+  "domains": [
+    "a-smeds.com",
+    "abeleiflavors.com",
+    "aceto.com",
+    "acme-hardesty.com",
+    "actylis.com",
+    "adv-bio.com",
+    "aganaroma.com",
+    "agilexfragrances.com",
+    "aksci.com",
+    "alfa.com",
+    "allanchem.com",
+    "alzointernational.com",
+    "americaninternationalingredients.com",
+    "americheminc.com",
+    "aphenapharma.com",
+    "applechem.com",
+    "arxada.com",
+    "ascendmaterials.com",
+    "ashland.com",
+    "augustusoils.com",
+    "austhachmann.com",
+    "avantorsciences.com",
+    "azelis.com",
+    "balchem.com",
+    "barentz.com",
+    "bartonsolvents.com",
+    "beantownchemical.com",
+    "bedoukian.com",
+    "berje.com",
+    "biospectra.us",
+    "biosynth.com",
+    "brb-international.com",
+    "brenntag.com",
+    "campo-research.com",
+    "caymanchem.com",
+    "cdibuffalo.com",
+    "charkit.com",
+    "chemimpex.com",
+    "chempoint.com",
+    "citromaxgroup.com",
+    "citrusandallied.com",
+    "clariant.com",
+    "coastsouthwest.com",
+    "colonialchemical.com",
+    "columbuschemical.com",
+    "combi-blocks.com",
+    "connectionchemical.com",
+    "cordenpharma.com",
+    "cosmetixwest.com",
+    "covalentchemical.com",
+    "crodabeauty.com",
+    "deverauxspecialties.com",
+    "dewolfchem.com",
+    "dksh.com",
+    "dmflavors.com",
+    "dow.com",
+    "dsm-firmenich.com",
+    "eastman.com",
+    "edenbotanicals.com",
+    "elementis.com",
+    "emdmillipore.com",
+    "enamine.net",
+    "essentialingredients.com",
+    "essentialmaterialsinc.com",
+    "evonik.com",
+    "excellentia-intl.com",
+    "fagron.us",
+    "fishersci.com",
+    "fitzchem.com",
+    "fleurchem.com",
+    "floratech.com",
+    "freylau.com",
+    "frinton.com",
+    "frontiersci.com",
+    "gattefosse.com",
+    "gelest.com",
+    "generichem.com",
+    "georgeuhe.com",
+    "glenncorp.com",
+    "grace.com",
+    "grantinc.com",
+    "grupoindukern.com",
+    "haihangchem.com",
+    "hallstar.com",
+    "hallstarbeauty.com",
+    "hawkinsinc.com",
+    "healthfirst.com",
+    "hfoster.com",
+    "hydrite.com",
+    "iccchem.com",
+    "ifebp.org",
+    "iff.com",
+    "ikeda-corp.co.jp",
+    "imcdus.com",
+    "indesso.com",
+    "indukern.com",
+    "innospecpersonalcare.com",
+    "inolex.com",
+    "integrityingredients.com",
+    "jarchem.com",
+    "jeen.com",
+    "kensingsolutions.com",
+    "koboproductsinc.com",
+    "kosterkeunen.com",
+    "lbbspecialties.com",
+    "libertynatural.com",
+    "lluch.com",
+    "lonza.com",
+    "lotioncrafter.com",
+    "lubrizol.com",
+    "maroongrp.com",
+    "materion.com",
+    "matrixscientific.com",
+    "mcintyregroup.com",
+    "mckesson.com",
+    "milspecindustries.com",
+    "mineralstech.com",
+    "moellhausen.com",
+    "momentive.com",
+    "morretec.com",
+    "mountainroseherbs.com",
+    "mtcindustries.com",
+    "mui-intl.com",
+    "mutchlerinc.com",
+    "mvmills.com",
+    "na.ravagochemicals.com",
+    "navajoinc.com",
+    "nowfoods.com",
+    "nsm-na.com",
+    "oakwoodchemical.com",
+    "pahc.com",
+    "palmerholland.com",
+    "paradigmscience.com",
+    "parchem.com",
+    "pccarx.com",
+    "pciservices.com",
+    "pentamfg.com",
+    "personal-care.basf.com",
+    "personal-care.evonik.com",
+    "pfaltzandbauer.com",
+    "pfrsite.com",
+    "pharma.basf.com",
+    "phoenix-aromas.com",
+    "polarome.com",
+    "preferredpharmaceuticals.com",
+    "protameen.com",
+    "robertet.com",
+    "rossorg.com",
+    "rpicorp.com",
+    "sealandchem.com",
+    "sensient-beauty.com",
+    "seppic.com",
+    "seqens.com",
+    "serinatrading.com",
+    "sharpservices.com",
+    "shayandcompany.com",
+    "shinetsusilicones.com",
+    "siegfried.ch",
+    "sigmaaldrich.com",
+    "skbiotek.com",
+    "sozio.com",
+    "spectrumchemical.com",
+    "strem.com",
+    "sunchemical.com",
+    "sunjinus.com",
+    "superiorsolvents.com",
+    "symrise.com",
+    "sytheonltd.com",
+    "tcichemicals.com",
+    "tergroup.com",
+    "thenewstribune.com",
+    "thermofisher.com",
+    "tilleydistribution.com",
+    "treatt.com",
+    "tri-k.com",
+    "trilogyingredients.com",
+    "univarsolutions.com",
+    "uscoupler.com",
+    "vantagegrp.com",
+    "ventos.com",
+    "vfrchemicals.com",
+    "vigon.com",
+    "vinchem.com",
+    "vivifybeautycare.com",
+    "vivifycompany.com",
+    "vivioninc.com",
+    "wegochem.com",
+    "westcochemicals.com",
+    "westpharma.com"
+  ]
+}

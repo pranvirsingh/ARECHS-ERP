@@ -1,0 +1,275 @@
+  # | COMPANY                                       | WEBSITE                             | ACTION       | NEW TYPE     | REASON
+====================================================================================================================================================================================
+
+--- DELETE (96) ---
+  1 | 7-Eleven                                      |                                     | DELETE       |              |
+  2 | A-S Medication Solutions                      | a-smeds.com                         | DELETE       |              |
+  3 | AK Scientific                                 | aksci.com                           | DELETE       |              |
+  4 | Aldi                                          |                                     | DELETE       |              |
+  5 | Alfa Aesar                                    | alfa.com                            | DELETE       |              |
+  6 | Amazon.Com Services                           |                                     | DELETE       |              |
+  7 | Amerisource Bergen                            |                                     | DELETE       |              |
+  8 | Amerisourcebergen                             |                                     | DELETE       |              |
+  9 | Amerisourcebergen 46122                       |                                     | DELETE       |              |
+ 10 | Amerisourcebergen Drug                        |                                     | DELETE       |              |
+ 11 | Aphena Pharma Solutions - Tennessee           | aphenapharma.com                    | DELETE       |              |
+ 12 | Ascend Performance Materials                  | ascendmaterials.com                 | DELETE       |              |
+ 13 | Avantor                                       | avantorsciences.com                 | DELETE       |              |
+ 14 | BIG Lots Stores                               |                                     | DELETE       |              |
+ 15 | BRB International                             | brb-international.com               | DELETE       |              |
+ 16 | Beantown Chemical                             | beantownchem.com                    | DELETE       |              |
+ 17 | Biosynth                                      | biosynth.com                        | DELETE       |              |
+ 18 | CVS                                           |                                     | DELETE       |              |
+ 19 | CVS Health                                    |                                     | DELETE       |              |
+ 20 | CVS Pharmacy                                  |                                     | DELETE       |              |
+ 21 | CVS Woonsocket Prescription Center            |                                     | DELETE       |              |
+ 22 | Cardinal Health                               |                                     | DELETE       |              |
+ 23 | Cardinal Health 107                           |                                     | DELETE       |              |
+ 24 | Cardinal Health 110, DBA Leader               |                                     | DELETE       |              |
+ 25 | Cardinal Health 110, DBA Leader 70000         |                                     | DELETE       |              |
+ 26 | Cardinal Health 200                           |                                     | DELETE       |              |
+ 27 | Cardinal Health 414                           |                                     | DELETE       |              |
+ 28 | Cardinal Health 418                           |                                     | DELETE       |              |
+ 29 | Cardinal Health 70000                         |                                     | DELETE       |              |
+ 30 | Cardinal Health, 110 DBA Leader               |                                     | DELETE       |              |
+ 31 | Cayman Chemical                               | caymanchem.com                      | DELETE       |              |
+ 32 | Chem-Impex International                      | chemimpex.com                       | DELETE       |              |
+ 33 | Columbus Chemical Industries                  | columbuschemical.com                | DELETE       |              |
+ 34 | Combi-Blocks                                  | combi-blocks.com                    | DELETE       |              |
+ 35 | Costco Wholesale                              |                                     | DELETE       |              |
+ 36 | Coupler                                       | uscoupler.com                       | DELETE       |              |
+ 37 | DOW Chemical                                  | dow.com                             | DELETE       |              |
+ 38 | Dollar General                                |                                     | DELETE       |              |
+ 39 | Elementis Global                              | elementis.com                       | DELETE       |              |
+ 40 | Enamine                                       | enamine.net                         | DELETE       |              |
+ 41 | Family Dollar                                 |                                     | DELETE       |              |
+ 42 | Family Dollar Services                        |                                     | DELETE       |              |
+ 43 | Family Dollar Stores                          |                                     | DELETE       |              |
+ 44 | Fisher Scientific                             | fishersci.com                       | DELETE       |              |
+ 45 | Floratech                                     | floratech.com                       | DELETE       |              |
+ 46 | Frontier Scientific                           | frontiersci.com                     | DELETE       |              |
+ 47 | Gelest                                        | gelest.com                          | DELETE       |              |
+ 48 | Glenn                                         | glenncorp.com                       | DELETE       |              |
+ 49 | HEB                                           |                                     | DELETE       |              |
+ 50 | HF Acquisition CO , DBA Healthfirst           | healthfirst.com                     | DELETE       |              |
+ 51 | Kroger                                        |                                     | DELETE       |              |
+ 52 | Krogers                                       |                                     | DELETE       |              |
+ 53 | Leader/ Cardinal Health 110                   |                                     | DELETE       |              |
+ 54 | Lidl US                                       |                                     | DELETE       |              |
+ 55 | Materion                                      | materion.com                        | DELETE       |              |
+ 56 | Mcintyre Group                                | mcintyregroup.com                   | DELETE       |              |
+ 57 | Mckesson DBA SKY Packaging                    |                                     | DELETE       |              |
+ 58 | Mckesson Medical-Surgical                     |                                     | DELETE       |              |
+ 59 | Mckesson Pharmaceutical                       | mckesson.com                        | DELETE       |              |
+ 60 | Meijer                                        |                                     | DELETE       |              |
+ 61 | Meijer Distribution                           |                                     | DELETE       |              |
+ 62 | Mil-Spec Industries                           | mil-spec-industries.com             | DELETE       |              |
+ 63 | Minerals Technologies                         | mineralstech.com                    | DELETE       |              |
+ 64 | Momentive Performance Materials               | momentive.com                       | DELETE       |              |
+ 65 | Mount Vernon Chemicals                        | mvmills.com                         | DELETE       |              |
+ 66 | Northwind Health Company                      | ifebp.org                           | DELETE       |              |
+ 67 | Oakwood Chemical                              | oakwoodchemical.com                 | DELETE       |              |
+ 68 | PCI Pharma Services                           | pciservices.com                     | DELETE       |              |
+ 69 | Publix Super Markets                          |                                     | DELETE       |              |
+ 70 | Publix Supermarkets                           |                                     | DELETE       |              |
+ 71 | Research Products International               | rpicorp.com                         | DELETE       |              |
+ 72 | Rite AID                                      |                                     | DELETE       |              |
+ 73 | SUN Chemical                                  | sunchemical.com                     | DELETE       |              |
+ 74 | Safeway                                       |                                     | DELETE       |              |
+ 75 | Safeway/Albartsons                            |                                     | DELETE       |              |
+ 76 | Sam'S Club West                               |                                     | DELETE       |              |
+ 77 | Sam'S West                                    |                                     | DELETE       |              |
+ 78 | Sharp Packaging Solutions                     | sharpservices.com                   | DELETE       |              |
+ 79 | Shin-Etsu Silicones OF America                | shinetsusilicones.com               | DELETE       |              |
+ 80 | Strem Chemicals                               | strem.com                           | DELETE       |              |
+ 81 | TCI America                                   | tcichemicals.com                    | DELETE       |              |
+ 82 | THE Kroger                                    |                                     | DELETE       |              |
+ 83 | Target                                        |                                     | DELETE       |              |
+ 84 | Topco                                         |                                     | DELETE       |              |
+ 85 | Trader Joe'S                                  |                                     | DELETE       |              |
+ 86 | Valtris Specialty Chemicals                   | valtris.com                         | DELETE       |              |
+ 87 | Vivify Beauty Care                            | vivifybeautycare.com                | DELETE       |              |
+ 88 | Vivify Specialty Ingredients                  | vivifycompany.com                   | DELETE       |              |
+ 89 | W.R. Grace Fine Chemicals                     | grace.com                           | DELETE       |              |
+ 90 | Walgreen                                      |                                     | DELETE       |              |
+ 91 | Walgreen Company                              |                                     | DELETE       |              |
+ 92 | Walgreens                                     |                                     | DELETE       |              |
+ 93 | Walmart                                       |                                     | DELETE       |              |
+ 94 | Walmart Stores                                |                                     | DELETE       |              |
+ 95 | West Pharmaceutical Services                  | westpharma.com                      | DELETE       |              |
+ 96 | Whole Foods Market                            |                                     | DELETE       |              |
+
+--- COMPETITOR (15) ---
+ 97 | Agan Aroma & Fine Chemicals                   | aganaroma.com                       | RECLASSIFY   | COMPETITOR   | Makes aroma chemicals — F&F competitor
+ 98 | Arxada                                        | arxada.com                          | RECLASSIFY   | COMPETITOR   | Preservatives (phenoxyethanol, parabens)
+ 99 | Atul America                                  |                                     | RECLASSIFY   | COMPETITOR   | Parent Atul Ltd makes salicylates
+100 | Basf Care Chemicals                           | personal-care.basf.com              | RECLASSIFY   | COMPETITOR   | UV filters (Tinosorb), preservatives, vitamin esters
+101 | Evonik                                        | personal-care.evonik.com            | RECLASSIFY   | COMPETITOR   | UV filters, preservatives
+102 | Evonik Care Solutions                         | evonik.com                          | RECLASSIFY   | COMPETITOR   | Preservatives (phenoxyethanol), esters
+103 | Fleurchem                                     | fleurchem.com                       | RECLASSIFY   | COMPETITOR   | Makes natural aroma isolates — F&F competitor
+104 | Hallstar Company                              | hallstar.com                        | RECLASSIFY   | COMPETITOR   | Salicylate UV absorbers, UV filters, vitamin esters
+105 | Innospec Performance Chemicals                | innospec.com                        | RECLASSIFY   | COMPETITOR   | Phenoxyethanol, parabens, esters
+106 | Kensing                                       | kensingsolutions.com                | RECLASSIFY   | COMPETITOR   | Makes tocopheryl acetate, vitamin E
+107 | Lonza Consumer Product Ingredients            | lonza.com                           | RECLASSIFY   | COMPETITOR   | Preservatives (Geogard), benzyl alcohol
+108 | Lonza Personal Care                           | lonza.com                           | RECLASSIFY   | COMPETITOR   | Preservatives, benzyl alcohol
+109 | Polarome International                        | polarome.com                        | RECLASSIFY   | COMPETITOR   | Makes fragrance/flavor chemicals
+110 | Seqens                                        | seqens.com                          | RECLASSIFY   | COMPETITOR   | Makes salicylic acid (Novacyl heritage)
+111 | Sytheon                                       | sytheonltd.com                      | RECLASSIFY   | COMPETITOR   | Salicylate derivatives, cosmetic actives
+
+--- CUSTOMER (43) ---
+112 | Abelei Flavors                                | abelei.com                          | RECLASSIFY   | CUSTOMER     | Flavor house (T. Hasegawa) — buys aroma chemicals
+113 | Agilex Fragrances                             | agilexfragrances.com                | RECLASSIFY   | CUSTOMER     | Fragrance house — buys aroma chemicals
+114 | Ampac Fine Chemicals                          | skpharmteco.com                     | RECLASSIFY   | CUSTOMER     | CDMO — buys pharma intermediates
+115 | Ashland Specialty Ingredients                 | ashland.com                         | RECLASSIFY   | CUSTOMER     | Buys preservatives, polyquaternium, UV filters
+116 | Balchem                                       | balchem.com                         | RECLASSIFY   | CUSTOMER     | Buys pharma intermediates, vitamin esters
+117 | Basf Pharma Solutions                         | pharma.basf.com                     | RECLASSIFY   | CUSTOMER     | Pharma excipients — buys intermediates
+118 | Biospectra                                    | biospectra.us                       | RECLASSIFY   | CUSTOMER     | Pharma mfr — buys pharma intermediates
+119 | Campo Research                                | campo-research.com                  | RECLASSIFY   | CUSTOMER     | Contract formulator — buys preservatives, UV filters
+120 | Citromax Flavors                              | citromaxgroup.com                   | RECLASSIFY   | CUSTOMER     | Flavor company — buys aroma chemicals
+121 | Clariant                                      | clariant.com                        | RECLASSIFY   | CUSTOMER     | Buys preservatives, UV filters, polyquaternium
+122 | Colonial Chemical                             | colonialchemical.com                | RECLASSIFY   | CUSTOMER     | Surfactant mfr — buys preservatives
+123 | Cordenpharma                                  | cordenpharma.com                    | RECLASSIFY   | CUSTOMER     | CDMO — buys pharma intermediates
+124 | Cosmetix West                                 | cosmetixwest.com                    | RECLASSIFY   | CUSTOMER     | Contract cosmetics mfr — buys preservatives, UV filters
+125 | David Michael &                               | dmflavors.com                       | RECLASSIFY   | CUSTOMER     | Flavor house — buys aroma chemicals
+126 | EMD Millipore                                 | emdgroup.com                        | RECLASSIFY   | CUSTOMER     | Merck KGaA pharma — buys intermediates
+127 | Evonik Health Care                            | evonik.com                          | RECLASSIFY   | CUSTOMER     | Pharma excipients — buys intermediates
+128 | Fagron US                                     | fagron.us                           | RECLASSIFY   | CUSTOMER     | Compounding pharma — buys intermediates
+129 | Frey+Lau                                      | freylau.com                         | RECLASSIFY   | CUSTOMER     | Fragrance/flavor house — buys aroma chemicals
+130 | Frinton Laboratories                          | frinton.com                         | RECLASSIFY   | CUSTOMER     | Custom synthesis — buys pharma intermediates
+131 | Frutarom USA                                  | iff.com                             | RECLASSIFY   | CUSTOMER     | IFF — buys aroma chemicals
+132 | Grant Industries                              | grantinc.com                        | RECLASSIFY   | CUSTOMER     | Buys UV filters, zinc pyrithione
+133 | Indesso                                       | indesso.com                         | RECLASSIFY   | CUSTOMER     | Flavor/fragrance — buys aroma chemicals
+134 | Jarchem Industries                            | jarchem.com                         | RECLASSIFY   | CUSTOMER     | PC mfr — buys esters, preservatives
+135 | Jarchem Innovative Ingredients                | jarchem.com                         | RECLASSIFY   | CUSTOMER     | Same parent — buys vitamin esters, UV filters
+136 | Jeen International                            | jeen.com                            | RECLASSIFY   | CUSTOMER     | Cosmetic formulator — buys preservatives, UV filters
+137 | Kobo Products                                 | koboproductsinc.com                 | RECLASSIFY   | CUSTOMER     | Buys UV filters, zinc pyrithione
+138 | Koster Keunen                                 | kosterkeunen.com                    | RECLASSIFY   | CUSTOMER     | Wax mfr — buys esters, preservatives
+139 | Lotioncrafter                                 | lotioncrafter.com                   | RECLASSIFY   | CUSTOMER     | Formulator — buys preservatives, UV filters
+140 | Moellhausen                                   | moellhausen.com                     | RECLASSIFY   | CUSTOMER     | Fragrance/flavor house — buys aroma chemicals
+141 | Pcca                                          | pccarx.com                          | RECLASSIFY   | CUSTOMER     | Compounding pharma — buys salicylates, preservatives
+142 | Phibro Animal Health                          | pahc.com                            | RECLASSIFY   | CUSTOMER     | Animal health — buys pharma intermediates
+143 | Protameen Chemicals                           | protameen.com                       | RECLASSIFY   | CUSTOMER     | PC mfr — buys preservatives, esters
+144 | Robertet USA                                  | robertet.com                        | RECLASSIFY   | CUSTOMER     | Fragrance house — buys aroma chemicals
+145 | Sensient Beauty                               | sensient-beauty.com                 | RECLASSIFY   | CUSTOMER     | Buys UV filters, preservatives
+146 | Sensient Cosmetic Technologies                | sensient-beauty.com                 | RECLASSIFY   | CUSTOMER     | Same parent — buys UV filters, preservatives
+147 | Seppic                                        | seppic.com                          | RECLASSIFY   | CUSTOMER     | Makes emulsifiers — buys preservatives
+148 | Siegfried USA                                 | siegfried.ch                        | RECLASSIFY   | CUSTOMER     | CDMO — buys pharma intermediates
+149 | Sozio                                         | jesozio.com                         | RECLASSIFY   | CUSTOMER     | Fragrance house — buys aroma chemicals
+150 | Sunjin Beauty Science USA                     | sunjinus.com                        | RECLASSIFY   | CUSTOMER     | Cosmetic mfr — buys preservatives, UV filters
+151 | Symrise USA                                   | symrise.com                         | RECLASSIFY   | CUSTOMER     | Fragrance/flavor house — buys aroma chemicals
+152 | Treatt USA                                    | treatt.com                          | RECLASSIFY   | CUSTOMER     | Flavor/fragrance — buys aroma chemicals
+153 | Tri-K Industries                              | tri-k.com                           | RECLASSIFY   | CUSTOMER     | PC mfr — buys vitamin esters, preservatives
+154 | Trilogy Ingredients                           | trilogyflavors.com                  | RECLASSIFY   | CUSTOMER     | Flavor mfr — buys aroma chemicals
+
+--- BORDERLINE (7) ---
+155 | Aceto / Actylis                               | actylis.com                         | YOUR CALL    | BORDERLINE   | Was distributor, now hybrid mfr+dist
+156 | Augustus Oils                                 | augustusoils.com                    | YOUR CALL    | BORDERLINE   | Supplier with UK manufacturing
+157 | Eden Botanicals                               | edenbotanicals.com                  | YOUR CALL    | BORDERLINE   | Niche EO wholesaler, not industrial
+158 | Morre-Tec Industries                          | morretec.com                        | YOUR CALL    | BORDERLINE   | Hybrid manufacturer+distributor
+159 | Sandream Specialties                          | vivifybeautycare.com                | YOUR CALL    | BORDERLINE   | Production capabilities (Vivify)
+160 | Serina Trading Company                        |                                     | YOUR CALL    | BORDERLINE   | Tiny South African, out of US scope
+161 | Shay AND Company                              | shayandcompany.com                  | YOUR CALL    | BORDERLINE   | Wholesale to soap/candle makers
+
+--- VERIFIED DISTRIBUTORS ---
+162 | Aceto                                         | aceto.com                           | KEEP         | DISTRIBUTOR  |
+163 | Acme-Hardesty                                 | acme-hardesty.com                   | KEEP         | DISTRIBUTOR  |
+164 | Advanced Biotech                              | adv-bio.com                         | KEEP         | DISTRIBUTOR  |
+165 | Allan Chemical                                | allanchem.com                       | KEEP         | DISTRIBUTOR  |
+166 | Alzo International                            | alzointernational.com               | KEEP         | DISTRIBUTOR  |
+167 | American International Chemical               | lbbspecialties.com                  | KEEP         | DISTRIBUTOR  |
+168 | American International Ingredients            | americaninternationalingredients.com | KEEP         | DISTRIBUTOR  |
+169 | Americhem Sales                               | americhemsales.com                  | KEEP         | DISTRIBUTOR  |
+170 | Applechem                                     | applechem.com                       | KEEP         | DISTRIBUTOR  |
+171 | Aust & Hachmann                               | austhachmann.de                     | KEEP         | DISTRIBUTOR  |
+172 | Azelis Americas                               | azelis.com                          | KEEP         | DISTRIBUTOR  |
+173 | Barentz North America                         | barentz.com                         | KEEP         | DISTRIBUTOR  |
+174 | Barton Solvents                               | barsol.com                          | KEEP         | DISTRIBUTOR  |
+175 | Bedoukian Research                            | bedoukian.com                       | KEEP         | DISTRIBUTOR  |
+176 | Berje                                         | berjeinc.com                        | KEEP         | DISTRIBUTOR  |
+177 | Brenntag Great Lakes                          | brenntag.com                        | KEEP         | DISTRIBUTOR  |
+178 | Brenntag Mid-South                            | brenntag.com                        | KEEP         | DISTRIBUTOR  |
+179 | Brenntag Northeast                            | brenntag.com                        | KEEP         | DISTRIBUTOR  |
+180 | Brenntag Pacific                              | brenntag.com                        | KEEP         | DISTRIBUTOR  |
+181 | Brenntag Southeast                            | brenntag.com                        | KEEP         | DISTRIBUTOR  |
+182 | Brenntag Specialties                          | brenntag.com                        | KEEP         | DISTRIBUTOR  |
+183 | California Aromatics                          |                                     | KEEP         | DISTRIBUTOR  |
+184 | Centerchem                                    | lbbspecialties.com                  | KEEP         | DISTRIBUTOR  |
+185 | Charkit Chemical                              | charkit.com                         | KEEP         | DISTRIBUTOR  |
+186 | Charkit Chemical Company                      | charkit.com                         | KEEP         | DISTRIBUTOR  |
+187 | Chemical Distributors                         | cdibuffalo.com                      | KEEP         | DISTRIBUTOR  |
+188 | Chempoint                                     | chempoint.com                       | KEEP         | DISTRIBUTOR  |
+189 | Citrus AND Allied Essences                    | citrusandallied.com                 | KEEP         | DISTRIBUTOR  |
+190 | Coast Southwest                               | coastsouthwest.com                  | KEEP         | DISTRIBUTOR  |
+191 | Connection Chemical                           | connectionchemical.com              | KEEP         | DISTRIBUTOR  |
+192 | Covalent Chemical                             | covalentchemical.com                | KEEP         | DISTRIBUTOR  |
+193 | Croda                                         | crodabeauty.com                     | KEEP         | DISTRIBUTOR  |
+194 | Deveraux Specialties                          | deverauxspecialties.com             | KEEP         | DISTRIBUTOR  |
+195 | Dewolf Chemical                               | dewolfchem.com                      | KEEP         | DISTRIBUTOR  |
+196 | Dksh Performance Materials North America      | dksh.com                            | KEEP         | DISTRIBUTOR  |
+197 | Dsm-Firmenich                                 | dsm-firmenich.com                   | KEEP         | DISTRIBUTOR  |
+198 | Eastman Chemical Company                      | eastman.com                         | KEEP         | DISTRIBUTOR  |
+199 | Ernesto Ventos SA                             | ventos.com                          | KEEP         | DISTRIBUTOR  |
+200 | Essential Ingredients                         | essentialingredients.com            | KEEP         | DISTRIBUTOR  |
+201 | Essential Materials                           | essentialmaterialsinc.com           | KEEP         | DISTRIBUTOR  |
+202 | Excellentia International                     | excellentiainternational.com        | KEEP         | DISTRIBUTOR  |
+203 | Fitz Chem                                     | nsm-na.com                          | KEEP         | DISTRIBUTOR  |
+204 | Gattefosse USA                                | gattefosse.com                      | KEEP         | DISTRIBUTOR  |
+205 | Generichem                                    | generichem.com                      | KEEP         | DISTRIBUTOR  |
+206 | George UHE Company                            | uhe.com                             | KEEP         | DISTRIBUTOR  |
+207 | H. Foster &                                   | hfoster.co.uk                       | KEEP         | DISTRIBUTOR  |
+208 | Haihang Industry                              | haihangchem.com                     | KEEP         | DISTRIBUTOR  |
+209 | Hallstar Beauty                               | hallstarbeauty.com                  | KEEP         | DISTRIBUTOR  |
+210 | Hawkins                                       | hawkinsinc.com                      | KEEP         | DISTRIBUTOR  |
+211 | Hawkins Pharmaceutical Group                  | hawkinsinc.com                      | KEEP         | DISTRIBUTOR  |
+212 | Hydrite Chemical                              | hydrite.com                         | KEEP         | DISTRIBUTOR  |
+213 | ICC Chemical                                  | iccchem.com                         | KEEP         | DISTRIBUTOR  |
+214 | Ikeda OF America                              | ikeda-corp.co.jp                    | KEEP         | DISTRIBUTOR  |
+215 | Imcd US                                       | imcdus.com                          | KEEP         | DISTRIBUTOR  |
+216 | Indukern                                      | grupoindukern.com                   | KEEP         | DISTRIBUTOR  |
+217 | Indukern F&F                                  | indukern.com                        | KEEP         | DISTRIBUTOR  |
+218 | Inolex                                        | inolex.com                          | KEEP         | DISTRIBUTOR  |
+219 | Integrity Ingredients                         | integrityingredientscorp.com        | KEEP         | DISTRIBUTOR  |
+220 | Koda Distribution Group                       | azelis.com                          | KEEP         | DISTRIBUTOR  |
+221 | LBB Specialties                               | lbbspecialties.com                  | KEEP         | DISTRIBUTOR  |
+222 | Liberty Natural Products                      | libertynatural.com                  | KEEP         | DISTRIBUTOR  |
+223 | Lluch Essence                                 | lluche.com                          | KEEP         | DISTRIBUTOR  |
+224 | Lubrizol                                      | lubrizol.com                        | KEEP         | DISTRIBUTOR  |
+225 | M&U International                             | mui-int.com                         | KEEP         | DISTRIBUTOR  |
+226 | MTC Industries                                | mtcindustries.com                   | KEEP         | DISTRIBUTOR  |
+227 | Maroon Group                                  | maroongroupllc.com                  | KEEP         | DISTRIBUTOR  |
+228 | Matrix Scientific                             | matrixscientific.com                | KEEP         | DISTRIBUTOR  |
+229 | Milliporesigma                                | sigmaaldrich.com                    | KEEP         | DISTRIBUTOR  |
+230 | Mountain Rose Herbs                           | mountainroseherbs.com               | KEEP         | DISTRIBUTOR  |
+231 | Mutchler                                      | mutchlerinc.com                     | KEEP         | DISTRIBUTOR  |
+232 | NOW Health Group                              | nowfoods.com                        | KEEP         | DISTRIBUTOR  |
+233 | Nagase Specialty Materials                    | nsm-na.com                          | KEEP         | DISTRIBUTOR  |
+234 | Navajo Manufacturing Company                  | navajoinc.com                       | KEEP         | DISTRIBUTOR  |
+235 | Palmer Holland                                | palmerholland.com                   | KEEP         | DISTRIBUTOR  |
+236 | Paradigm Science                              | paradigmscience.com                 | KEEP         | DISTRIBUTOR  |
+237 | Parchem Fine & Specialty Chemicals            | parchem.com                         | KEEP         | DISTRIBUTOR  |
+238 | Penta International                           |                                     | KEEP         | DISTRIBUTOR  |
+239 | Penta Manufacturing                           | pentamfg.com                        | KEEP         | DISTRIBUTOR  |
+240 | Pfaltz & Bauer                                | pfaltzandbauer.com                  | KEEP         | DISTRIBUTOR  |
+241 | Phibro-Tech                                   | pahc.com                            | KEEP         | DISTRIBUTOR  |
+242 | Phoenix Aromas & Essential Oils               | phoenixaromas.com                   | KEEP         | DISTRIBUTOR  |
+243 | Preferred Pharmaceuicals                      | preferredpharmaceuticals.com        | KEEP         | DISTRIBUTOR  |
+244 | Ravago Chemicals North America                | ravagochemicals.com                 | KEEP         | DISTRIBUTOR  |
+245 | Ross Organic                                  | rossorg.com                         | KEEP         | DISTRIBUTOR  |
+246 | Sea-Land Chemical Company                     | sealandchem.com                     | KEEP         | DISTRIBUTOR  |
+247 | Spectrum Chemical MFG                         | spectrumchemical.com                | KEEP         | DISTRIBUTOR  |
+248 | Superior Solvents & Chemicals                 | superiorsolvents.com                | KEEP         | DISTRIBUTOR  |
+249 | TER Chemicals                                 | tergroup.com                        | KEEP         | DISTRIBUTOR  |
+250 | Thermo Fisher Scientific Chemicals            | thermofisher.com                    | KEEP         | DISTRIBUTOR  |
+251 | Tilley Distribution                           | tilleydistribution.com              | KEEP         | DISTRIBUTOR  |
+252 | Univar Solutions                              | univarsolutions.com                 | KEEP         | DISTRIBUTOR  |
+253 | VWR                                           | avantorsciences.com                 | KEEP         | DISTRIBUTOR  |
+254 | Vantage Specialty Chemicals                   | vantagegrp.com                      | KEEP         | DISTRIBUTOR  |
+255 | Ventos                                        | ventos.com                          | KEEP         | DISTRIBUTOR  |
+256 | Vigon International                           | vigon.com                           | KEEP         | DISTRIBUTOR  |
+257 | Vinchem                                       | vinchem.com                         | KEEP         | DISTRIBUTOR  |
+258 | Vivion                                        | vivion.com                          | KEEP         | DISTRIBUTOR  |
+259 | Wego Chemical & Mineral                       | wegochem.com                        | KEEP         | DISTRIBUTOR  |
+260 | Westco Chemicals                              | westcochemicals.com                 | KEEP         | DISTRIBUTOR  |
+
+====================================================================================================================================================================================
+DELETE: 96 | COMPETITOR: 15 | CUSTOMER: 43 | BORDERLINE: 7 | DISTRIBUTOR: 99

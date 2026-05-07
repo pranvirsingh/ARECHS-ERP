@@ -1,0 +1,289 @@
+company_name,current_type,should_be,action_needed
+7-Eleven,distributor/competitor,REMOVE,DELETE
+A-S Medication Solutions,distributor/competitor,REMOVE,DELETE
+AK Scientific,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Abelei Flavors,distributor/competitor,CUSTOMER,RECLASSIFY
+Aceto,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Aceto / Actylis,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Acme-Hardesty,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Advanced Biotech,distributor/competitor,CUSTOMER,RECLASSIFY
+Agan Aroma & Fine Chemicals,distributor/competitor,COMPETITOR,RECLASSIFY
+Agilex Fragrances,distributor/competitor,CUSTOMER,RECLASSIFY
+Aldi,distributor/competitor,REMOVE,DELETE
+Alfa Aesar,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Allan Chemical,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Alzo International,distributor/competitor,CUSTOMER,RECLASSIFY
+Amazon.Com Services,distributor/competitor,REMOVE,DELETE
+American International Chemical,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+American International Ingredients,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Americhem Sales,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Amerisource Bergen,distributor/competitor,REMOVE,DELETE
+Amerisourcebergen,distributor/competitor,REMOVE,DELETE
+Amerisourcebergen 46122,distributor/competitor,REMOVE,DELETE
+Amerisourcebergen Drug,distributor/competitor,REMOVE,DELETE
+Ampac Fine Chemicals,distributor/competitor,COMPETITOR,RECLASSIFY
+Aphena Pharma Solutions - Tennessee,distributor/competitor,REMOVE,DELETE
+Applechem,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Arch Personal Care Products,distributor/competitor,COMPETITOR,RECLASSIFY
+Arxada,distributor/competitor,COMPETITOR,RECLASSIFY
+Ascend Performance Materials,distributor/competitor,COMPETITOR,RECLASSIFY
+Ashland Inc.,distributor/competitor,CUSTOMER,RECLASSIFY
+Ashland Specialty Ingredients,distributor/competitor,CUSTOMER,RECLASSIFY
+Atul America,distributor/competitor,COMPETITOR,RECLASSIFY
+Augustus Oils,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Aust & Hachmann,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Avantor,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Axxence Corporation,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Azelis Americas,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+BIG Lots Stores,distributor/competitor,REMOVE,DELETE
+BRB International,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Balchem,distributor/competitor,CUSTOMER,RECLASSIFY
+Barentz North America,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Barton Solvents,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Basf,distributor/competitor,COMPETITOR,RECLASSIFY
+Basf Care Chemicals,distributor/competitor,COMPETITOR,RECLASSIFY
+Basf Pharma Solutions,distributor/competitor,COMPETITOR,RECLASSIFY
+Beantown Chemical,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Bedoukian Research,distributor/competitor,COMPETITOR,RECLASSIFY
+Berje,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Biospectra,distributor/competitor,COMPETITOR,RECLASSIFY
+Biosynth,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Brenntag Great Lakes,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Brenntag Mid-South,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Brenntag Northeast,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Brenntag Pacific,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Brenntag Southeast,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Brenntag Specialties,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+CVS,distributor/competitor,REMOVE,DELETE
+CVS Health,distributor/competitor,REMOVE,DELETE
+CVS Pharmacy,distributor/competitor,REMOVE,DELETE
+CVS Woonsocket Prescription Center,distributor/competitor,REMOVE,DELETE
+California Aromatics,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Cambrex Corporation,distributor/competitor,COMPETITOR,RECLASSIFY
+Campo Research,distributor/competitor,CUSTOMER,RECLASSIFY
+Cardinal Health,distributor/competitor,REMOVE,DELETE
+Cardinal Health 107,distributor/competitor,REMOVE,DELETE
+"Cardinal Health 110, DBA Leader",distributor/competitor,REMOVE,DELETE
+"Cardinal Health 110, DBA Leader 70000",distributor/competitor,REMOVE,DELETE
+Cardinal Health 200,distributor/competitor,REMOVE,DELETE
+Cardinal Health 414,distributor/competitor,REMOVE,DELETE
+Cardinal Health 418,distributor/competitor,REMOVE,DELETE
+Cardinal Health 70000,distributor/competitor,REMOVE,DELETE
+"Cardinal Health, 110 DBA Leader",distributor/competitor,REMOVE,DELETE
+Cayman Chemical,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Centerchem,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Charkit Chemical,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Charkit Chemical Company,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Chattem Chemicals Inc.,distributor/competitor,COMPETITOR,RECLASSIFY
+Chem-Impex International,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Chemical Distributors,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Chempoint,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Citromax Flavors,distributor/competitor,CUSTOMER,RECLASSIFY
+Citrus AND Allied Essences,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Clariant,distributor/competitor,CUSTOMER,RECLASSIFY
+Coast Southwest,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Colonial Chemical,distributor/competitor,CUSTOMER,RECLASSIFY
+Columbus Chemical Industries,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Combi-Blocks,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Connection Chemical,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Cordenpharma,distributor/competitor,COMPETITOR,RECLASSIFY
+Cosmetix West,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Costco Wholesale,distributor/competitor,REMOVE,DELETE
+Coupler,distributor/competitor,REMOVE,DELETE
+Covalent Chemical,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Croda,distributor/competitor,COMPETITOR,RECLASSIFY
+DOW Chemical,distributor/competitor,COMPETITOR,RECLASSIFY
+David Michael &,distributor/competitor,CUSTOMER,RECLASSIFY
+Deveraux Specialties,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Dewolf Chemical,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Dksh Performance Materials North America,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Dollar General,distributor/competitor,REMOVE,DELETE
+Dsm-Firmenich,distributor/competitor,CUSTOMER,RECLASSIFY
+EMD Millipore,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Eastman Chemical Company,distributor/competitor,COMPETITOR,RECLASSIFY
+Eden Botanicals,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Elan Chemical,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Elementis Global,distributor/competitor,COMPETITOR,RECLASSIFY
+Enamine,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Ernesto Ventos SA,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Essential Ingredients,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Essential Materials,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Evonik,distributor/competitor,COMPETITOR,RECLASSIFY
+Evonik Care Solutions,distributor/competitor,COMPETITOR,RECLASSIFY
+Evonik Health Care,distributor/competitor,COMPETITOR,RECLASSIFY
+Evonik Industries,distributor/competitor,COMPETITOR,RECLASSIFY
+Excellentia International,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+FAR Chemical,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Fagron US,distributor/competitor,CUSTOMER,RECLASSIFY
+Family Dollar,distributor/competitor,REMOVE,DELETE
+Family Dollar Services,distributor/competitor,REMOVE,DELETE
+Family Dollar Stores,distributor/competitor,REMOVE,DELETE
+Fisher Scientific,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Fitz Chem,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Fleurchem,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Florachem Corporation,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Floratech,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Frey+Lau,distributor/competitor,CUSTOMER,RECLASSIFY
+Frinton Laboratories,distributor/competitor,CUSTOMER,RECLASSIFY
+Frontier Scientific,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Frutarom USA,distributor/competitor,CUSTOMER,RECLASSIFY
+Gattefosse USA,distributor/competitor,CUSTOMER,RECLASSIFY
+Gelest,distributor/competitor,COMPETITOR,RECLASSIFY
+Generichem,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+George UHE Company,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Glenn,distributor/competitor,REMOVE,DELETE
+Grant Industries,distributor/competitor,CUSTOMER,RECLASSIFY
+H. Foster &,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+HEB,distributor/competitor,REMOVE,DELETE
+"HF Acquisition CO , DBA Healthfirst",distributor/competitor,REMOVE,DELETE
+Haihang Industry,distributor/competitor,COMPETITOR,RECLASSIFY
+Hallstar Beauty,distributor/competitor,COMPETITOR,RECLASSIFY
+Hallstar Company,distributor/competitor,COMPETITOR,RECLASSIFY
+Hampford Research Inc.,distributor/competitor,COMPETITOR,RECLASSIFY
+Hawkins,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Hawkins Pharmaceutical Group,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Hydrite Chemical,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+ICC Chemical,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Ikeda OF America,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Imcd US,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Indesso,distributor/competitor,CUSTOMER,RECLASSIFY
+Indukern,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Indukern F&F,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Innospec Performance Chemicals,distributor/competitor,COMPETITOR,RECLASSIFY
+Inolex,distributor/competitor,COMPETITOR,RECLASSIFY
+Integrity Ingredients,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Italmatch Chemicals,distributor/competitor,COMPETITOR,RECLASSIFY
+Jarchem Industries,distributor/competitor,CUSTOMER,RECLASSIFY
+Jarchem Innovative Ingredients,distributor/competitor,CUSTOMER,RECLASSIFY
+Jeen International,distributor/competitor,CUSTOMER,RECLASSIFY
+Jost Chemical,distributor/competitor,COMPETITOR,RECLASSIFY
+Kao Specialties Americas,distributor/competitor,COMPETITOR,RECLASSIFY
+Kensing,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Kobo Products,distributor/competitor,CUSTOMER,RECLASSIFY
+Koda Distribution Group,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Koster Keunen,distributor/competitor,CUSTOMER,RECLASSIFY
+Kroger,distributor/competitor,REMOVE,DELETE
+Krogers,distributor/competitor,REMOVE,DELETE
+LANXESS Corporation,distributor/competitor,COMPETITOR,RECLASSIFY
+LBB Specialties,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Lacamas Laboratories,distributor/competitor,CUSTOMER,RECLASSIFY
+Leader/ Cardinal Health 110,distributor/competitor,REMOVE,DELETE
+Liberty Natural Products,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Lidl US,distributor/competitor,REMOVE,DELETE
+Lluch Essence,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Lonza,distributor/competitor,COMPETITOR,RECLASSIFY
+Lonza Consumer Product Ingredients,distributor/competitor,COMPETITOR,RECLASSIFY
+Lonza Personal Care,distributor/competitor,COMPETITOR,RECLASSIFY
+Lotioncrafter,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Lubrizol,distributor/competitor,COMPETITOR,RECLASSIFY
+M&U International,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+MTC Industries,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Maroon Group,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Materion,distributor/competitor,COMPETITOR,RECLASSIFY
+Matrix Scientific,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Mcintyre Group,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Mckesson DBA SKY Packaging,distributor/competitor,REMOVE,DELETE
+Mckesson Medical-Surgical,distributor/competitor,REMOVE,DELETE
+Mckesson Pharmaceutical,distributor/competitor,REMOVE,DELETE
+Meijer,distributor/competitor,REMOVE,DELETE
+Meijer Distribution,distributor/competitor,REMOVE,DELETE
+Mil-Spec Industries,distributor/competitor,REMOVE,DELETE
+Milliporesigma,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Minerals Technologies,distributor/competitor,COMPETITOR,RECLASSIFY
+Moellhausen,distributor/competitor,CUSTOMER,RECLASSIFY
+Momentive Performance Materials,distributor/competitor,COMPETITOR,RECLASSIFY
+Morre-Tec Industries,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Mount Vernon Chemicals,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Mountain Rose Herbs,distributor/competitor,REMOVE,DELETE
+Mutchler,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+NOW Health Group,distributor/competitor,REMOVE,DELETE
+Nagase Specialty Materials,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Navajo Manufacturing Company,distributor/competitor,REMOVE,DELETE
+Neugen Labs LLC,distributor/competitor,CUSTOMER,RECLASSIFY
+Niacet Corporation,distributor/competitor,COMPETITOR,RECLASSIFY
+Northwind Health Company,distributor/competitor,REMOVE,DELETE
+Oakwood Chemical,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+P2 Science Inc.,distributor/competitor,COMPETITOR,RECLASSIFY
+PCI Pharma Services,distributor/competitor,REMOVE,DELETE
+Palmer Holland,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Paradigm Science,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Parchem Fine & Specialty Chemicals,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Pcca,distributor/competitor,CUSTOMER,RECLASSIFY
+Penta International,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Penta Manufacturing,distributor/competitor,COMPETITOR,RECLASSIFY
+Pfaltz & Bauer,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Phibro Animal Health,distributor/competitor,COMPETITOR,RECLASSIFY
+Phibro-Tech,distributor/competitor,COMPETITOR,RECLASSIFY
+Phoenix Aromas & Essential Oils,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Polarome International,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Preferred Pharmaceuicals,distributor/competitor,REMOVE,DELETE
+Protameen Chemicals,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Publix Super Markets,distributor/competitor,REMOVE,DELETE
+Publix Supermarkets,distributor/competitor,REMOVE,DELETE
+Ravago Chemicals North America,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Research Products International,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Rita Corporation,distributor/competitor,CUSTOMER,RECLASSIFY
+Rite AID,distributor/competitor,REMOVE,DELETE
+Robertet USA,distributor/competitor,CUSTOMER,RECLASSIFY
+Ross Organic,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+SEQENS Pharmaceutical Solutions,distributor/competitor,COMPETITOR,RECLASSIFY
+SUN Chemical,distributor/competitor,COMPETITOR,RECLASSIFY
+Safeway,distributor/competitor,REMOVE,DELETE
+Safeway/Albartsons,distributor/competitor,REMOVE,DELETE
+Sam'S Club West,distributor/competitor,REMOVE,DELETE
+Sam'S West,distributor/competitor,REMOVE,DELETE
+Sandream Specialties,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Sea-Land Chemical Company,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Sensient Beauty,distributor/competitor,COMPETITOR,RECLASSIFY
+Sensient Cosmetic Technologies,distributor/competitor,COMPETITOR,RECLASSIFY
+Seppic,distributor/competitor,COMPETITOR,RECLASSIFY
+Seqens,distributor/competitor,COMPETITOR,RECLASSIFY
+Serina Trading Company,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Sharon Laboratories,distributor/competitor,COMPETITOR,RECLASSIFY
+Sharp Packaging Solutions,distributor/competitor,REMOVE,DELETE
+Shay AND Company,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Shin-Etsu Silicones OF America,distributor/competitor,COMPETITOR,RECLASSIFY
+Siegfried USA,distributor/competitor,COMPETITOR,RECLASSIFY
+Solvay USA Inc.,distributor/competitor,COMPETITOR,RECLASSIFY
+Sozio,distributor/competitor,CUSTOMER,RECLASSIFY
+Spectrum Chemical MFG,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Strem Chemicals,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Sunjin Beauty Science USA,distributor/competitor,CUSTOMER,RECLASSIFY
+Superior Solvents & Chemicals,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Symrise,distributor/competitor,CUSTOMER,RECLASSIFY
+Symrise Renessenz,distributor/competitor,COMPETITOR,RECLASSIFY
+Symrise USA,distributor/competitor,CUSTOMER,RECLASSIFY
+Synerzine Inc.,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Sytheon,distributor/competitor,COMPETITOR,RECLASSIFY
+TCI America,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+TER Chemicals,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+THE Kroger,distributor/competitor,REMOVE,DELETE
+Target,distributor/competitor,REMOVE,DELETE
+The John D. Walsh Company,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Thermo Fisher Scientific Chemicals,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Tilley Distribution,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Topco,distributor/competitor,REMOVE,DELETE
+Trader Joe'S,distributor/competitor,REMOVE,DELETE
+Treatt USA,distributor/competitor,CUSTOMER,RECLASSIFY
+Tri-K Industries,distributor/competitor,CUSTOMER,RECLASSIFY
+Trilogy Ingredients,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Univar Solutions,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+VWR,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Valtris Specialty Chemicals,distributor/competitor,COMPETITOR,RECLASSIFY
+Vantage Specialty Chemicals,distributor/competitor,COMPETITOR,RECLASSIFY
+Ventos,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Vigon International,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Vinchem,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Vivify Beauty Care,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Vivify Specialty Ingredients,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Vivion,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+W.R. Grace Fine Chemicals,distributor/competitor,COMPETITOR,RECLASSIFY
+Walgreen,distributor/competitor,REMOVE,DELETE
+Walgreen Company,distributor/competitor,REMOVE,DELETE
+Walgreens,distributor/competitor,REMOVE,DELETE
+Walmart,distributor/competitor,REMOVE,DELETE
+Walmart Stores,distributor/competitor,REMOVE,DELETE
+Wego Chemical & Mineral,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+West Pharmaceutical Services,distributor/competitor,REMOVE,DELETE
+Westco Chemicals,distributor/competitor,DISTRIBUTOR,RECLASSIFY
+Whole Foods Market,distributor/competitor,REMOVE,DELETE

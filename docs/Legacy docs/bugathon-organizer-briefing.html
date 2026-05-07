@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bugathon - Organizer Briefing</title>
+<style>
+  @page { size: A4; margin: 20mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 12px; color: #1a1a1a; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; }
+  h1 { font-size: 26px; font-weight: 700; margin-bottom: 6px; }
+  h2 { font-size: 16px; font-weight: 700; margin: 24px 0 8px; border-bottom: 2px solid #111; padding-bottom: 4px; }
+  h3 { font-size: 13px; font-weight: 600; margin: 16px 0 6px; color: #374151; }
+  .subtitle { font-size: 14px; color: #666; margin-bottom: 20px; }
+  .box { background: #f8f9fa; border: 1px solid #e5e7eb; padding: 14px 18px; margin: 10px 0; border-radius: 8px; }
+  .box-warn { background: #fef2f2; border-color: #fca5a5; }
+  .box-green { background: #f0fdf4; border-color: #86efac; }
+  .box-blue { background: #eff6ff; border-color: #93c5fd; }
+  .box-yellow { background: #fffbeb; border-color: #fcd34d; }
+  ul { margin: 4px 0 4px 20px; }
+  li { margin-bottom: 4px; }
+  .script { background: #111; color: #e5e7eb; padding: 14px 18px; border-radius: 8px; margin: 8px 0; font-family: monospace; font-size: 12px; white-space: pre-line; }
+  .time { font-weight: 700; color: #dc2626; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; }
+  th, td { border: 1px solid #d1d5db; padding: 6px 10px; text-align: left; font-size: 11px; }
+  th { background: #f3f4f6; font-weight: 600; }
+  .page-break { page-break-before: always; }
+  .checklist { list-style: none; margin: 6px 0 6px 0; }
+  .checklist li { padding: 4px 0; }
+  .checklist li::before { content: "\2610  "; font-size: 14px; }
+  .num { display: inline-block; width: 28px; height: 28px; background: #111; color: #fff; border-radius: 50%; text-align: center; line-height: 28px; font-weight: 700; font-size: 13px; margin-right: 8px; }
+</style>
+</head>
+<body>
+
+<h1>Bugathon Organizer Briefing</h1>
+<div class="subtitle">Everything you need to run the event. Read this before the day.</div>
+
+<!-- ===================== BEFORE THE DAY ===================== -->
+<h2>Before the Day</h2>
+
+<h3>What You Need Ready</h3>
+<ul class="checklist">
+  <li>Print the <strong>Scoring Sheet</strong> (bugathon-scoring-print.html) -- one copy per scorer</li>
+  <li>Print the <strong>Answer Key</strong> (bugathon-answer-key-print.html) -- one copy, keep with you</li>
+  <li>Print this briefing -- one copy for yourself</li>
+  <li>GitHub repo is private at <strong>github.com/newdudeonblock/BUGATHON</strong> -- do NOT share the link until go time</li>
+  <li>Each team needs: a laptop with Docker installed, a browser, a code editor, internet access</li>
+  <li>Decide on 4 teams of ~4 people each</li>
+  <li>Have a timer visible to everyone (phone, projector, or big screen)</li>
+</ul>
+
+<div class="box box-warn">
+  <strong>Important:</strong> The answer key and this document must NOT be visible to participants. Keep them face-down or on your personal device only.
+</div>
+
+<!-- ===================== DAY-OF SCHEDULE ===================== -->
+<h2>Day-of Schedule</h2>
+
+<table>
+  <tr><th style="width:100px">Time</th><th>What Happens</th><th>Duration</th></tr>
+  <tr><td>T+0:00</td><td>Opening briefing (read the script below aloud)</td><td>10 min</td></tr>
+  <tr><td>T+0:10</td><td>Share the repo link. Teams start. Timer begins.</td><td>--</td></tr>
+  <tr><td>T+0:10 to T+2:10</td><td><strong>Bug hunting phase.</strong> Teams find, fix, and document bugs.</td><td>2 hours</td></tr>
+  <tr><td>T+1:10</td><td>Halfway mark. Announce: "1 hour remaining."</td><td>--</td></tr>
+  <tr><td>T+1:40</td><td>Announce: "30 minutes remaining. Start wrapping up reports."</td><td>--</td></tr>
+  <tr><td>T+2:00</td><td>Announce: "10 minutes remaining."</td><td>--</td></tr>
+  <tr><td>T+2:10</td><td><strong>STOP.</strong> All work stops. Collect bug reports.</td><td>--</td></tr>
+  <tr><td>T+2:10 to T+2:20</td><td>Break. Scorers tally bug points. Teams prep presentations.</td><td>10 min</td></tr>
+  <tr><td>T+2:20 to T+3:20</td><td><strong>Presentations.</strong> 15 min per team.</td><td>1 hour</td></tr>
+  <tr><td>T+3:20 to T+3:30</td><td>Final scoring. Announce winners.</td><td>10 min</td></tr>
+</table>
+
+<!-- ===================== OPENING SCRIPT ===================== -->
+<h2>Opening Briefing Script</h2>
+<div class="box box-blue">
+<strong>Read this aloud to all teams at T+0:00:</strong>
+</div>
+
+<div class="script">"Welcome to the ARECHS Bugathon.
+
+Here's what's happening today. You're going to receive access to a real software system -- an ERP built for a manufacturing company. It has a backend server, a frontend website, a database, configuration files, and test data.
+
+The system has 13 bugs hidden in it. Some are in the code. Some are in the configuration. Some are in the test data. Some you'll only find by actually running the system and clicking through it.
+
+<strong>FORMAT:</strong>
+You have 2 hours to find, fix, and document as many bugs as you can.
+After that, each team gets 15 minutes to present your findings.
+
+<strong>SCORING:</strong>
+Bugs come in three tiers:
+  -- Easy bugs are worth 1 point each
+  -- Medium bugs are worth 3 points each
+  -- Hard bugs are worth 5 points each
+The first team to report any given bug gets a +1 bonus point.
+If you're stuck, you can ask me for a hint, but each hint costs you 1 point.
+
+<strong>BUG REPORTS:</strong>
+For each bug you find, you need to submit a complete report with 5 things:
+  1. A screenshot of the bug actually happening
+  2. Step-by-step instructions to reproduce it
+  3. Where in the code or config the problem is
+  4. What you changed to fix it
+  5. A screenshot showing it works after your fix
+If any of these 5 parts are missing, that bug scores zero. Finding a bug is not enough -- you need to prove you understand it and can fix it.
+
+<strong>TIPS I'LL GIVE YOU FOR FREE:</strong>
+  -- Don't just read code. Many bugs only show up when you RUN the system.
+  -- Don't just use the admin account. Test with different user accounts -- neha, amit, priya, varun. Some bugs only affect specific users.
+  -- Check your browser's developer tools. The Network tab is your friend.
+  -- Check configuration files, not just source code.
+  -- Try complete workflows: create something, submit it, then log in as someone else and try to approve it.
+  -- The README in the repo has setup instructions and test account credentials.
+
+<strong>TOOLS:</strong>
+  You can use whatever tools you want -- AI assistants, search engines, anything.
+  But remember: you still need screenshots and working fixes. Tools can help you find bugs, but you need to prove them.
+
+Any questions before we start?
+
+[Pause for questions]
+
+OK. The repo link is: github.com/newdudeonblock/BUGATHON
+Clone it. Run ./start.sh to get the system up. It takes about 5-10 minutes.
+Your 2 hours start NOW."
+</div>
+
+<!-- ===================== DURING THE EVENT ===================== -->
+<div class="page-break"></div>
+<h2>During the Bug Hunting Phase (2 hours)</h2>
+
+<h3>Your Role</h3>
+<ul>
+  <li><strong>Timer:</strong> Keep the clock visible. Make announcements at 1 hour, 30 min, and 10 min remaining.</li>
+  <li><strong>Hint giver:</strong> When a team asks for a hint, find the bug in the answer key, read them ONLY the yellow hint text. Mark it on the scoring sheet (-1 point).</li>
+  <li><strong>Bug verifier:</strong> When a team submits a bug report, check it against the answer key. Mark it on the scoring sheet if complete.</li>
+  <li><strong>First-find tracker:</strong> When the first team reports a specific bug, mark "+1" in the "1st?" column.</li>
+</ul>
+
+<h3>Common Things Teams Will Ask</h3>
+<table>
+  <tr><th>Question</th><th>Your Answer</th></tr>
+  <tr><td>"What's the password for the test users?"</td><td>"It's in the README. Same as the admin password: admin123"</td></tr>
+  <tr><td>"How many bugs are there?"</td><td>"13 total. Some easy, some medium, some hard."</td></tr>
+  <tr><td>"Can we use ChatGPT / Claude / Copilot?"</td><td>"Yes, you can use any tools you want."</td></tr>
+  <tr><td>"The system won't start / everything is broken"</td><td>"That might be one of the bugs. Check your configuration files carefully." (Don't help them fix M1 or M2 -- those are bugs worth points!)</td></tr>
+  <tr><td>"Is [thing] a bug or is it supposed to be that way?"</td><td>"I can't tell you that. If you think it's a bug, document it and submit the report."</td></tr>
+  <tr><td>"Can we get a hint?"</td><td>"Yes, but it costs 1 point. Which bug do you want a hint for?" Then read the hint from the answer key.</td></tr>
+  <tr><td>"Can we submit more bugs than 15?"</td><td>"The planned bugs are 15, but if you find something real that's not on the list, that's impressive. We'll evaluate it."</td></tr>
+</table>
+
+<div class="box box-yellow">
+  <strong>Setup should be smooth.</strong> Teams run <code>./start.sh</code> and the system starts automatically. If a team has trouble, it's likely a local environment issue (Docker not running, wrong Python version, port conflict). You can help with setup issues -- the real bugs are in the application, not the startup process.
+</div>
+
+<h3>Expected Timeline (what teams typically do)</h3>
+<table>
+  <tr><th>Time</th><th>What Most Teams Are Doing</th></tr>
+  <tr><td>0-15 min</td><td>Running start.sh, system boots up. Clicking around, getting oriented.</td></tr>
+  <tr><td>15-40 min</td><td>Clicking around the app. Finding M3 (wrong badge colors), M4 (blank dashboard). Some teams start scanning code with AI.</td></tr>
+  <tr><td>40-80 min</td><td>Testing different user accounts. Finding H2 (neha is broken). Testing workflows. Code scanning finds easy bugs (E1-E6).</td></tr>
+  <tr><td>80-120 min</td><td>Deep debugging. Finding H1 (approval stuck), H3 (shared masters). Code-level bugs M5, M6. Writing up reports.</td></tr>
+</table>
+
+<!-- ===================== PRESENTATIONS ===================== -->
+<h2>During Presentations (1 hour)</h2>
+
+<h3>Format</h3>
+<ul>
+  <li>Each team gets <strong>15 minutes</strong></li>
+  <li>They walk through their top findings -- not all of them, just the most interesting</li>
+  <li>They explain how they found each bug, what was tricky about it, and how they fixed it</li>
+</ul>
+
+<h3>What You're Evaluating (score 1-10 for each)</h3>
+<table>
+  <tr><th>Criteria</th><th>What "10" looks like</th><th>What "1" looks like</th></tr>
+  <tr>
+    <td><strong>Approach</strong></td>
+    <td>Had a clear strategy from the start. Divided work smartly (e.g., "you scan code, I test the UI, you try different users").</td>
+    <td>Random clicking with no plan. Everyone doing the same thing.</td>
+  </tr>
+  <tr>
+    <td><strong>Debugging skill</strong></td>
+    <td>Used browser dev tools, read logs, traced the problem from symptom to root cause. Used AI tools effectively as a starting point, not a crutch.</td>
+    <td>Just copied AI output without understanding it. Couldn't explain WHY a bug happens.</td>
+  </tr>
+  <tr>
+    <td><strong>Speed</strong></td>
+    <td>Found 12+ bugs with complete reports in 2 hours.</td>
+    <td>Found 3-4 bugs, spent most of the time stuck on setup.</td>
+  </tr>
+  <tr>
+    <td><strong>Communication</strong></td>
+    <td>Explains bugs clearly so a non-technical person understands. Good slides/screenshots. Confident delivery.</td>
+    <td>Mumbles through jargon. No visuals. Hard to follow.</td>
+  </tr>
+  <tr>
+    <td><strong>Teamwork</strong></td>
+    <td>Everyone contributed. Clear who did what. Helped each other when stuck.</td>
+    <td>One person did everything. Others sat idle.</td>
+  </tr>
+</table>
+
+<!-- ===================== AFTER THE EVENT ===================== -->
+<h2>Wrapping Up</h2>
+
+<h3>Final Scoring</h3>
+<div class="box box-green">
+  <strong>Grand Total = Bug Score (out of 39) + Presentation Score (out of 50) = out of 89</strong>
+  <br><br>
+  Add up each team's bug points (with first-find bonuses and hint penalties), then add their presentation scores.
+  Highest total wins. Tiebreaker: team that submitted their last complete bug report earliest.
+</div>
+
+<h3>Announcement Script</h3>
+<div class="script">"Great work today everyone. Let's go through the results.
+
+[Read out each team's bug count and total score]
+
+Before I announce the winner, I want to highlight some things I noticed:
+  [Call out any team that found a particularly hard bug]
+  [Call out any great presentation moments]
+  [Call out any good teamwork you observed]
+
+And the winner is... [Team Name] with [X] points!
+
+[If you want to reveal the full bug list:]
+For those curious, here are all 15 bugs and where they were hidden...
+[Walk through the answer key briefly -- this is the most educational part]"
+</div>
+
+<h3>What You're Really Evaluating (the bigger picture)</h3>
+<div class="box">
+This bugathon tests:
+<ul>
+  <li><strong>Versatility</strong> -- Can they work across backend, frontend, config, and data? Or are they one-trick ponies?</li>
+  <li><strong>Execution speed</strong> -- Do they move fast and make decisions, or do they freeze and overthink?</li>
+  <li><strong>Thought process</strong> -- Do they debug systematically (symptom -> hypothesis -> test -> verify) or randomly?</li>
+  <li><strong>Tool usage</strong> -- Do they use AI, browser tools, and search effectively? Or do they brute-force everything?</li>
+  <li><strong>Communication</strong> -- Can they explain technical problems to non-technical people?</li>
+  <li><strong>Teamwork</strong> -- Do they divide work, help each other, and coordinate?</li>
+</ul>
+<strong>Only the best move forward.</strong> The people who stand out will be the ones who combine technical skill with speed, communication, and leadership.
+</div>
+
+</body>
+</html>

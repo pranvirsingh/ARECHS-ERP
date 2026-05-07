@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ARECHS Sales Automation: Existing vs New</title>
+<style>
+  @page { size: A4; margin: 16mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 10px; color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 22px; font-weight: 700; margin-bottom: 4px; }
+  h2 { font-size: 14px; font-weight: 700; margin: 18px 0 8px; padding: 5px 10px; color: #fff; border-radius: 4px; }
+  h2.exists { background: #2563eb; }
+  h2.build { background: #dc2626; }
+  h2.phase { background: #1e293b; }
+  h3 { font-size: 11px; font-weight: 600; margin: 10px 0 4px; color: #334155; }
+  .subtitle { font-size: 12px; color: #64748b; margin-bottom: 16px; }
+  .page-break { page-break-before: always; }
+
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 14px; font-size: 9.5px; }
+  th, td { border: 1px solid #cbd5e1; padding: 5px 8px; text-align: left; vertical-align: top; }
+  th { background: #f1f5f9; font-weight: 600; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.3px; }
+
+  .tag { display: inline-block; padding: 2px 6px; border-radius: 3px; font-size: 8px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.3px; }
+  .tag-exists { background: #dbeafe; color: #1d4ed8; }
+  .tag-new { background: #fee2e2; color: #dc2626; }
+  .tag-extend { background: #fef3c7; color: #92400e; }
+
+  .callout { background: #f8fafc; border-left: 3px solid #2563eb; padding: 10px 14px; margin: 10px 0; font-size: 10px; }
+
+  .flow { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 12px 16px; margin: 10px 0; font-family: 'SF Mono', 'Fira Code', monospace; font-size: 9px; line-height: 1.8; white-space: pre-line; }
+
+  .cards { display: flex; gap: 10px; margin: 12px 0; }
+  .card { flex: 1; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px 14px; text-align: center; }
+  .card .num { font-size: 28px; font-weight: 800; line-height: 1.1; }
+  .card .label { font-size: 9px; text-transform: uppercase; letter-spacing: 0.5px; color: #64748b; margin-top: 3px; }
+  .card.blue { border-color: #93c5fd; background: #eff6ff; }
+  .card.blue .num { color: #2563eb; }
+  .card.red { border-color: #fca5a5; background: #fef2f2; }
+  .card.red .num { color: #dc2626; }
+  .card.amber { border-color: #fcd34d; background: #fffbeb; }
+  .card.amber .num { color: #d97706; }
+</style>
+</head>
+<body>
+
+<h1>Sales Pipeline: Existing Architecture vs What Needs Building</h1>
+<div class="subtitle">Lead Discovery through Close and Post-Sale -- complete capability map</div>
+
+<div class="cards">
+  <div class="card blue">
+    <div class="num">14</div>
+    <div class="label">Capabilities That Exist</div>
+  </div>
+  <div class="card amber">
+    <div class="num">6</div>
+    <div class="label">Exist but Need Wiring</div>
+  </div>
+  <div class="card red">
+    <div class="num">12</div>
+    <div class="label">Need to Build Fresh</div>
+  </div>
+</div>
+
+<h3>The Full Pipeline Flow</h3>
+<div class="flow">DISCOVER distributors/manufacturers  <strong>&rarr;</strong>  ENRICH contacts at those companies  <strong>&rarr;</strong>  OUTREACH via email/phone/WhatsApp
+    <strong>&rarr;</strong>  QUALIFY replies into leads  <strong>&rarr;</strong>  ENQUIRY + QUOTATION  <strong>&rarr;</strong>  DEAL pipeline  <strong>&rarr;</strong>  CLOSE  <strong>&rarr;</strong>  FIRST ORDER (DA)  <strong>&rarr;</strong>  RETAIN + GROW</div>
+
+<!-- ============ EXISTING ============ -->
+<h2 class="exists">What Already Exists (Built, Working)</h2>
+
+<table>
+  <tr><th style="width:30px">#</th><th style="width:180px">Capability</th><th>Where It Lives</th><th>What It Does</th></tr>
+  <tr>
+    <td>1</td>
+    <td><span class="tag tag-exists">EXISTS</span> Distributor database + discovery</td>
+    <td>Sales module (replicated from distributor discovery system)</td>
+    <td>5000+ distributors with location, revenue, industry, business units, enrichment data. Web scraping + Apollo enrichment pipeline.</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><span class="tag tag-exists">EXISTS</span> Distributor-product matching engine</td>
+    <td>Sales > matching_service.py</td>
+    <td>100-point scoring: category (40), geography (30), website quality (15), data freshness (15). Auto-selects matches above threshold.</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><span class="tag tag-exists">EXISTS</span> RA/SP tracker (pharma supply chain)</td>
+    <td>Scripts (9-stage pipeline: openFDA + DailyMed + DECRS + geocoding + Apollo)</td>
+    <td>Maps 2,197 pharma manufacturing sites across 876 companies globally. Searchable by chemistry.</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><span class="tag tag-exists">EXISTS</span> Contact enrichment via Apollo</td>
+    <td>Outreach module + enrichment_service</td>
+    <td>Finds decision-makers at target companies. Filters by seniority, department, title. Batch processing.</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><span class="tag tag-exists">EXISTS</span> Email sequences with drip automation</td>
+    <td>Outreach > sequence_service.py</td>
+    <td>Multi-step sequences: email, wait, condition (opened? replied?). Background executor every 5 min. Auto-pauses on reply/bounce.</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><span class="tag tag-exists">EXISTS</span> Email campaigns with A/B testing</td>
+    <td>Outreach module</td>
+    <td>Campaigns with variants, follow-up rules, daily limits, skip weekends, warmup system. Approval workflow for non-admin campaigns.</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><span class="tag tag-exists">EXISTS</span> Reply detection + classification</td>
+    <td>Outreach > reply_service.py</td>
+    <td>Polls Gmail every 5 min. Classifies: bounce, left-company, redirect, human reply. Extracts alternate contacts from auto-replies.</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><span class="tag tag-exists">EXISTS</span> Power dialer with AMD</td>
+    <td>Dialer module (FreeSWITCH + WebRTC)</td>
+    <td>Auto-dials from lead list. Answering machine detection (4s timeout). Human answer bridges to operator's browser softphone. Call recording.</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td><span class="tag tag-exists">EXISTS</span> Field CRM with business card OCR</td>
+    <td>CRM module (GPT-4o vision + Whisper)</td>
+    <td>Photo of business card auto-extracts name/email/phone/company. Voice notes with transcription. Offline-first mobile app.</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td><span class="tag tag-exists">EXISTS</span> WhatsApp messaging</td>
+    <td>Outreach > whatsapp_service.py (Baileys v7)</td>
+    <td>WhatsApp Web bridge. Send/receive text, image, document. Message history sync. Session persistence.</td>
+  </tr>
+  <tr>
+    <td>11</td>
+    <td><span class="tag tag-exists">EXISTS</span> Zoom call transcription</td>
+    <td>CRM module (Recall.ai integration)</td>
+    <td>Bot joins Zoom calls, records, transcribes, generates AI summary.</td>
+  </tr>
+  <tr>
+    <td>12</td>
+    <td><span class="tag tag-exists">EXISTS</span> Sales contacts, leads, enquiries, quotations</td>
+    <td>Sales module</td>
+    <td>Full CRUD + search + dedup. Lead status flow: new &rarr; contacted &rarr; qualified &rarr; converted &rarr; lost. Enquiry status: open &rarr; quoted &rarr; won &rarr; lost.</td>
+  </tr>
+  <tr>
+    <td>13</td>
+    <td><span class="tag tag-exists">EXISTS</span> Deal pipeline (Kanban)</td>
+    <td>Sales module</td>
+    <td>SalesDeal with configurable stages, value, probability, expected close. Follow-up scheduling. Activity logging.</td>
+  </tr>
+  <tr>
+    <td>14</td>
+    <td><span class="tag tag-exists">EXISTS</span> DA + Invoice + Gate Pass</td>
+    <td>Operations module</td>
+    <td>Full dispatch workflow with approval chains, line items, transport logs. Bulk CSV upload.</td>
+  </tr>
+</table>
+
+<!-- ============ WIRING ============ -->
+<div class="page-break"></div>
+<h2 style="background:#d97706;font-size:14px;font-weight:700;margin:18px 0 8px;padding:5px 10px;color:#fff;border-radius:4px;">What Exists but Needs Wiring Together</h2>
+
+<div class="callout">
+  These capabilities are built in separate modules but don't talk to each other. The work is connecting them with event triggers -- no new features, just plumbing.
+</div>
+
+<table>
+  <tr><th style="width:30px">#</th><th style="width:200px">Integration Needed</th><th>From</th><th>To</th><th>What Happens</th></tr>
+  <tr>
+    <td>1</td>
+    <td><span class="tag tag-extend">WIRE</span> Approved leads auto-create SalesContact</td>
+    <td>Discovery/enrichment</td>
+    <td>Sales module</td>
+    <td>When a lead is approved in the distributor pipeline, auto-create a SalesContact with all enriched data (name, email, company, title). Eliminates manual copy-paste.</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><span class="tag tag-extend">WIRE</span> New contact auto-enrolls in sequence</td>
+    <td>Sales module</td>
+    <td>Outreach module</td>
+    <td>SalesContact created with source=discovery triggers enrollment in product-specific cold outreach sequence.</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><span class="tag tag-extend">WIRE</span> Email reply auto-creates SalesLead</td>
+    <td>Outreach reply_service</td>
+    <td>Sales module</td>
+    <td>When reply_classification=human_reply, auto-create SalesLead with source=campaign, link to contact + reply thread.</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><span class="tag tag-extend">WIRE</span> Non-responders auto-queued for dialer</td>
+    <td>Outreach sequence</td>
+    <td>Dialer module</td>
+    <td>After email step 2 with no open/reply, auto-add contact to dialer queue (API push or shared table).</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><span class="tag tag-extend">WIRE</span> Dialer disposition auto-creates SalesActivity</td>
+    <td>Dialer call log</td>
+    <td>Sales module</td>
+    <td>Call completed with disposition (interested/callback/not_interested) auto-creates SalesActivity + SalesFollowUp if callback.</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><span class="tag tag-extend">WIRE</span> Deal Won auto-drafts DA from quotation</td>
+    <td>Sales pipeline</td>
+    <td>Operations module</td>
+    <td>Deal marked as Won: auto-create DA draft with line items from quotation + customer details + available batch assignments.</td>
+  </tr>
+</table>
+
+<!-- ============ BUILD NEW ============ -->
+<h2 class="build">What Needs to Be Built Fresh</h2>
+
+<table>
+  <tr><th style="width:30px">#</th><th style="width:200px">New Capability</th><th>Module</th><th>What It Does</th></tr>
+  <tr>
+    <td>1</td>
+    <td><span class="tag tag-new">BUILD</span> Cross-module event bus</td>
+    <td>Core</td>
+    <td>Central trigger system: when X happens in module A, fire action in module B. Foundation for all automations above. Async event queue with retry.</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><span class="tag tag-new">BUILD</span> Enquiry auto-cost calculation</td>
+    <td>Sales + Procurement</td>
+    <td>Enquiry product requirements auto-trigger cost sheet calculation from recipe + latest PO prices for raw materials. Returns landed cost per unit.</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><span class="tag tag-new">BUILD</span> Auto-populate quotation from cost sheet</td>
+    <td>Sales</td>
+    <td>Quotation draft auto-filled from enquiry line items + calculated costs + configurable margin %. Human reviews and adjusts.</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><span class="tag tag-new">BUILD</span> Quotation auto-email PDF on approve</td>
+    <td>Sales + Outreach</td>
+    <td>Approve quotation triggers: generate PDF, email to contact, create SalesDeal at "Proposal Sent" stage, enroll in follow-up sequence.</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><span class="tag tag-new">BUILD</span> Stale deal auto-follow-up</td>
+    <td>Sales + Outreach</td>
+    <td>Background job: deals untouched for N days (configurable) auto-send follow-up email to contact + reminder notification to salesperson.</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><span class="tag tag-new">BUILD</span> Deal Lost auto-win-back sequence</td>
+    <td>Sales + Outreach</td>
+    <td>Deal marked Lost: log reason, schedule re-engagement after configurable delay (e.g. 6 months), auto-enroll in win-back email sequence.</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><span class="tag tag-new">BUILD</span> WhatsApp as a sequence step type</td>
+    <td>Outreach</td>
+    <td>Add step_type="whatsapp" to OutSequenceStep. Sequence executor sends WhatsApp message via Baileys bridge instead of email.</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><span class="tag tag-new">BUILD</span> Call recording auto-transcription</td>
+    <td>Dialer</td>
+    <td>After call ends, background job runs Whisper on recording WAV, generates summary, attaches to SalesContact as SalesActivity.</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td><span class="tag tag-new">BUILD</span> Enquiry auto-checks inventory availability</td>
+    <td>Sales + Inventory</td>
+    <td>When enquiry is created with product requirements, auto-query inventory for matching finished goods batches. Show "X units available" on enquiry.</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td><span class="tag tag-new">BUILD</span> Reorder prediction</td>
+    <td>Sales</td>
+    <td>Analyze customer order history (DA dates + quantities). Predict next reorder date based on consumption rate. Auto-flag to salesperson N days before.</td>
+  </tr>
+  <tr>
+    <td>11</td>
+    <td><span class="tag tag-new">BUILD</span> Overdue payment auto-reminder</td>
+    <td>Finance + Outreach</td>
+    <td>Tally outstanding data: 30 days overdue auto-sends polite reminder email. 60 days auto-flags to finance team. Configurable thresholds.</td>
+  </tr>
+  <tr>
+    <td>12</td>
+    <td><span class="tag tag-new">BUILD</span> Cross-sell recommendation engine</td>
+    <td>Sales</td>
+    <td>Customer buys Product A: system suggests Product B based on same-industry customers who also bought B. Notify salesperson + optionally auto-enroll in cross-sell sequence.</td>
+  </tr>
+</table>
+
+<!-- ============ PAGE 3: BUILD ORDER ============ -->
+<div class="page-break"></div>
+<h2 class="phase">Build Order</h2>
+
+<div class="callout">
+  Dependencies: Event bus (New #1) is the foundation. Wiring (#1-6) needs the event bus.
+  New features (#2-12) need both the bus and the wiring.
+</div>
+
+<h3>Sprint 1: Foundation</h3>
+<table>
+  <tr><th>Item</th><th>Type</th><th>Effort</th><th>Unblocks</th></tr>
+  <tr><td>Cross-module event bus</td><td><span class="tag tag-new">BUILD</span></td><td>3-5 days</td><td>Everything else</td></tr>
+  <tr><td>Approved leads &rarr; SalesContact</td><td><span class="tag tag-extend">WIRE</span></td><td>1-2 days</td><td>Auto-enrollment in sequences</td></tr>
+  <tr><td>Email reply &rarr; SalesLead</td><td><span class="tag tag-extend">WIRE</span></td><td>1 day</td><td>Qualification flow</td></tr>
+</table>
+
+<h3>Sprint 2: Quote-to-Close Automation</h3>
+<table>
+  <tr><th>Item</th><th>Type</th><th>Effort</th><th>Unblocks</th></tr>
+  <tr><td>Enquiry auto-cost calculation</td><td><span class="tag tag-new">BUILD</span></td><td>3-4 days</td><td>Auto-quotation</td></tr>
+  <tr><td>Auto-populate quotation from cost sheet</td><td><span class="tag tag-new">BUILD</span></td><td>2-3 days</td><td>Faster quoting</td></tr>
+  <tr><td>Quotation approve &rarr; email PDF + create deal</td><td><span class="tag tag-new">BUILD</span></td><td>2 days</td><td>Pipeline automation</td></tr>
+  <tr><td>New contact auto-enrolls in sequence</td><td><span class="tag tag-extend">WIRE</span></td><td>1 day</td><td>Outreach begins automatically</td></tr>
+</table>
+
+<h3>Sprint 3: Multi-Channel</h3>
+<table>
+  <tr><th>Item</th><th>Type</th><th>Effort</th><th>Unblocks</th></tr>
+  <tr><td>Non-responders &rarr; dialer queue</td><td><span class="tag tag-extend">WIRE</span></td><td>2 days</td><td>Phone follows email automatically</td></tr>
+  <tr><td>Dialer disposition &rarr; SalesActivity</td><td><span class="tag tag-extend">WIRE</span></td><td>1 day</td><td>Call outcomes tracked in CRM</td></tr>
+  <tr><td>WhatsApp as sequence step</td><td><span class="tag tag-new">BUILD</span></td><td>3-4 days</td><td>True multi-channel sequences</td></tr>
+  <tr><td>Call recording auto-transcription</td><td><span class="tag tag-new">BUILD</span></td><td>2 days</td><td>Searchable call history</td></tr>
+</table>
+
+<h3>Sprint 4: Close + Post-Sale</h3>
+<table>
+  <tr><th>Item</th><th>Type</th><th>Effort</th><th>Unblocks</th></tr>
+  <tr><td>Deal Won &rarr; auto-draft DA</td><td><span class="tag tag-extend">WIRE</span></td><td>2 days</td><td>Order fulfillment starts automatically</td></tr>
+  <tr><td>Stale deal auto-follow-up</td><td><span class="tag tag-new">BUILD</span></td><td>1-2 days</td><td>No deals slip through cracks</td></tr>
+  <tr><td>Deal Lost &rarr; win-back sequence</td><td><span class="tag tag-new">BUILD</span></td><td>1 day</td><td>Lost deals get second chance</td></tr>
+  <tr><td>Enquiry auto-checks inventory</td><td><span class="tag tag-new">BUILD</span></td><td>1-2 days</td><td>Real-time availability on enquiries</td></tr>
+</table>
+
+<h3>Sprint 5: Intelligence</h3>
+<table>
+  <tr><th>Item</th><th>Type</th><th>Effort</th><th>Unblocks</th></tr>
+  <tr><td>Reorder prediction</td><td><span class="tag tag-new">BUILD</span></td><td>3-4 days</td><td>Proactive selling</td></tr>
+  <tr><td>Overdue payment auto-reminder</td><td><span class="tag tag-new">BUILD</span></td><td>2 days</td><td>Automated collections</td></tr>
+  <tr><td>Cross-sell recommendations</td><td><span class="tag tag-new">BUILD</span></td><td>3-5 days</td><td>Revenue growth from existing customers</td></tr>
+</table>
+
+<h2 class="phase">Summary</h2>
+
+<table>
+  <tr>
+    <th>Category</th>
+    <th>Count</th>
+    <th>Total Effort</th>
+    <th>What It Means</th>
+  </tr>
+  <tr>
+    <td><span class="tag tag-exists">EXISTS</span> Already built and working</td>
+    <td>14 capabilities</td>
+    <td>0</td>
+    <td>Discovery, email sequences, dialer, CRM, pipeline, matching, reply detection, WhatsApp -- all functional</td>
+  </tr>
+  <tr>
+    <td><span class="tag tag-extend">WIRE</span> Exists, needs connecting</td>
+    <td>6 integrations</td>
+    <td>~8-10 days</td>
+    <td>Lead sync, auto-enroll, reply-to-lead, dialer queue, call logging, deal-to-DA -- plumbing work</td>
+  </tr>
+  <tr>
+    <td><span class="tag tag-new">BUILD</span> Build from scratch</td>
+    <td>12 features</td>
+    <td>~25-35 days</td>
+    <td>Event bus, auto-costing, auto-quoting, WhatsApp sequences, transcription, reorder prediction, cross-sell</td>
+  </tr>
+  <tr style="font-weight:700">
+    <td>Total new work</td>
+    <td>18 items</td>
+    <td>~33-45 days</td>
+    <td>5 sprints to full automation from discovery to close</td>
+  </tr>
+</table>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+services:
+  postgres:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${DB_NAME:-arechs}
+      POSTGRES_USER: ${DB_USER:-arechs}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?DB_PASSWORD required}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-arechs}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DB_USER: ${DB_USER:-arechs}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: ${DB_NAME:-arechs}
+      TALLY_BRIDGE_CHEMICALS_URL: http://tally-bridge-chemicals:9090
+      TALLY_BRIDGE_RREPL_URL: http://tally-bridge-rrepl:9091
+      TALLY_BRIDGE_URL: ${TALLY_BRIDGE_URL:-http://203.115.112.60}
+      ERROR_ALERT_RECIPIENTS: ${ERROR_ALERT_RECIPIENTS:-admin@rmc.in}
+      JWT_SECRET: ${JWT_SECRET:?JWT_SECRET required}
+      JWT_ACCESS_EXPIRE_MINUTES: ${JWT_ACCESS_EXPIRE_MINUTES:-30}
+      JWT_REFRESH_EXPIRE_DAYS: ${JWT_REFRESH_EXPIRE_DAYS:-7}
+      SMTP_HOST: ${SMTP_HOST:-localhost}
+      SMTP_PORT: ${SMTP_PORT:-25}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+      SMTP_FROM: ${SMTP_FROM:-noreply@rmc.in}
+      OLD_ERP_HOST: ${OLD_ERP_HOST:-203.115.112.61}
+      OLD_ERP_PORT: ${OLD_ERP_PORT:-1433}
+      OLD_ERP_DB: ${OLD_ERP_DB:-RMCPL}
+      OLD_ERP_USER: ${OLD_ERP_USER:-sa}
+      OLD_ERP_PASSWORD: ${OLD_ERP_PASSWORD:-}
+      NEW_ERP_HOST: ${NEW_ERP_HOST:-27.107.115.66}
+      NEW_ERP_DB: ${NEW_ERP_DB:-scpl}
+    volumes:
+      - uploads:/app/uploads
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build: ./frontend
+    restart: unless-stopped
+    depends_on:
+      - backend
+    environment:
+      # Server-side rewrite target (not baked into client JS)
+      BACKEND_URL: http://backend:8000
+    ports:
+      - "3000:3000"
+
+  # Nginx reverse proxy — access everything on port 80
+  nginx:
+    build: ./nginx
+    restart: unless-stopped
+    depends_on:
+      - backend
+      - frontend
+    ports:
+      - "9000:80"
+
+  # Tally Bridge for RMCPL / SCPL (chemicals businesses)
+  # Connects to Tally at 203.115.112.60:19097
+  tally-bridge-chemicals:
+    build: ./tally-bridge
+    restart: unless-stopped
+    environment:
+      TALLY_HOST: ${TALLY_CHEMICALS_HOST:-203.115.112.60}
+      TALLY_PORT: ${TALLY_CHEMICALS_PORT:-19097}
+      DEFAULT_COMPANY: ${TALLY_CHEMICALS_DEFAULT_COMPANY:-RMCPL}
+    ports:
+      - "9090:9090"
+
+  # Tally Bridge for RREPL and other businesses
+  # Connects to a separate Tally server (address TBD)
+  tally-bridge-rrepl:
+    build: ./tally-bridge
+    restart: unless-stopped
+    environment:
+      TALLY_HOST: ${TALLY_RREPL_HOST:-0.0.0.0}
+      TALLY_PORT: ${TALLY_RREPL_PORT:-19097}
+      DEFAULT_COMPANY: ${TALLY_RREPL_DEFAULT_COMPANY:-RREPL}
+    ports:
+      - "9091:9090"
+
+volumes:
+  pgdata:
+  uploads:

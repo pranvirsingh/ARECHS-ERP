@@ -1,0 +1,161 @@
+company_name,current_type,new_classification,reason
+7-Eleven,distributor,DELETE,Retailer/pharma wholesaler/garbage
+A-S Medication Solutions,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Aldi,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Amazon.Com Services,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Amerisource Bergen,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Amerisourcebergen,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Amerisourcebergen 46122,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Amerisourcebergen Drug,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Aphena Pharma Solutions - Tennessee,distributor,DELETE,Retailer/pharma wholesaler/garbage
+BIG Lots Stores,distributor,DELETE,Retailer/pharma wholesaler/garbage
+CVS,distributor,DELETE,Retailer/pharma wholesaler/garbage
+CVS Health,distributor,DELETE,Retailer/pharma wholesaler/garbage
+CVS Pharmacy,distributor,DELETE,Retailer/pharma wholesaler/garbage
+CVS Woonsocket Prescription Center,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Cardinal Health,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Cardinal Health 107,distributor,DELETE,Retailer/pharma wholesaler/garbage
+"Cardinal Health 110, DBA Leader",distributor,DELETE,Retailer/pharma wholesaler/garbage
+"Cardinal Health 110, DBA Leader 70000",distributor,DELETE,Retailer/pharma wholesaler/garbage
+Cardinal Health 200,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Cardinal Health 414,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Cardinal Health 418,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Cardinal Health 70000,distributor,DELETE,Retailer/pharma wholesaler/garbage
+"Cardinal Health, 110 DBA Leader",distributor,DELETE,Retailer/pharma wholesaler/garbage
+Costco Wholesale,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Coupler,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Dollar General,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Family Dollar,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Family Dollar Services,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Family Dollar Stores,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Glenn,distributor,DELETE,Retailer/pharma wholesaler/garbage
+HEB,distributor,DELETE,Retailer/pharma wholesaler/garbage
+"HF Acquisition CO , DBA Healthfirst",distributor,DELETE,Retailer/pharma wholesaler/garbage
+Kroger,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Krogers,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Leader/ Cardinal Health 110,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Lidl US,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Mckesson DBA SKY Packaging,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Mckesson Medical-Surgical,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Mckesson Pharmaceutical,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Meijer,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Meijer Distribution,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Northwind Health Company,distributor,DELETE,Retailer/pharma wholesaler/garbage
+PCI Pharma Services,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Publix Super Markets,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Publix Supermarkets,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Rite AID,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Safeway,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Safeway/Albartsons,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Sam'S Club West,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Sam'S West,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Sharp Packaging Solutions,distributor,DELETE,Retailer/pharma wholesaler/garbage
+THE Kroger,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Target,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Topco,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Trader Joe'S,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Walgreen,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Walgreen Company,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Walgreens,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Walmart,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Walmart Stores,distributor,DELETE,Retailer/pharma wholesaler/garbage
+West Pharmaceutical Services,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Whole Foods Market,distributor,DELETE,Retailer/pharma wholesaler/garbage
+Arxada,distributor,COMPETITOR,"Preservatives manufacturer (phenoxyethanol, parabens)"
+Basf Care Chemicals,distributor,COMPETITOR,"UV filters (Tinosorb), preservatives, vitamin esters, polyquaternium"
+Evonik,distributor,COMPETITOR,"UV filters, preservatives (evonik personal-care)"
+Evonik Care Solutions,distributor,COMPETITOR,"Preservatives (phenoxyethanol PHENOQUIN), esters"
+Hallstar Company,distributor,COMPETITOR,"Salicylate UV absorbers, UV filters, vitamin esters"
+Innospec Performance Chemicals,distributor,COMPETITOR,"Phenoxyethanol, parabens, esters"
+Lonza Consumer Product Ingredients,distributor,COMPETITOR,"Preservatives (Geogard), benzyl alcohol"
+Lonza Personal Care,distributor,COMPETITOR,"Preservatives, benzyl alcohol"
+Sytheon,distributor,COMPETITOR,"Salicylate derivatives, specialty cosmetic actives"
+Agilex Fragrances,distributor,CUSTOMER (prospect),Fragrance house — buys aroma chemicals
+Ashland Specialty Ingredients,distributor,CUSTOMER (prospect),"Buys preservatives, polyquaternium, UV filters"
+Balchem,distributor,CUSTOMER (prospect),"Buys pharma intermediates, vitamin esters for encapsulation"
+Biospectra,distributor,CUSTOMER (prospect),"Pharma mfr — buys pharma intermediates, salicylates"
+Campo Research,distributor,CUSTOMER (prospect),"Contract formulator — buys preservatives, UV filters, actives"
+Citromax Flavors,distributor,CUSTOMER (prospect),Flavor company — buys aroma chemicals
+Clariant,distributor,CUSTOMER (prospect),"Buys preservatives, UV filters, polyquaternium"
+Colonial Chemical,distributor,CUSTOMER (prospect),Surfactant mfr — buys preservatives as co-ingredients
+David Michael &,distributor,CUSTOMER (prospect),Flavor house — buys aroma chemicals
+Fagron US,distributor,CUSTOMER (prospect),"Compounding pharma — buys pharma intermediates, preservatives"
+Frey+Lau,distributor,CUSTOMER (prospect),Fragrance/flavor house — buys aroma chemicals
+Frinton Laboratories,distributor,CUSTOMER (prospect),Custom synthesis lab — buys pharma intermediates
+Frutarom USA,distributor,CUSTOMER (prospect),"IFF subsidiary — fragrance/flavor house, buys aroma chemicals"
+Grant Industries,distributor,CUSTOMER (prospect),"Buys UV filters, zinc pyrithione for dispersions"
+Indesso,distributor,CUSTOMER (prospect),Flavor/fragrance producer — buys aroma chemicals
+Jarchem Industries,distributor,CUSTOMER (prospect),"Personal care mfr — buys esters, preservatives, vitamin esters"
+Jarchem Innovative Ingredients,distributor,CUSTOMER (prospect),"Same parent — buys vitamin esters, UV filters"
+Jeen International,distributor,CUSTOMER (prospect),"Cosmetic ingredient formulator — buys preservatives, UV filters"
+Kobo Products,distributor,CUSTOMER (prospect),"Buys UV filters, zinc pyrithione for dispersions"
+Koster Keunen,distributor,CUSTOMER (prospect),"Wax mfr — buys esters, preservatives"
+Lotioncrafter,distributor,CUSTOMER (prospect),"Small formulator — buys preservatives, UV filters, actives"
+Moellhausen,distributor,CUSTOMER (prospect),Fragrance/flavor house — buys aroma chemicals
+Pcca,distributor,CUSTOMER (prospect),"Compounding pharma — buys salicylates, preservatives, intermediates"
+Phibro Animal Health,distributor,CUSTOMER (prospect),"Animal health — buys pharma intermediates, salicylates"
+Robertet USA,distributor,CUSTOMER (prospect),Fragrance house — buys aroma chemicals
+Sensient Beauty,distributor,CUSTOMER (prospect),"Buys UV filters, preservatives, zinc pyrithione"
+Sensient Cosmetic Technologies,distributor,CUSTOMER (prospect),"Same parent — buys UV filters, preservatives"
+Sozio,distributor,CUSTOMER (prospect),Fragrance house — buys aroma chemicals
+Sunjin Beauty Science USA,distributor,CUSTOMER (prospect),"Cosmetic mfr — buys preservatives, UV filters, polyquaternium"
+Symrise USA,distributor,CUSTOMER (prospect),"Fragrance/flavor house — buys aroma chemicals, UV filters"
+Treatt USA,distributor,CUSTOMER (prospect),Flavor/fragrance company — buys aroma chemicals
+Tri-K Industries,distributor,CUSTOMER (prospect),"Personal care mfr — buys vitamin esters, preservatives"
+Ampac Fine Chemicals,distributor,MANUFACTURER (prospect),CDMO — potential customer for pharma intermediates
+Ascend Performance Materials,distributor,MANUFACTURER (prospect),Nylon/polyamide mfr — no SCPL overlap
+Atul America,distributor,MANUFACTURER (prospect),"Dyes, pigments, crop protection — no SCPL overlap"
+Basf Pharma Solutions,distributor,MANUFACTURER (prospect),Pharma excipients — potential customer
+Cordenpharma,distributor,MANUFACTURER (prospect),CDMO — potential customer for intermediates
+DOW Chemical,distributor,MANUFACTURER (prospect),"Silicones, polymers — no SCPL overlap"
+Elementis Global,distributor,MANUFACTURER (prospect),"Rheology modifiers, talc — no SCPL overlap"
+Evonik Health Care,distributor,MANUFACTURER (prospect),Pharma excipients (EUDRAGIT) — potential customer
+Gelest,distributor,MANUFACTURER (prospect),"Organosilanes, silicones — no SCPL overlap"
+Materion,distributor,MANUFACTURER (prospect),"Advanced materials, beryllium — no SCPL overlap"
+Minerals Technologies,distributor,MANUFACTURER (prospect),"Calcium carbonate, bentonite — no SCPL overlap"
+Momentive Performance Materials,distributor,MANUFACTURER (prospect),Silicones — no SCPL overlap
+SUN Chemical,distributor,MANUFACTURER (prospect),"Printing inks, pigments — no SCPL overlap"
+Seqens,distributor,MANUFACTURER (prospect),"CDMO/salicylate heritage — borderline competitor, flag for review"
+Shin-Etsu Silicones OF America,distributor,MANUFACTURER (prospect),Silicones — no SCPL overlap
+Siegfried USA,distributor,MANUFACTURER (prospect),Pharma CDMO — potential customer
+Valtris Specialty Chemicals,distributor,MANUFACTURER (prospect),PVC plasticizers — no SCPL overlap
+W.R. Grace Fine Chemicals,distributor,MANUFACTURER (prospect),"Catalysts, silica — no SCPL overlap"
+AK Scientific,distributor,MANUFACTURER (wrong tag),Fine chemical manufacturer
+Abelei Flavors,distributor,MANUFACTURER (wrong tag),Flavor manufacturer (T. Hasegawa)
+Agan Aroma & Fine Chemicals,distributor,MANUFACTURER (wrong tag),Aroma chemical manufacturer (ADAMA/Israel)
+Alfa Aesar,distributor,MANUFACTURER (wrong tag),Research chemical manufacturer (Thermo Fisher)
+Avantor,distributor,MANUFACTURER (wrong tag),Chemical manufacturer (owns VWR distributor but itself manufactures)
+BRB International,distributor,MANUFACTURER (wrong tag),Silicone/additive manufacturer (PETRONAS)
+Beantown Chemical,distributor,MANUFACTURER (wrong tag),Research chemical manufacturer
+Biosynth,distributor,MANUFACTURER (wrong tag),Life science reagent manufacturer (Switzerland)
+Cayman Chemical,distributor,MANUFACTURER (wrong tag),Biochemical manufacturer
+Chem-Impex International,distributor,MANUFACTURER (wrong tag),Research chemical manufacturer
+Columbus Chemical Industries,distributor,MANUFACTURER (wrong tag),High-purity chemical manufacturer
+Combi-Blocks,distributor,MANUFACTURER (wrong tag),Fine chemical manufacturer (drug discovery)
+Cosmetix West,distributor,MANUFACTURER (wrong tag),Contract manufacturer (cosmetics finished products)
+EMD Millipore,distributor,MANUFACTURER (wrong tag),Chemical/reagent manufacturer (Merck KGaA)
+Enamine,distributor,MANUFACTURER (wrong tag),Screening compound manufacturer (Ukraine)
+Fisher Scientific,distributor,MANUFACTURER (wrong tag),Now Thermo Fisher division (manufacturer)
+Fleurchem,distributor,MANUFACTURER (wrong tag),Flavor/fragrance ingredient manufacturer
+Floratech,distributor,MANUFACTURER (wrong tag),Botanical ingredient manufacturer (Cargill)
+Frontier Scientific,distributor,MANUFACTURER (wrong tag),Specialty chemical manufacturer
+Kensing,distributor,MANUFACTURER (wrong tag),"Specialty chemical manufacturer (vitamin E, sterols)"
+Mcintyre Group,distributor,MANUFACTURER (wrong tag),"Surfactant manufacturer (dissolved, acquired by Rhodia)"
+Mount Vernon Chemicals,distributor,MANUFACTURER (wrong tag),Chemical manufacturer (Mount Vernon Mills)
+Oakwood Chemical,distributor,MANUFACTURER (wrong tag),Fine organic chemical manufacturer
+Polarome International,distributor,MANUFACTURER (wrong tag),Fragrance/flavor chemical manufacturer
+Protameen Chemicals,distributor,MANUFACTURER (wrong tag),Personal care ingredient manufacturer
+Research Products International,distributor,MANUFACTURER (wrong tag),Lab product manufacturer
+Seppic,distributor,MANUFACTURER (wrong tag),Specialty chemical manufacturer (Air Liquide)
+Strem Chemicals,distributor,MANUFACTURER (wrong tag),Inorganic/organometallic manufacturer
+TCI America,distributor,MANUFACTURER (wrong tag),Organic reagent manufacturer (Tokyo Chemical)
+Trilogy Ingredients,distributor,MANUFACTURER (wrong tag),Flavor manufacturer
+Vivify Beauty Care,distributor,MANUFACTURER (wrong tag),Pigment/colorant manufacturer
+Vivify Specialty Ingredients,distributor,MANUFACTURER (wrong tag),Pigment/colorant manufacturer
+Aceto / Actylis,distributor,BORDERLINE,"Was distributor, now hybrid manufacturer+distributor"
+Augustus Oils,distributor,BORDERLINE,Supplier with significant UK manufacturing
+Eden Botanicals,distributor,BORDERLINE,"Niche essential oil wholesaler, not industrial scale"
+Morre-Tec Industries,distributor,BORDERLINE,Hybrid manufacturer+distributor
+Sandream Specialties,distributor,BORDERLINE,Has production capabilities (Vivify Group)
+Serina Trading Company,distributor,BORDERLINE,"Tiny South African company, out of US scope"
+Shay AND Company,distributor,BORDERLINE,"Wholesale to soap/candle makers, not industrial"

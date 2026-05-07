@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ARECHS Factory Automation Gap Analysis</title>
+<style>
+  @page { size: A4; margin: 16mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 10px; color: #1a1a1a; line-height: 1.45; }
+  h1 { font-size: 22px; font-weight: 700; margin-bottom: 2px; }
+  h2 { font-size: 14px; font-weight: 700; margin: 18px 0 6px; padding: 5px 10px; color: #fff; background: #1e293b; border-radius: 4px; }
+  h3 { font-size: 11px; font-weight: 600; margin: 10px 0 4px; color: #334155; }
+  .subtitle { font-size: 12px; color: #64748b; margin-bottom: 14px; }
+  .page-break { page-break-before: always; }
+
+  /* Summary cards */
+  .cards { display: flex; gap: 10px; margin: 12px 0; }
+  .card { flex: 1; border: 1px solid #e2e8f0; border-radius: 8px; padding: 10px 14px; text-align: center; }
+  .card .num { font-size: 28px; font-weight: 800; line-height: 1.1; }
+  .card .label { font-size: 9px; text-transform: uppercase; letter-spacing: 0.5px; color: #64748b; margin-top: 2px; }
+  .card.red { border-color: #fca5a5; background: #fef2f2; }
+  .card.red .num { color: #dc2626; }
+  .card.green { border-color: #86efac; background: #f0fdf4; }
+  .card.green .num { color: #16a34a; }
+  .card.blue { border-color: #93c5fd; background: #eff6ff; }
+  .card.blue .num { color: #2563eb; }
+  .card.amber { border-color: #fcd34d; background: #fffbeb; }
+  .card.amber .num { color: #d97706; }
+
+  /* Tables */
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 14px; font-size: 9.5px; }
+  th, td { border: 1px solid #cbd5e1; padding: 5px 7px; text-align: left; vertical-align: top; }
+  th { background: #f1f5f9; font-weight: 600; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.3px; color: #475569; }
+
+  .tag { display: inline-block; padding: 1px 6px; border-radius: 3px; font-size: 8px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.3px; }
+  .tag-human { background: #dbeafe; color: #1d4ed8; }
+  .tag-manual { background: #fee2e2; color: #dc2626; }
+  .tag-auto { background: #d1fae5; color: #059669; }
+  .tag-partial { background: #fef3c7; color: #d97706; }
+
+  .gap-row td:nth-child(4) { font-weight: 600; }
+
+  /* Scorecard */
+  .scorecard th { background: #1e293b; color: #fff; }
+  .scorecard td:last-child { font-weight: 700; }
+
+  /* Progress bars */
+  .progress-bar { height: 14px; background: #f1f5f9; border-radius: 7px; overflow: hidden; position: relative; margin: 2px 0; }
+  .progress-fill { height: 100%; border-radius: 7px; }
+  .progress-label { position: absolute; right: 4px; top: 0; line-height: 14px; font-size: 8px; font-weight: 700; color: #1e293b; }
+  .fill-red { background: #fca5a5; }
+  .fill-green { background: #86efac; }
+  .fill-blue { background: #93c5fd; }
+
+  .note { font-size: 9px; color: #64748b; font-style: italic; margin: 4px 0; }
+  .callout { background: #f8fafc; border-left: 3px solid #2563eb; padding: 8px 12px; margin: 10px 0; font-size: 10px; }
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1: EXECUTIVE SUMMARY ============ -->
+<h1>ARECHS ERP: Factory Automation Gap Analysis</h1>
+<div class="subtitle">Current State vs Target State -- Where Manual Work Can Be Eliminated</div>
+
+<div class="cards">
+  <div class="card red">
+    <div class="num">53</div>
+    <div class="label">Total Manual Steps Today</div>
+  </div>
+  <div class="card green">
+    <div class="num">19</div>
+    <div class="label">Steps That Need Humans</div>
+  </div>
+  <div class="card amber">
+    <div class="num">34</div>
+    <div class="label">Steps to Automate</div>
+  </div>
+  <div class="card blue">
+    <div class="num">2%</div>
+    <div class="label">Automated Today</div>
+  </div>
+</div>
+
+<div class="callout">
+  <strong>Bottom line:</strong> 34 of 53 factory-side steps are manual work that the system should handle automatically.
+  Humans should only make decisions (approve/reject, choose vendor, confirm physical actions).
+  Everything between decisions should flow without clicks.
+</div>
+
+<h2>Module Scorecard</h2>
+<table class="scorecard">
+  <tr>
+    <th>Module</th>
+    <th>Steps Today</th>
+    <th>Human Decisions (keep)</th>
+    <th>Should Auto (build)</th>
+    <th>Automated Today</th>
+    <th>Target Automation</th>
+  </tr>
+  <tr>
+    <td><strong>Procurement (Stores)</strong></td>
+    <td>14</td>
+    <td>5</td>
+    <td>9</td>
+    <td>
+      <div class="progress-bar"><div class="progress-fill fill-red" style="width:0%"></div><span class="progress-label">0%</span></div>
+    </td>
+    <td>
+      <div class="progress-bar"><div class="progress-fill fill-green" style="width:64%"></div><span class="progress-label">64%</span></div>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Production</strong></td>
+    <td>10</td>
+    <td>3</td>
+    <td>7</td>
+    <td>
+      <div class="progress-bar"><div class="progress-fill fill-red" style="width:10%"></div><span class="progress-label">10%</span></div>
+    </td>
+    <td>
+      <div class="progress-bar"><div class="progress-fill fill-green" style="width:70%"></div><span class="progress-label">70%</span></div>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>QC (Quality Control)</strong></td>
+    <td>7</td>
+    <td>3</td>
+    <td>4</td>
+    <td>
+      <div class="progress-bar"><div class="progress-fill fill-red" style="width:0%"></div><span class="progress-label">0%</span></div>
+    </td>
+    <td>
+      <div class="progress-bar"><div class="progress-fill fill-green" style="width:57%"></div><span class="progress-label">57%</span></div>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>QA (Quality Assurance)</strong></td>
+    <td>6</td>
+    <td>2</td>
+    <td>4</td>
+    <td>
+      <div class="progress-bar"><div class="progress-fill fill-red" style="width:0%"></div><span class="progress-label">0%</span></div>
+    </td>
+    <td>
+      <div class="progress-bar"><div class="progress-fill fill-green" style="width:67%"></div><span class="progress-label">67%</span></div>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Operations (Dispatch)</strong></td>
+    <td>7</td>
+    <td>2</td>
+    <td>5</td>
+    <td>
+      <div class="progress-bar"><div class="progress-fill fill-red" style="width:0%"></div><span class="progress-label">0%</span></div>
+    </td>
+    <td>
+      <div class="progress-bar"><div class="progress-fill fill-green" style="width:71%"></div><span class="progress-label">71%</span></div>
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Samples</strong></td>
+    <td>9</td>
+    <td>4</td>
+    <td>5</td>
+    <td>
+      <div class="progress-bar"><div class="progress-fill fill-red" style="width:0%"></div><span class="progress-label">0%</span></div>
+    </td>
+    <td>
+      <div class="progress-bar"><div class="progress-fill fill-green" style="width:56%"></div><span class="progress-label">56%</span></div>
+    </td>
+  </tr>
+</table>
+
+<!-- ============ PAGE 2: PROCUREMENT ============ -->
+<div class="page-break"></div>
+<h2>1. Procurement (Stores)</h2>
+<p class="note">Flow: Indent &rarr; PO &rarr; GRN &rarr; QC Inspection &rarr; Bill &rarr; Payment</p>
+
+<table class="gap-row">
+  <tr>
+    <th style="width:30px">#</th>
+    <th style="width:140px">Step</th>
+    <th style="width:180px">What Human SHOULD Do</th>
+    <th style="width:180px">What Human Does NOW</th>
+    <th>Gap</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Raise indent</td>
+    <td><span class="tag tag-human">DECISION</span> Decide what material, qty, urgency</td>
+    <td>Types all fields manually, clicks Create</td>
+    <td>None -- human decision needed</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Submit indent</td>
+    <td><span class="tag tag-auto">AUTO</span> Should auto-submit on save</td>
+    <td><span class="tag tag-manual">CLICK</span> Separate "Submit" button click</td>
+    <td style="color:#dc2626">Unnecessary manual step</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Approve indent (L1)</td>
+    <td><span class="tag tag-human">DECISION</span> Review and approve/reject</td>
+    <td>Clicks Approve</td>
+    <td>None -- human decision</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Approve indent (L2)</td>
+    <td><span class="tag tag-human">DECISION</span> Review and approve/reject</td>
+    <td><span class="tag tag-manual">CLICK</span> Must manually find it in pending list</td>
+    <td style="color:#dc2626">Should auto-route with push notification</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Convert to PO</td>
+    <td><span class="tag tag-auto">AUTO</span> Should auto-create PO draft</td>
+    <td><span class="tag tag-manual">CLICK + ENTRY</span> Clicks button, re-enters vendor + prices</td>
+    <td style="color:#dc2626">Should auto-create from indent + preferred vendor + last price</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>Submit PO</td>
+    <td><span class="tag tag-auto">AUTO</span> Should auto-submit</td>
+    <td><span class="tag tag-manual">CLICK</span> Separate button click</td>
+    <td style="color:#dc2626">Unnecessary manual step</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td>Approve PO</td>
+    <td><span class="tag tag-human">DECISION</span> Review vendor, price, terms</td>
+    <td>Clicks Approve</td>
+    <td>None -- human decision</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td>Send PO to supplier</td>
+    <td><span class="tag tag-auto">AUTO</span> Should auto-email PDF</td>
+    <td><span class="tag tag-manual">MANUAL</span> Manually emails/prints PO</td>
+    <td style="color:#dc2626">Should auto-email PDF to vendor on approval</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td>Record GRN</td>
+    <td><span class="tag tag-human">DECISION</span> Confirm goods arrived, check qty</td>
+    <td><span class="tag tag-manual">ENTRY</span> Types every field from scratch</td>
+    <td style="color:#dc2626">Should auto-populate from PO; human just confirms/adjusts qty</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td>QC inspection</td>
+    <td><span class="tag tag-auto">AUTO</span> Template from spec</td>
+    <td><span class="tag tag-manual">ENTRY</span> Creates inspection manually, types all fields</td>
+    <td style="color:#dc2626">Should auto-create inspection template from product spec on GRN</td>
+  </tr>
+  <tr>
+    <td>11</td>
+    <td>Goods acceptance</td>
+    <td><span class="tag tag-human">DECISION</span> Accept/reject based on QC</td>
+    <td>Clicks Accept</td>
+    <td>None -- human decision</td>
+  </tr>
+  <tr>
+    <td>12</td>
+    <td>Create bill</td>
+    <td><span class="tag tag-auto">AUTO</span> From GRN + PO</td>
+    <td><span class="tag tag-manual">ENTRY</span> Types all bill details manually</td>
+    <td style="color:#dc2626">Should auto-create from 3-way match (PO + GRN + vendor invoice)</td>
+  </tr>
+  <tr>
+    <td>13</td>
+    <td>Approve bill (3 stages)</td>
+    <td><span class="tag tag-human">DECISION</span> Verify amounts match</td>
+    <td><span class="tag tag-manual">3x CLICK</span> Each stage is a manual button</td>
+    <td style="color:#dc2626">Should auto-route between approval stages</td>
+  </tr>
+  <tr>
+    <td>14</td>
+    <td>Record payment</td>
+    <td><span class="tag tag-auto">AUTO</span> From approved bill</td>
+    <td><span class="tag tag-manual">ENTRY</span> Types payment details</td>
+    <td style="color:#dc2626">Should auto-create payment request from approved bill</td>
+  </tr>
+</table>
+
+<!-- ============ PAGE 3: PRODUCTION + QC ============ -->
+<div class="page-break"></div>
+<h2>2. Production</h2>
+<p class="note">Flow: Plan Batch &rarr; Requisition &rarr; Material Issue &rarr; Production &rarr; QC</p>
+
+<table class="gap-row">
+  <tr>
+    <th style="width:30px">#</th>
+    <th style="width:140px">Step</th>
+    <th style="width:180px">What Human SHOULD Do</th>
+    <th style="width:180px">What Human Does NOW</th>
+    <th>Gap</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Plan batch</td>
+    <td><span class="tag tag-human">DECISION</span> Decide product, qty, reactor, date</td>
+    <td>Types all fields</td>
+    <td>None -- human decision</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Create batch number</td>
+    <td><span class="tag tag-auto">AUTO</span></td>
+    <td><span class="tag tag-manual">ENTRY</span> Types batch details</td>
+    <td style="color:#dc2626">Should auto-generate from plan + recipe</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Generate requisition slip</td>
+    <td><span class="tag tag-auto">AUTO</span></td>
+    <td><span class="tag tag-partial">CLICK</span> Clicks button, system pulls from recipe</td>
+    <td style="color:#d97706">Partially auto -- still needs a click</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Send requisition to stores</td>
+    <td><span class="tag tag-auto">AUTO</span></td>
+    <td><span class="tag tag-manual">NOTHING</span> Stores has no notification</td>
+    <td style="color:#dc2626">Should auto-notify stores with material list</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Material issue by stores</td>
+    <td><span class="tag tag-human">DECISION</span> Physically issue materials</td>
+    <td><span class="tag tag-manual">ENTRY</span> Manual in separate system/paper</td>
+    <td style="color:#dc2626">Should auto-deduct inventory on confirmation click</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>RM issue voucher</td>
+    <td><span class="tag tag-auto">AUTO</span></td>
+    <td><span class="tag tag-manual">MANUAL</span> Manual creation in Tally</td>
+    <td style="color:#dc2626">Should auto-create Tally voucher from material issue</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td>Start production</td>
+    <td><span class="tag tag-human">DECISION</span> Physically start reactor</td>
+    <td>Clicks "Start" button</td>
+    <td>None -- confirms physical action</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td>Record timecycle</td>
+    <td><span class="tag tag-auto">AUTO</span> from sensors/last batch</td>
+    <td><span class="tag tag-manual">ENTRY</span> Types 11 time fields manually</td>
+    <td style="color:#dc2626">Should auto-template from last batch or IoT sensors</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td>Record output</td>
+    <td><span class="tag tag-human">DECISION</span> Enter actual qty</td>
+    <td><span class="tag tag-partial">ENTRY + AUTO</span> Types qty, system auto-calcs yield</td>
+    <td style="color:#16a34a">Partially automated (yield calc works)</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td>Send to QC</td>
+    <td><span class="tag tag-auto">AUTO</span></td>
+    <td><span class="tag tag-manual">CLICK</span> Clicks "Send to QC"</td>
+    <td style="color:#dc2626">Should auto-trigger when output recorded</td>
+  </tr>
+</table>
+
+<h2>3. QC (Quality Control)</h2>
+<p class="note">Flow: Receive Batch &rarr; Test &rarr; Enter Results &rarr; Approve/Reject</p>
+
+<table class="gap-row">
+  <tr>
+    <th style="width:30px">#</th>
+    <th style="width:140px">Step</th>
+    <th style="width:180px">What Human SHOULD Do</th>
+    <th style="width:180px">What Human Does NOW</th>
+    <th>Gap</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Receive batch</td>
+    <td><span class="tag tag-auto">AUTO</span></td>
+    <td><span class="tag tag-manual">ENTRY</span> Must manually create test record</td>
+    <td style="color:#dc2626">Should auto-create when production sends to QC</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Set up test parameters</td>
+    <td><span class="tag tag-auto">AUTO</span> From product spec</td>
+    <td><span class="tag tag-manual">ENTRY</span> Manually selects parameters</td>
+    <td style="color:#dc2626">Should auto-populate from product specification</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Run physical tests</td>
+    <td><span class="tag tag-human">PHYSICAL</span> Lab work</td>
+    <td>Does the lab work</td>
+    <td>None -- physical work</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Enter test results</td>
+    <td><span class="tag tag-human">ENTRY</span> Type numbers</td>
+    <td>Types each result value</td>
+    <td>None -- unless lab equipment exports data</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Check pass/fail</td>
+    <td><span class="tag tag-auto">AUTO</span> Compare to spec</td>
+    <td><span class="tag tag-manual">MANUAL</span> Manually compares to limits</td>
+    <td style="color:#dc2626">Should auto-check against range_from / range_to in spec</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>QC approve/reject</td>
+    <td><span class="tag tag-human">DECISION</span></td>
+    <td>Clicks Approve or Reject</td>
+    <td>None -- human decision</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td>Forward to QA</td>
+    <td><span class="tag tag-auto">AUTO</span></td>
+    <td><span class="tag tag-manual">NOTHING</span> QA must manually check</td>
+    <td style="color:#dc2626">Should auto-forward to QA queue + notify</td>
+  </tr>
+</table>
+
+<!-- ============ PAGE 4: QA + OPERATIONS + SAMPLES ============ -->
+<div class="page-break"></div>
+<h2>4. QA (Quality Assurance)</h2>
+<p class="note">Flow: Verify QC Results &rarr; Approve &rarr; COA &rarr; Stores &rarr; Ready for Dispatch</p>
+
+<table class="gap-row">
+  <tr>
+    <th style="width:30px">#</th>
+    <th style="width:140px">Step</th>
+    <th style="width:180px">What Human SHOULD Do</th>
+    <th style="width:180px">What Human Does NOW</th>
+    <th>Gap</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Receive from QC</td>
+    <td><span class="tag tag-auto">AUTO</span></td>
+    <td><span class="tag tag-manual">MANUAL</span> Manually checks for QC-approved batches</td>
+    <td style="color:#dc2626">Should auto-appear in QA queue</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Verify results</td>
+    <td><span class="tag tag-human">DECISION</span> Review QC data</td>
+    <td>Opens batch, reads results</td>
+    <td>None -- human review</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>QA approve/reject</td>
+    <td><span class="tag tag-human">DECISION</span></td>
+    <td>Clicks Approve or Reject</td>
+    <td>None -- human decision</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Generate COA</td>
+    <td><span class="tag tag-auto">AUTO</span></td>
+    <td><span class="tag tag-manual">CLICK</span> Must click "Generate COA"</td>
+    <td style="color:#dc2626">Should auto-generate on QA approval</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Move to stores</td>
+    <td><span class="tag tag-auto">AUTO</span></td>
+    <td><span class="tag tag-manual">MANUAL</span> Manual status update, no notification</td>
+    <td style="color:#dc2626">Should auto-update inventory + notify stores</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>Mark ready for dispatch</td>
+    <td><span class="tag tag-auto">AUTO</span></td>
+    <td><span class="tag tag-manual">MANUAL</span> Manual status update</td>
+    <td style="color:#dc2626">Should auto-flag when batch in stores + COA exists</td>
+  </tr>
+</table>
+
+<h2>5. Operations (Dispatch)</h2>
+<p class="note">Flow: Create DA &rarr; Approve &rarr; Dispatch &rarr; Invoice &rarr; Gate Pass</p>
+
+<table class="gap-row">
+  <tr>
+    <th style="width:30px">#</th>
+    <th style="width:140px">Step</th>
+    <th style="width:180px">What Human SHOULD Do</th>
+    <th style="width:180px">What Human Does NOW</th>
+    <th>Gap</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Create DA</td>
+    <td><span class="tag tag-human">DECISION</span> What to ship, to whom</td>
+    <td><span class="tag tag-manual">ENTRY</span> Types all fields from scratch</td>
+    <td style="color:#dc2626">Should auto-populate from order + available inventory + COA</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Submit DA</td>
+    <td><span class="tag tag-auto">AUTO</span></td>
+    <td><span class="tag tag-manual">CLICK</span> Separate button</td>
+    <td style="color:#dc2626">Should auto-submit on save</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Factory approval</td>
+    <td><span class="tag tag-human">DECISION</span> Verify stock + batch approved</td>
+    <td>Clicks Approve</td>
+    <td>None -- human decision</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Record dispatch</td>
+    <td><span class="tag tag-human">DECISION</span> Confirm truck loaded</td>
+    <td><span class="tag tag-manual">ENTRY</span> Types date, vehicle, transporter</td>
+    <td style="color:#dc2626">Should auto-populate transporter from contract</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Create invoice</td>
+    <td><span class="tag tag-auto">AUTO</span></td>
+    <td><span class="tag tag-manual">ENTRY</span> All line items retyped</td>
+    <td style="color:#dc2626">Should auto-create from DA + prices</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>Create gate pass</td>
+    <td><span class="tag tag-auto">AUTO</span></td>
+    <td><span class="tag tag-manual">ENTRY</span> Manual creation</td>
+    <td style="color:#dc2626">Should auto-create from DA + vehicle info</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td>Transport log</td>
+    <td><span class="tag tag-auto">AUTO</span></td>
+    <td><span class="tag tag-manual">ENTRY</span> Manual entry</td>
+    <td style="color:#dc2626">Should auto-create from dispatch + transporter</td>
+  </tr>
+</table>
+
+<h2>6. Samples</h2>
+<p class="note">Flow: Requisition &rarr; HOD Approve &rarr; QC Approve &rarr; Prepare &rarr; COA &rarr; Pack &rarr; Dispatch</p>
+
+<table class="gap-row">
+  <tr>
+    <th style="width:30px">#</th>
+    <th style="width:130px">Step</th>
+    <th style="width:170px">What Human SHOULD Do</th>
+    <th style="width:170px">What Human Does NOW</th>
+    <th>Gap</th>
+  </tr>
+  <tr><td>1</td><td>Create requisition</td><td><span class="tag tag-human">DECISION</span> What sample, for whom</td><td>Types all fields</td><td>None</td></tr>
+  <tr><td>2</td><td>HOD approve</td><td><span class="tag tag-human">DECISION</span></td><td>Clicks Approve</td><td>None</td></tr>
+  <tr><td>3</td><td>QC approve</td><td><span class="tag tag-human">DECISION</span></td><td>Clicks Approve</td><td>None</td></tr>
+  <tr><td>4</td><td>QC prepare sample</td><td><span class="tag tag-human">PHYSICAL</span></td><td>Manual status update</td><td>None</td></tr>
+  <tr><td>5</td><td>Attach COA</td><td><span class="tag tag-auto">AUTO</span></td><td><span class="tag tag-manual">MANUAL</span> Manually finds + attaches</td><td style="color:#dc2626">Should auto-attach from batch COA</td></tr>
+  <tr><td>6</td><td>Stores pack</td><td><span class="tag tag-human">PHYSICAL</span></td><td>Manual status update</td><td>None -- but should auto-notify dispatch</td></tr>
+  <tr><td>7</td><td>Dispatch</td><td><span class="tag tag-auto">AUTO</span></td><td><span class="tag tag-manual">MANUAL</span> Manual status</td><td style="color:#dc2626">Should auto-create gate pass</td></tr>
+  <tr><td>8</td><td>Confirm receipt</td><td><span class="tag tag-auto">AUTO</span></td><td><span class="tag tag-manual">MANUAL</span></td><td style="color:#dc2626">Should auto-track via courier</td></tr>
+  <tr><td>9</td><td>Record PO from customer</td><td><span class="tag tag-auto">AUTO</span></td><td><span class="tag tag-manual">ENTRY</span></td><td style="color:#dc2626">Should auto-create lead/enquiry in sales</td></tr>
+</table>
+
+<!-- ============ PAGE 5: WHAT TO BUILD ============ -->
+<div class="page-break"></div>
+<h2>What to Build: The 34 Automations</h2>
+
+<h3>Quick Wins (1-2 days each)</h3>
+<table>
+  <tr><th style="width:30px">#</th><th style="width:200px">Automation</th><th>Modules Involved</th><th>Eliminates</th></tr>
+  <tr><td>1</td><td>Auto-advance approval chains (approver notifications + auto-routing)</td><td>All modules</td><td>6 manual routing steps</td></tr>
+  <tr><td>2</td><td>Auto-submit on save (remove separate Submit buttons)</td><td>Procurement, Operations</td><td>3 unnecessary clicks</td></tr>
+  <tr><td>3</td><td>Auto-generate COA on QA approval</td><td>Quality</td><td>1 manual click</td></tr>
+  <tr><td>4</td><td>Auto-send to QC when output recorded</td><td>Production &rarr; Quality</td><td>1 manual click</td></tr>
+  <tr><td>5</td><td>Auto-forward to QA queue on QC approval</td><td>Quality</td><td>1 manual check</td></tr>
+  <tr><td>6</td><td>Auto-check pass/fail against spec limits</td><td>Quality</td><td>1 manual comparison</td></tr>
+</table>
+
+<h3>Medium Effort (3-5 days each)</h3>
+<table>
+  <tr><th style="width:30px">#</th><th style="width:200px">Automation</th><th>Modules Involved</th><th>Eliminates</th></tr>
+  <tr><td>7</td><td>Auto-create PO draft from approved indent (vendor + last price)</td><td>Procurement</td><td>1 full re-entry step</td></tr>
+  <tr><td>8</td><td>Auto-populate GRN from PO data</td><td>Procurement</td><td>1 full re-entry step</td></tr>
+  <tr><td>9</td><td>Auto-create QC inspection template from product spec on GRN</td><td>Procurement &rarr; Quality</td><td>1 setup step</td></tr>
+  <tr><td>10</td><td>Auto-create invoice from approved DA + prices</td><td>Operations</td><td>1 full re-entry step</td></tr>
+  <tr><td>11</td><td>Auto-create gate pass from DA + vehicle info</td><td>Operations</td><td>1 manual creation</td></tr>
+  <tr><td>12</td><td>Auto-create bill from GRN + PO + vendor invoice (3-way match)</td><td>Procurement</td><td>1 full re-entry step</td></tr>
+  <tr><td>13</td><td>Auto-create batch test record when production sends to QC</td><td>Production &rarr; Quality</td><td>1 manual creation</td></tr>
+  <tr><td>14</td><td>Auto-populate test parameters from product specification</td><td>Quality</td><td>1 selection step</td></tr>
+  <tr><td>15</td><td>Auto-update inventory on QA approval (finished goods)</td><td>Quality &rarr; Inventory</td><td>1 manual update</td></tr>
+  <tr><td>16</td><td>Auto-flag "ready for dispatch" when batch in stores + COA exists</td><td>Quality &rarr; Operations</td><td>1 manual update</td></tr>
+  <tr><td>17</td><td>Auto-notify stores on requisition creation</td><td>Production &rarr; Inventory</td><td>1 communication gap</td></tr>
+  <tr><td>18</td><td>Auto-attach COA to sample from batch</td><td>Samples &rarr; Quality</td><td>1 manual search</td></tr>
+</table>
+
+<h3>Larger Effort (1-2 weeks each)</h3>
+<table>
+  <tr><th style="width:30px">#</th><th style="width:200px">Automation</th><th>Modules Involved</th><th>Eliminates</th></tr>
+  <tr><td>19</td><td>Auto-email PO PDF to vendor on approval</td><td>Procurement</td><td>1 manual step</td></tr>
+  <tr><td>20</td><td>Auto-create Tally RM issue voucher from material issue</td><td>Production &rarr; Tally</td><td>1 dual-entry step</td></tr>
+  <tr><td>21</td><td>Auto-create Tally sales voucher from invoice</td><td>Operations &rarr; Tally</td><td>1 dual-entry step</td></tr>
+  <tr><td>22</td><td>Auto-deduct inventory on material issue confirmation</td><td>Production &rarr; Inventory</td><td>1 manual adjustment</td></tr>
+  <tr><td>23</td><td>Auto-populate DA from order + available inventory</td><td>Sales &rarr; Operations</td><td>1 full re-entry step</td></tr>
+  <tr><td>24</td><td>Auto-template timecycle from last batch of same product</td><td>Production</td><td>11 field entries</td></tr>
+  <tr><td>25</td><td>Auto-create payment request from approved bill</td><td>Procurement &rarr; Finance</td><td>1 manual entry</td></tr>
+  <tr><td>26</td><td>Auto-generate requisition slip from batch + recipe</td><td>Production</td><td>1 click</td></tr>
+  <tr><td>27</td><td>Auto-create transport log from dispatch + transporter</td><td>Operations</td><td>1 manual entry</td></tr>
+  <tr><td>28</td><td>Auto-populate transporter from contract on dispatch</td><td>Operations</td><td>1 lookup step</td></tr>
+  <tr><td>29</td><td>Auto-create gate pass for sample dispatch</td><td>Samples &rarr; Operations</td><td>1 manual creation</td></tr>
+  <tr><td>30</td><td>Auto-track sample delivery via courier API</td><td>Samples</td><td>1 manual check</td></tr>
+  <tr><td>31</td><td>Auto-create sales lead from sample PO</td><td>Samples &rarr; Sales</td><td>1 manual entry</td></tr>
+  <tr><td>32</td><td>Cross-module event bus (foundation for all triggers)</td><td>Core</td><td>Enables all of the above</td></tr>
+  <tr><td>33</td><td>Auto-generate batch number from plan + recipe</td><td>Production</td><td>1 entry step</td></tr>
+  <tr><td>34</td><td>Auto-calculate RM cost from recipe + latest PO prices</td><td>Production &rarr; Procurement</td><td>Manual cost lookup</td></tr>
+</table>
+
+<div class="callout" style="margin-top:16px">
+  <strong>Foundation required first:</strong> Item #32 (cross-module event bus) is the prerequisite for most inter-module automations.
+  Build this first, then the individual triggers become simple event handlers.
+  Quick wins #1-6 can be built without the event bus since they're within a single module.
+</div>
+
+</body>
+</html>

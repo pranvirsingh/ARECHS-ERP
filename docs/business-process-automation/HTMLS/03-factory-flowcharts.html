@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Factory Process Flowcharts</title>
+<style>
+  @page { size: A3 landscape; margin: 14mm; }
+  @media print { .page-break { page-break-before: always; } }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Inter', 'SF Pro Display', -apple-system, 'Segoe UI', sans-serif; color: #0f172a; background: #fff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  /* Header */
+  .page-header { padding: 20px 30px 14px; border-bottom: 3px solid #0f172a; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: flex-end; }
+  .page-header h1 { font-size: 26px; font-weight: 800; letter-spacing: -0.5px; }
+  .page-header .page-num { font-size: 11px; color: #64748b; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+  .page-header .tag { display: inline-block; padding: 3px 10px; border-radius: 4px; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-left: 10px; }
+  .tag-current { background: #fef2f2; color: #dc2626; border: 1px solid #fca5a5; }
+  .tag-target { background: #f0fdf4; color: #16a34a; border: 1px solid #86efac; }
+  .tag-doa { background: #eff6ff; color: #2563eb; border: 1px solid #93c5fd; }
+
+  .content { padding: 0 30px; }
+
+  /* Legend bar */
+  .legend { display: flex; gap: 20px; margin: 0 0 18px; padding: 10px 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; }
+  .legend-item { display: flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 500; color: #475569; }
+  .legend-swatch { width: 20px; height: 20px; border-radius: 5px; border: 2px solid; }
+
+  /* Flow sections */
+  .flow-section { margin-bottom: 20px; }
+  .flow-title { font-size: 14px; font-weight: 700; color: #0f172a; margin-bottom: 10px; padding-left: 4px; border-left: 4px solid #0f172a; padding: 2px 0 2px 10px; }
+
+  /* Flow container */
+  .flow { display: flex; align-items: center; flex-wrap: wrap; gap: 0; padding: 12px 8px; }
+
+  /* Node */
+  .node { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; min-width: 90px; max-width: 110px; min-height: 50px; padding: 8px 10px; border-radius: 10px; font-size: 10px; font-weight: 600; text-align: center; line-height: 1.35; position: relative; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+  .node small { font-size: 7.5px; font-weight: 400; opacity: 0.7; margin-top: 2px; display: block; }
+
+  /* Node colors */
+  .n-manual { background: #fee2e2; border: 2px solid #f87171; color: #991b1b; }
+  .n-human { background: #dbeafe; border: 2px solid #60a5fa; color: #1e40af; }
+  .n-auto { background: #d1fae5; border: 2px solid #34d399; color: #065f46; }
+  .n-tally { background: #fef3c7; border: 2px solid #fbbf24; color: #92400e; }
+  .n-new { background: #ecfdf5; border: 2.5px dashed #22c55e; color: #14532d; }
+  .n-gap { background: #fff7ed; border: 2px solid #fb923c; color: #9a3412; }
+
+  /* Arrow */
+  .arr { display: inline-flex; align-items: center; justify-content: center; width: 28px; font-size: 18px; color: #94a3b8; flex-shrink: 0; }
+  .arr-down { display: block; text-align: center; font-size: 16px; color: #94a3b8; margin: 4px 0; padding-left: 50px; }
+
+  /* Row break */
+  .flow-break { width: 100%; height: 0; }
+
+  /* Stats bar */
+  .stats { display: flex; gap: 16px; margin: 20px 0; }
+  .stat-card { flex: 1; padding: 14px 18px; border-radius: 10px; text-align: center; }
+  .stat-card .val { font-size: 32px; font-weight: 800; line-height: 1; }
+  .stat-card .lbl { font-size: 9px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; margin-top: 4px; color: inherit; opacity: 0.8; }
+  .sc-red { background: #fef2f2; border: 1px solid #fca5a5; color: #dc2626; }
+  .sc-blue { background: #eff6ff; border: 1px solid #93c5fd; color: #2563eb; }
+  .sc-green { background: #f0fdf4; border: 1px solid #86efac; color: #16a34a; }
+  .sc-gray { background: #f8fafc; border: 1px solid #e2e8f0; color: #475569; }
+  .sc-amber { background: #fffbeb; border: 1px solid #fcd34d; color: #d97706; }
+
+  /* Tables for DOA page */
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 10.5px; }
+  th { background: #0f172a; color: #fff; padding: 8px 12px; text-align: left; font-size: 9px; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 700; }
+  td { padding: 7px 12px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .td-num { text-align: center; font-weight: 700; font-size: 14px; }
+  .td-highlight { background: #d1fae5 !important; }
+  .td-red { color: #dc2626; }
+  .td-green { color: #16a34a; }
+
+  .footer-note { font-size: 9px; color: #94a3b8; text-align: right; margin-top: 8px; font-style: italic; }
+</style>
+</head>
+<body>
+
+<!-- ==================== PAGE 1: CURRENT STATE ==================== -->
+<div class="page-header">
+  <h1>Factory Process Flow <span class="tag tag-current">Current State</span></h1>
+  <span class="page-num">Page 1 of 3</span>
+</div>
+
+<div class="content">
+  <div class="legend">
+    <div class="legend-item"><div class="legend-swatch" style="background:#fee2e2;border-color:#f87171;"></div> Manual data entry</div>
+    <div class="legend-item"><div class="legend-swatch" style="background:#dbeafe;border-color:#60a5fa;"></div> Human decision</div>
+    <div class="legend-item"><div class="legend-swatch" style="background:#fef3c7;border-color:#fbbf24;"></div> Done in Tally (separate)</div>
+    <div class="legend-item"><div class="legend-swatch" style="background:#fff7ed;border-color:#fb923c;"></div> Gap / nothing happens</div>
+  </div>
+
+  <div class="stats">
+    <div class="stat-card sc-red"><div class="val">53</div><div class="lbl">Total Manual Steps</div></div>
+    <div class="stat-card sc-blue"><div class="val">19</div><div class="lbl">Human Decisions</div></div>
+    <div class="stat-card sc-amber"><div class="val">33</div><div class="lbl">Data Entry / Clicks</div></div>
+    <div class="stat-card sc-green"><div class="val">1</div><div class="lbl">Automated Step</div></div>
+  </div>
+
+  <div class="flow-section">
+    <div class="flow-title">1) Stores / Procurement</div>
+    <div class="flow">
+      <div class="node n-manual">Raise Indent<small>type all fields</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Click Submit</div><div class="arr">&rarr;</div>
+      <div class="node n-human">L1 Approve</div><div class="arr">&rarr;</div>
+      <div class="node n-human">L2 Approve<small>manually find it</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Convert to PO<small>re-enter vendor</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Submit PO</div><div class="arr">&rarr;</div>
+      <div class="node n-human">Approve PO</div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Email PO<small>manually</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Type GRN<small>from scratch</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Create QC<small>inspection</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">Accept Goods</div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Type Bill<small>from scratch</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">Approve Bill<small>x3 stages</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Type Payment</div>
+    </div>
+  </div>
+
+  <div class="flow-section">
+    <div class="flow-title">2) Production</div>
+    <div class="flow">
+      <div class="node n-manual">Plan Batch<small>type all fields</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Type Batch<small>details</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Click Generate<small>requisition</small></div><div class="arr">&rarr;</div>
+      <div class="node n-gap">No Notification<small>to stores</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Manual<small>material issue</small></div><div class="arr">&rarr;</div>
+      <div class="node n-tally">RM Voucher<small>in Tally manually</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">Start<small>production</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Type 11 Time<small>fields manually</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Type Output<small>qty</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Click Send<small>to QC</small></div>
+    </div>
+  </div>
+
+  <div class="flow-section">
+    <div class="flow-title">3) QC + QA</div>
+    <div class="flow">
+      <div class="node n-manual">Create Test<small>record manually</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Select Params<small>manually</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">Run Lab<small>Tests</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">Enter<small>Results</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Compare to<small>spec limits</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">QC Approve</div><div class="arr">&rarr;</div>
+      <div class="node n-gap">QA Manually<small>checks queue</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">QA Approve</div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Click Generate<small>COA</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Manual Update<small>to stores</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Manual Mark<small>ready dispatch</small></div>
+    </div>
+  </div>
+
+  <div class="flow-section">
+    <div class="flow-title">4) Operations (Dispatch)</div>
+    <div class="flow">
+      <div class="node n-manual">Type DA<small>from scratch</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Click Submit</div><div class="arr">&rarr;</div>
+      <div class="node n-human">Factory<small>Approve</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Type Dispatch<small>details</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Type Invoice<small>from scratch</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Create Gate<small>Pass manually</small></div><div class="arr">&rarr;</div>
+      <div class="node n-manual">Type Transport<small>Log</small></div>
+    </div>
+  </div>
+
+  <div class="footer-note">ARECHS ERP -- Factory Process Automation Analysis</div>
+</div>
+
+<!-- ==================== PAGE 2: TARGET STATE ==================== -->
+<div class="page-break"></div>
+<div class="page-header">
+  <h1>Factory Process Flow <span class="tag tag-target">Automated Target</span></h1>
+  <span class="page-num">Page 2 of 3</span>
+</div>
+
+<div class="content">
+  <div class="legend">
+    <div class="legend-item"><div class="legend-swatch" style="background:#d1fae5;border-color:#34d399;"></div> System does it automatically</div>
+    <div class="legend-item"><div class="legend-swatch" style="background:#dbeafe;border-color:#60a5fa;"></div> Human decision (kept)</div>
+    <div class="legend-item"><div class="legend-swatch" style="background:#ecfdf5;border-color:#22c55e;border-style:dashed;"></div> New automation to build</div>
+  </div>
+
+  <div class="stats">
+    <div class="stat-card sc-green"><div class="val">34</div><div class="lbl">Auto Steps (was 1)</div></div>
+    <div class="stat-card sc-blue"><div class="val">19</div><div class="lbl">Human Decisions (same)</div></div>
+    <div class="stat-card sc-gray"><div class="val">58%</div><div class="lbl">Reduction in Manual Work</div></div>
+    <div class="stat-card sc-amber"><div class="val">0</div><div class="lbl">Re-entry / Copy-Paste</div></div>
+  </div>
+
+  <div class="flow-section">
+    <div class="flow-title">1) Stores / Procurement</div>
+    <div class="flow">
+      <div class="node n-human">Decide What<small>to buy</small></div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto-Submit<small>on save</small></div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto-Route<small>to approver</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">Approve<small>Indent</small></div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto-Create PO<small>vendor + last price</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">Approve PO</div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto-Email<small>PO PDF</small></div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto-Populate<small>GRN from PO</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">Confirm Qty<small>received</small></div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto-Create QC<small>from spec</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">Accept Goods</div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto-Create Bill<small>3-way match</small></div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto-Route<small>approvals</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">Approve Bill</div>
+    </div>
+  </div>
+
+  <div class="flow-section">
+    <div class="flow-title">2) Production</div>
+    <div class="flow">
+      <div class="node n-human">Plan Batch<small>product + qty</small></div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto-Generate<small>batch + requisition</small></div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto-Notify<small>stores</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">Stores Confirms<small>material issue</small></div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto Tally<small>voucher</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">Start<small>Production</small></div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto-Template<small>timecycle</small></div><div class="arr">&rarr;</div>
+      <div class="node n-auto">Enter Output<small>auto-calc yield</small></div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto-Send<small>to QC</small></div>
+    </div>
+  </div>
+
+  <div class="flow-section">
+    <div class="flow-title">3) QC + QA</div>
+    <div class="flow">
+      <div class="node n-new">Auto-Create Test<small>from production</small></div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto-Populate<small>params from spec</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">Run Lab<small>Tests</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">Enter<small>Results</small></div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto-Check<small>pass/fail</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">QC Approve</div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto-Forward<small>to QA queue</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">QA Approve</div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto-COA<small>+ inventory</small></div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto-Flag<small>ready dispatch</small></div>
+    </div>
+  </div>
+
+  <div class="flow-section">
+    <div class="flow-title">4) Operations (Dispatch)</div>
+    <div class="flow">
+      <div class="node n-human">Decide What<small>to ship</small></div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto-Populate DA<small>from order + stock</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">Factory<small>Approve</small></div><div class="arr">&rarr;</div>
+      <div class="node n-human">Confirm<small>Dispatch</small></div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto-Invoice<small>from DA</small></div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto Gate<small>Pass</small></div><div class="arr">&rarr;</div>
+      <div class="node n-new">Auto Transport<small>Log</small></div>
+    </div>
+  </div>
+
+  <div class="footer-note">ARECHS ERP -- Factory Process Automation Analysis</div>
+</div>
+
+<!-- ==================== PAGE 3: DECISION MAKERS + DOA ==================== -->
+<div class="page-break"></div>
+<div class="page-header">
+  <h1>Decision Makers & Delegation of Authority <span class="tag tag-doa">Before vs After</span></h1>
+  <span class="page-num">Page 3 of 3</span>
+</div>
+
+<div class="content">
+
+  <div class="stats">
+    <div class="stat-card sc-red"><div class="val">38</div><div class="lbl">Manual Actions (Before)</div></div>
+    <div class="stat-card sc-green"><div class="val">16</div><div class="lbl">Manual Actions (After)</div></div>
+    <div class="stat-card sc-amber"><div class="val">23</div><div class="lbl">Handoffs (Before)</div></div>
+    <div class="stat-card sc-blue"><div class="val">10</div><div class="lbl">Decision Points (After)</div></div>
+  </div>
+
+  <table>
+    <tr>
+      <th style="width:130px">Role</th>
+      <th style="width:50px;text-align:center">Before</th>
+      <th style="width:280px">What They Do NOW</th>
+      <th style="width:50px;text-align:center">After</th>
+      <th style="width:280px">What They Do AFTER Automation</th>
+    </tr>
+    <tr>
+      <td><strong>Store Keeper</strong></td>
+      <td class="td-num td-red">8</td>
+      <td>Raises indent (types all fields), submits, converts to PO (re-types vendor), types GRN, creates inspection, types bill, types payment</td>
+      <td class="td-num td-green td-highlight">2</td>
+      <td>Raises indent (auto-populates rest). Confirms GRN qty received.</td>
+    </tr>
+    <tr>
+      <td><strong>Purchase Manager</strong></td>
+      <td class="td-num">3</td>
+      <td>Approves indent, approves PO, approves bill</td>
+      <td class="td-num">3</td>
+      <td>Same decisions. But auto-routed with notifications, no manual checking.</td>
+    </tr>
+    <tr>
+      <td><strong>Production Operator</strong></td>
+      <td class="td-num td-red">6</td>
+      <td>Creates batch, generates requisition, issues materials, types 11 timecycle fields, types output, sends to QC</td>
+      <td class="td-num td-green td-highlight">2</td>
+      <td>Plans batch (product + qty). Confirms start + records output qty.</td>
+    </tr>
+    <tr>
+      <td><strong>QC Chemist</strong></td>
+      <td class="td-num td-red">5</td>
+      <td>Creates test record, selects parameters, runs tests, enters results, checks pass/fail manually</td>
+      <td class="td-num td-green td-highlight">2</td>
+      <td>Runs tests. Enters results. Everything else auto.</td>
+    </tr>
+    <tr>
+      <td><strong>QC / QA Managers</strong></td>
+      <td class="td-num">6</td>
+      <td>QC reviews + approves. QA manually checks queue, verifies, approves, generates COA.</td>
+      <td class="td-num td-highlight">3</td>
+      <td>QC approves (auto-forwarded to them). QA approves (auto-forwarded). COA auto-generated.</td>
+    </tr>
+    <tr>
+      <td><strong>Dispatch Clerk</strong></td>
+      <td class="td-num td-red">5</td>
+      <td>Types DA from scratch, submits, types dispatch details, types invoice, creates gate pass</td>
+      <td class="td-num td-green td-highlight">1</td>
+      <td>Confirms dispatch (vehicle + date). DA auto-populated, invoice + gate pass auto-created.</td>
+    </tr>
+    <tr>
+      <td><strong>Factory Manager</strong></td>
+      <td class="td-num">2</td>
+      <td>Approves DA, approves transport bill</td>
+      <td class="td-num">2</td>
+      <td>Same decisions stay. Auto-routed.</td>
+    </tr>
+    <tr>
+      <td><strong>Accounts</strong></td>
+      <td class="td-num td-red">3</td>
+      <td>Creates invoice manually, approves bill, processes payment</td>
+      <td class="td-num td-green td-highlight">1</td>
+      <td>Approves bill. Invoice + payment auto-created.</td>
+    </tr>
+    <tr style="background:#f1f5f9;font-weight:700;font-size:12px;">
+      <td>TOTAL</td>
+      <td class="td-num" style="color:#dc2626;font-size:16px;">38</td>
+      <td></td>
+      <td class="td-num td-highlight" style="color:#16a34a;font-size:16px;">16</td>
+      <td style="color:#16a34a;">58% reduction in manual actions</td>
+    </tr>
+  </table>
+
+  <div style="margin-top:16px;">
+    <div class="flow-title">Approval Chain Handoffs: Before vs After</div>
+    <table style="margin-top:8px;">
+      <tr>
+        <th style="width:180px">Flow</th>
+        <th style="width:50px;text-align:center">Before</th>
+        <th>Before: How Handoffs Work</th>
+        <th style="width:50px;text-align:center">After</th>
+        <th>After: How Handoffs Work</th>
+      </tr>
+      <tr>
+        <td>Indent to PO</td>
+        <td class="td-num td-red">6</td>
+        <td>Each person clicks submit, next person manually finds the pending item in their list</td>
+        <td class="td-num td-green">2</td>
+        <td>Auto-routes with push notification. Approver just clicks approve/reject.</td>
+      </tr>
+      <tr>
+        <td>GRN to Payment</td>
+        <td class="td-num td-red">7</td>
+        <td>Store Keeper types GRN, separately creates QC, separately types bill, 3 approvers each manually check</td>
+        <td class="td-num td-green">3</td>
+        <td>GRN auto-populated. QC auto-created. Bill auto-created from 3-way match. Approvals auto-routed.</td>
+      </tr>
+      <tr>
+        <td>Batch to Dispatch</td>
+        <td class="td-num td-red">10</td>
+        <td>Operator clicks 4 buttons, QC chemist creates test + enters results, QC/QA managers manually check queues, clerk types DA + invoice</td>
+        <td class="td-num td-green">5</td>
+        <td>Production output auto-sends to QC. Test auto-created. Results auto-checked. QA auto-forwarded. COA + DA auto-created.</td>
+      </tr>
+      <tr style="font-weight:700;background:#f1f5f9;">
+        <td>Total Handoffs</td>
+        <td class="td-num" style="color:#dc2626;font-size:14px;">23</td>
+        <td style="color:#dc2626;">Every handoff is a manual click + the next person must go look for the item</td>
+        <td class="td-num" style="color:#16a34a;font-size:14px;">10</td>
+        <td style="color:#16a34a;">Only human decisions remain. Everything routes automatically.</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="footer-note">ARECHS ERP -- Factory Process Automation Analysis</div>
+</div>
+
+</body>
+</html>

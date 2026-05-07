@@ -1,0 +1,75 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Environment / credentials (NEVER commit)
+.env
+.env.*
+!.env.example
+!.env.production
+*.pem
+*.key
+credentials*.json
+tally-bridge/creds.txt
+tally-bridge/start-tally-companies.bat
+
+# Database files
+*.db
+*.sqlite3
+*.bak
+*.dump
+*.sql
+
+# Node / Next.js
+node_modules/
+.next/
+dist/
+out/
+
+# Uploads and backups
+uploads/
+backups/
+
+# Data dumps (too large, no code)
+_data/
+
+# Bugathon (has its own repo)
+bugathon/
+
+# Non-ERP folders
+_legacy/
+_other_projects/
+
+# Bugathon organizer docs (keep local only)
+docs/bugathon-*.pdf
+docs/bugathon-*.html
+docs/bugathon-*.md
+docs/superpowers/plans/*bugathon*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Docker
+docker-compose.override.yml
+
+# Test / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+.runtime/
+.npm-cache/
+
+# Build artifacts
+tsconfig.tsbuildinfo
+tally-bridge/_research/

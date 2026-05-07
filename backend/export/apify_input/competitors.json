@@ -1,0 +1,513 @@
+{
+  "description": "US competitors \u2014 companies manufacturing same/similar chemicals as SCPL (pharma/HPC/F&F)",
+  "title_keywords": [
+    "account",
+    "sales",
+    "business development",
+    "distribution",
+    "territory",
+    "commercial",
+    "channel"
+  ],
+  "companies": [
+    {
+      "name": "Advanced Biotech",
+      "domain": "adv-bio.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Alzo International",
+      "domain": "alzointernational.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Arch Personal Care Products",
+      "domain": "archpersonalcareproducts.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_2",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Ashland Inc.",
+      "domain": "ashland.com",
+      "verticals": [
+        "pharma",
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Axxence Corporation",
+      "domain": "axxence.de",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_3",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Basf",
+      "domain": "basf.com",
+      "verticals": [
+        "ff",
+        "pharma",
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Bedoukian Research",
+      "domain": "bedoukian.com",
+      "verticals": [
+        "ff",
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Cambrex Corporation",
+      "domain": "cambrex.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Chattem Chemicals Inc.",
+      "domain": "chattemchemicals.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_2",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Citrus AND Allied Essences",
+      "domain": "citrusandallied.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Clariant",
+      "domain": "clariant.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Croda",
+      "domain": "crodabeauty.com",
+      "verticals": [
+        "pharma",
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Dsm-Firmenich",
+      "domain": "dsm-firmenich.com",
+      "verticals": [
+        "pharma",
+        "hpc",
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Eastman Chemical Company",
+      "domain": "eastman.com",
+      "verticals": [
+        "pharma",
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Elan Chemical",
+      "domain": "elan-chemical.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_3",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Evonik Industries",
+      "domain": "evonik.com",
+      "verticals": [
+        "pharma",
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "FAR Chemical",
+      "domain": "far-chemical.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_3",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Florachem Corporation",
+      "domain": "florachem.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_3",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Gattefosse USA",
+      "domain": "gattefosse.com",
+      "verticals": [
+        "pharma",
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Hallstar Beauty",
+      "domain": "hallstarbeauty.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Hampford Research Inc.",
+      "domain": "hampfordresearch.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_3",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Inolex",
+      "domain": "inolex.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Italmatch Chemicals",
+      "domain": "italmatch.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_2",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Jost Chemical",
+      "domain": "jostchemical.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": "http://www.linkedin.com/company/jost-chemical-co-"
+    },
+    {
+      "name": "Kao Specialties Americas",
+      "domain": "chemical.kao.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_3",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Lacamas Laboratories",
+      "domain": "lacamaslabs.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_3",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "LANXESS Corporation",
+      "domain": "lanxess.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Lonza",
+      "domain": "lonza.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Lubrizol",
+      "domain": "lubrizol.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Neugen Labs LLC",
+      "domain": "neugenlabs.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_3",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Niacet Corporation",
+      "domain": "niacet.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_2",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "P2 Science Inc.",
+      "domain": "p2science.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_3",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Penta Manufacturing",
+      "domain": "pentamfg.com",
+      "verticals": [
+        "ff",
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Rita Corporation",
+      "domain": "ritacorp.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_3",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "SEQENS Pharmaceutical Solutions",
+      "domain": "pharmaceuticals.seqens.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Sharon Laboratories",
+      "domain": "sharonlab.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_3",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Solvay USA Inc.",
+      "domain": "solvay.com",
+      "verticals": [
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Spectrum Chemical MFG",
+      "domain": "spectrumchemical.com",
+      "verticals": [
+        "pharma"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Symrise",
+      "domain": "symrise.com",
+      "verticals": [
+        "ff",
+        "pharma",
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Symrise Renessenz",
+      "domain": "symrise.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Synerzine Inc.",
+      "domain": "synerzine.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_3",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "The John D. Walsh Company",
+      "domain": "johndwalsh.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_3",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Treatt USA",
+      "domain": "treatt.com",
+      "verticals": [
+        "ff"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    },
+    {
+      "name": "Vantage Specialty Chemicals",
+      "domain": "vantagegrp.com",
+      "verticals": [
+        "pharma",
+        "hpc"
+      ],
+      "tier": "tier_1",
+      "employees": null,
+      "linkedin_url": null
+    }
+  ],
+  "domains": [
+    "adv-bio.com",
+    "alzointernational.com",
+    "archpersonalcareproducts.com",
+    "ashland.com",
+    "axxence.de",
+    "basf.com",
+    "bedoukian.com",
+    "cambrex.com",
+    "chattemchemicals.com",
+    "chemical.kao.com",
+    "citrusandallied.com",
+    "clariant.com",
+    "crodabeauty.com",
+    "dsm-firmenich.com",
+    "eastman.com",
+    "elan-chemical.com",
+    "evonik.com",
+    "far-chemical.com",
+    "florachem.com",
+    "gattefosse.com",
+    "hallstarbeauty.com",
+    "hampfordresearch.com",
+    "inolex.com",
+    "italmatch.com",
+    "johndwalsh.com",
+    "jostchemical.com",
+    "lacamaslabs.com",
+    "lanxess.com",
+    "lonza.com",
+    "lubrizol.com",
+    "neugenlabs.com",
+    "niacet.com",
+    "p2science.com",
+    "pentamfg.com",
+    "pharmaceuticals.seqens.com",
+    "ritacorp.com",
+    "sharonlab.com",
+    "solvay.com",
+    "spectrumchemical.com",
+    "symrise.com",
+    "synerzine.com",
+    "treatt.com",
+    "vantagegrp.com"
+  ]
+}

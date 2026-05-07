@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sales Process Flowcharts: Current vs Automated</title>
+<style>
+  @page { size: A4 landscape; margin: 12mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; font-size: 9px; color: #1a1a1a; }
+  h1 { font-size: 20px; font-weight: 700; margin-bottom: 2px; }
+  h2 { font-size: 12px; font-weight: 700; margin: 10px 0 4px; }
+  .subtitle { font-size: 10px; color: #64748b; margin-bottom: 10px; }
+  .page-break { page-break-before: always; }
+
+  .flow-row { display: flex; align-items: center; margin: 6px 0; flex-wrap: nowrap; gap: 0; }
+  .box { display: inline-flex; align-items: center; justify-content: center; padding: 6px 10px; border-radius: 6px; font-size: 8.5px; font-weight: 500; text-align: center; min-height: 34px; max-width: 120px; line-height: 1.3; border: 1.5px solid; }
+  .arrow { font-size: 14px; color: #94a3b8; margin: 0 3px; flex-shrink: 0; }
+
+  .manual { background: #fee2e2; border-color: #fca5a5; color: #991b1b; }
+  .human { background: #dbeafe; border-color: #93c5fd; color: #1e40af; }
+  .auto { background: #d1fae5; border-color: #6ee7b7; color: #065f46; }
+  .new { background: #f0fdf4; border-color: #22c55e; color: #14532d; border-style: dashed; border-width: 2px; }
+  .disconnected { background: #fff3cd; border-color: #ffc107; color: #856404; }
+
+  .legend { display: flex; gap: 12px; margin: 8px 0 12px; flex-wrap: wrap; }
+  .legend-item { display: flex; align-items: center; gap: 4px; font-size: 8.5px; }
+  .legend-box { width: 14px; height: 14px; border-radius: 3px; border: 1.5px solid; }
+
+  .section { margin-bottom: 12px; padding: 8px 10px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fafafa; }
+  .section-title { font-size: 11px; font-weight: 700; margin-bottom: 6px; color: #0f172a; }
+
+  table { border-collapse: collapse; margin: 6px 0; font-size: 9px; width: 100%; }
+  th, td { border: 1px solid #cbd5e1; padding: 4px 8px; text-align: center; vertical-align: top; }
+  th { background: #1e293b; color: #fff; font-size: 8px; text-transform: uppercase; }
+  .highlight { background: #d1fae5; font-weight: 700; }
+  td.left { text-align: left; }
+
+  .note { font-size: 8px; color: #64748b; font-style: italic; margin-top: 4px; }
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1: CURRENT SALES FLOW ============ -->
+<h1>Sales Process Flow: CURRENT STATE</h1>
+<div class="subtitle">Red = manual data entry/action. Blue = human decision. Yellow = disconnected system (manual export/import between tools)</div>
+
+<div class="legend">
+  <div class="legend-item"><div class="legend-box manual"></div> Manual entry/click</div>
+  <div class="legend-item"><div class="legend-box human"></div> Human decision</div>
+  <div class="legend-item"><div class="legend-box auto"></div> Already automated</div>
+  <div class="legend-item"><div class="legend-box disconnected"></div> Disconnected system (manual handoff)</div>
+</div>
+
+<div class="section">
+  <div class="section-title">1) Discovery</div>
+  <div class="flow-row">
+    <div class="box manual">Trigger<br>matching run</div><span class="arrow">&rarr;</span>
+    <div class="box auto">Scoring<br>engine runs</div><span class="arrow">&rarr;</span>
+    <div class="box manual">Browse results<br>export CSV</div><span class="arrow">&rarr;</span>
+    <div class="box manual">Trigger Apollo<br>enrichment</div><span class="arrow">&rarr;</span>
+    <div class="box manual">Trigger lead<br>gen job</div><span class="arrow">&rarr;</span>
+    <div class="box human">Select leads<br>to pursue</div><span class="arrow">&rarr;</span>
+    <div class="box disconnected">Copy-paste<br>to ARECHS CRM</div>
+  </div>
+  <div class="note">6 steps. 5 manual + 1 human decision. Scoring exists but every trigger is manual. Contact sync is copy-paste.</div>
+</div>
+
+<div class="section">
+  <div class="section-title">2) First Contact (Multi-Channel)</div>
+  <div class="flow-row">
+    <div class="box manual">Select contacts<br>enroll in sequence</div><span class="arrow">&rarr;</span>
+    <div class="box auto">Email<br>sent (auto)</div><span class="arrow">&rarr;</span>
+    <div class="box auto">Follow-ups<br>(auto)</div><span class="arrow">&rarr;</span>
+    <div class="box auto">Reply detected<br>(auto)</div>
+  </div>
+  <div class="flow-row" style="margin-top:4px;">
+    <div class="box disconnected">Export CSV<br>for dialer</div><span class="arrow">&rarr;</span>
+    <div class="box disconnected">Upload to<br>dialer</div><span class="arrow">&rarr;</span>
+    <div class="box auto">Auto-dial<br>(AMD)</div><span class="arrow">&rarr;</span>
+    <div class="box human">Take live<br>call</div><span class="arrow">&rarr;</span>
+    <div class="box disconnected">Re-enter disposition<br>in ARECHS</div>
+  </div>
+  <div class="flow-row" style="margin-top:4px;">
+    <div class="box manual">Open WhatsApp<br>find contact</div><span class="arrow">&rarr;</span>
+    <div class="box manual">Type<br>message</div><span class="arrow">&rarr;</span>
+    <div class="box disconnected">Photo business<br>card (CRM app)</div><span class="arrow">&rarr;</span>
+    <div class="box disconnected">Re-enter<br>in ARECHS</div>
+  </div>
+  <div class="note">10 steps. Email sequences auto, but enrollment manual. Phone + WhatsApp are disconnected systems. Every channel handoff is manual.</div>
+</div>
+
+<div class="section">
+  <div class="section-title">3) Qualify + 4) Quote + 5) Close</div>
+  <div class="flow-row">
+    <div class="box manual">Read reply, create<br>lead manually</div><span class="arrow">&rarr;</span>
+    <div class="box human">Qualify<br>lead</div><span class="arrow">&rarr;</span>
+    <div class="box manual">Create enquiry<br>(retype data)</div><span class="arrow">&rarr;</span>
+    <div class="box manual">Check inventory<br>separately</div><span class="arrow">&rarr;</span>
+    <div class="box manual">Go to Procurement<br>create cost sheet</div><span class="arrow">&rarr;</span>
+    <div class="box manual">Type quotation<br>from scratch</div><span class="arrow">&rarr;</span>
+    <div class="box human">Set final<br>price</div><span class="arrow">&rarr;</span>
+    <div class="box manual">Download PDF<br>email manually</div>
+  </div>
+  <div class="flow-row" style="margin-top:4px;">
+    <span class="arrow">&rarr;</span>
+    <div class="box manual">Remember to<br>follow up</div><span class="arrow">&rarr;</span>
+    <div class="box manual">Create deal<br>manually</div><span class="arrow">&rarr;</span>
+    <div class="box human">Negotiate<br>terms</div><span class="arrow">&rarr;</span>
+    <div class="box human">Close<br>(won/lost)</div><span class="arrow">&rarr;</span>
+    <div class="box manual">Then manually:<br>update contact type,<br>create DA, notify ops</div>
+  </div>
+  <div class="note">13 steps. 4 human decisions + 9 manual entry steps. Quotation is fully manual. Nothing triggers automatically downstream.</div>
+</div>
+
+<div class="section">
+  <div class="section-title">6) Post-Sale</div>
+  <div class="flow-row">
+    <div class="box manual">Type DA<br>from scratch</div><span class="arrow">&rarr;</span>
+    <div class="box manual">Guess when<br>customer reorders</div><span class="arrow">&rarr;</span>
+    <div class="box manual">Check Tally<br>outstanding manually</div><span class="arrow">&rarr;</span>
+    <div class="box manual">Call customer<br>for payment</div><span class="arrow">&rarr;</span>
+    <div class="box manual" style="background:#f1f5f9;border-color:#cbd5e1;color:#64748b;">No cross-sell<br>system exists</div>
+  </div>
+  <div class="note">4 steps, all manual. No automation for retention, reorders, or cross-sell.</div>
+</div>
+
+<div style="margin-top:6px;">
+  <table style="width:auto;">
+    <tr><th>Total Steps</th><th>Human Decisions</th><th>Manual Entry/Clicks</th><th>Auto</th><th>Disconnected Handoffs</th></tr>
+    <tr><td><strong>38</strong></td><td>11</td><td>21</td><td>4 (email sequence)</td><td style="color:#856404"><strong>6</strong> (cross-system copy-paste)</td></tr>
+  </table>
+</div>
+
+<!-- ============ PAGE 2: NEW SALES FLOW ============ -->
+<div class="page-break"></div>
+<h1>Sales Process Flow: AUTOMATED (Target State)</h1>
+<div class="subtitle">Green = system does it. Blue = human decision. Dashed green = new capability. No disconnected systems -- everything flows through ARECHS.</div>
+
+<div class="legend">
+  <div class="legend-item"><div class="legend-box auto"></div> Auto (system does it)</div>
+  <div class="legend-item"><div class="legend-box human"></div> Human decision (kept)</div>
+  <div class="legend-item"><div class="legend-box new"></div> New automation to build</div>
+</div>
+
+<div class="section">
+  <div class="section-title">1) Discovery</div>
+  <div class="flow-row">
+    <div class="box new">Nightly matching<br>for all products</div><span class="arrow">&rarr;</span>
+    <div class="box new">Auto-enrich<br>top matches</div><span class="arrow">&rarr;</span>
+    <div class="box new">Auto-find<br>decision makers</div><span class="arrow">&rarr;</span>
+    <div class="box human">Approve leads<br>to pursue</div><span class="arrow">&rarr;</span>
+    <div class="box new">Auto-create<br>SalesContact</div>
+  </div>
+  <div class="note">1 human decision. 4 auto steps. Zero copy-paste.</div>
+</div>
+
+<div class="section">
+  <div class="section-title">2) First Contact (Unified Multi-Channel)</div>
+  <div class="flow-row">
+    <div class="box new">Auto-enroll in<br>product sequence</div><span class="arrow">&rarr;</span>
+    <div class="box auto">Email<br>sent</div><span class="arrow">&rarr;</span>
+    <div class="box auto">Follow-ups<br>(auto)</div><span class="arrow">&rarr;</span>
+    <div class="box new">No open? Auto-queue<br>for dialer</div><span class="arrow">&rarr;</span>
+    <div class="box auto">Auto-dial<br>(AMD)</div><span class="arrow">&rarr;</span>
+    <div class="box human">Take live<br>call</div><span class="arrow">&rarr;</span>
+    <div class="box new">Auto-log call<br>+ transcribe</div>
+  </div>
+  <div class="flow-row" style="margin-top:4px;">
+    <div class="box new">No answer? WhatsApp<br>as sequence step</div><span class="arrow">&rarr;</span>
+    <div class="box auto">Reply detected<br>+ classified</div><span class="arrow">&rarr;</span>
+    <div class="box new">Auto-create<br>SalesLead</div><span class="arrow">&rarr;</span>
+    <div class="box new">Business card OCR<br>auto-syncs contact</div>
+  </div>
+  <div class="note">2 human actions (take call, capture card). Everything else flows automatically across email &rarr; phone &rarr; WhatsApp.</div>
+</div>
+
+<div class="section">
+  <div class="section-title">3) Qualify + 4) Quote</div>
+  <div class="flow-row">
+    <div class="box human">Qualify<br>lead</div><span class="arrow">&rarr;</span>
+    <div class="box new">Auto-create<br>enquiry from lead</div><span class="arrow">&rarr;</span>
+    <div class="box new">Auto-check<br>inventory</div><span class="arrow">&rarr;</span>
+    <div class="box new">Auto-calculate<br>cost from recipe</div><span class="arrow">&rarr;</span>
+    <div class="box new">Auto-populate<br>quotation draft</div><span class="arrow">&rarr;</span>
+    <div class="box human">Set final<br>price + terms</div><span class="arrow">&rarr;</span>
+    <div class="box new">Approve: auto-email<br>PDF + create deal</div><span class="arrow">&rarr;</span>
+    <div class="box new">Auto-enroll in<br>quote follow-up</div>
+  </div>
+  <div class="note">2 human decisions (qualify, set price). 6 steps automated. Quote-to-email in one click.</div>
+</div>
+
+<div class="section">
+  <div class="section-title">5) Negotiate + Close + 6) Post-Sale</div>
+  <div class="flow-row">
+    <div class="box new">Stale deal?<br>Auto-follow-up</div><span class="arrow">&rarr;</span>
+    <div class="box human">Negotiate<br>terms</div><span class="arrow">&rarr;</span>
+    <div class="box human">Close<br>(won/lost)</div>
+  </div>
+  <div class="flow-row" style="margin-top:4px;">
+    <div style="font-size:8px;color:#059669;margin-right:6px;">If WON:</div>
+    <div class="box new">Auto-update<br>to customer</div><span class="arrow">&rarr;</span>
+    <div class="box new">Auto-draft DA<br>from quotation</div><span class="arrow">&rarr;</span>
+    <div class="box new">Auto-predict<br>reorder date</div><span class="arrow">&rarr;</span>
+    <div class="box new">Auto-chase<br>overdue payments</div><span class="arrow">&rarr;</span>
+    <div class="box new">Auto-suggest<br>cross-sell</div>
+  </div>
+  <div class="flow-row" style="margin-top:4px;">
+    <div style="font-size:8px;color:#dc2626;margin-right:6px;">If LOST:</div>
+    <div class="box new">Auto-log reason<br>+ win-back sequence</div>
+  </div>
+  <div class="note">2 human decisions (negotiate, close). All post-sale actions are automated.</div>
+</div>
+
+<!-- ============ PAGE 3: DECISION MAKERS + DOA ============ -->
+<div class="page-break"></div>
+<h1>Decision Makers and Delegation of Authority</h1>
+<div class="subtitle">Before and after automation: who is involved and what changes</div>
+
+<h2>People Involved: Before vs After</h2>
+<table>
+  <tr>
+    <th style="width:120px">Role</th>
+    <th style="width:60px">Now</th>
+    <th class="left">What They Do NOW</th>
+    <th style="width:60px">After</th>
+    <th class="left">What They Do AFTER</th>
+  </tr>
+  <tr>
+    <td><strong>Sales Rep (Field)</strong></td>
+    <td>18</td>
+    <td class="left">Manually finds leads, copy-pastes contacts between systems, enrolls in sequences, exports CSVs for dialer, uploads to dialer, types WhatsApp messages, manually creates leads from replies, re-types enquiries, manually creates cost sheets, types quotations, emails PDFs, creates deals, follows up from memory, types DAs after close</td>
+    <td class="highlight">5</td>
+    <td class="left">Approves leads to pursue. Qualifies opportunities. Sets pricing. Negotiates with customer. Closes deal. Everything else flows.</td>
+  </tr>
+  <tr>
+    <td><strong>Sales Manager</strong></td>
+    <td>4</td>
+    <td class="left">Reviews pipeline manually, approves campaigns, approves quotations, checks Tally outstanding</td>
+    <td>3</td>
+    <td class="left">Reviews pipeline (auto-updated). Approves quotations above threshold. Stale deal alerts auto-generated.</td>
+  </tr>
+  <tr>
+    <td><strong>Inside Sales / SDR</strong></td>
+    <td>6</td>
+    <td class="left">Manually triggers matching, exports results, triggers enrichment, creates lead gen jobs, manages dialer uploads, re-enters dispositions</td>
+    <td class="highlight">1</td>
+    <td class="left">Takes live phone calls when dialer connects. Everything else is automated.</td>
+  </tr>
+  <tr>
+    <td><strong>Marketing / Campaigns</strong></td>
+    <td>3</td>
+    <td class="left">Creates campaign templates, configures sequences, monitors engagement</td>
+    <td>2</td>
+    <td class="left">Creates templates and sequence logic. Monitoring is dashboard-based with auto-alerts.</td>
+  </tr>
+  <tr>
+    <td><strong>Operations Clerk</strong></td>
+    <td>3</td>
+    <td class="left">Types DA from scratch after deal closes, re-enters all line items</td>
+    <td class="highlight">1</td>
+    <td class="left">Reviews auto-drafted DA from quotation. Confirms dispatch.</td>
+  </tr>
+  <tr>
+    <td><strong>Finance / Accounts</strong></td>
+    <td>2</td>
+    <td class="left">Manually checks outstanding, manually calls customers for payment</td>
+    <td class="highlight">0</td>
+    <td class="left">Auto-reminder emails at 30/60 days. Finance only involved for escalated cases.</td>
+  </tr>
+  <tr style="font-weight:700; background:#f1f5f9;">
+    <td>TOTAL</td>
+    <td>36</td>
+    <td></td>
+    <td class="highlight">12</td>
+    <td class="left">67% reduction in manual actions</td>
+  </tr>
+</table>
+
+<h2>Delegation of Authority Chain</h2>
+
+<h3>BEFORE: 6 disconnected systems, manual handoffs everywhere</h3>
+<table>
+  <tr><th>Flow</th><th>Systems Involved</th><th>Handoffs</th></tr>
+  <tr>
+    <td>Discovery &rarr; Contact</td>
+    <td>Discovery System &rarr; (CSV export) &rarr; ARECHS Sales</td>
+    <td style="color:#dc2626">Manual CSV copy-paste</td>
+  </tr>
+  <tr>
+    <td>Contact &rarr; Email</td>
+    <td>ARECHS Sales &rarr; (manual select) &rarr; ARECHS Outreach</td>
+    <td style="color:#dc2626">Manual enrollment</td>
+  </tr>
+  <tr>
+    <td>Email &rarr; Phone</td>
+    <td>ARECHS Outreach &rarr; (CSV export) &rarr; Dialer</td>
+    <td style="color:#dc2626">Manual export + upload</td>
+  </tr>
+  <tr>
+    <td>Phone &rarr; CRM</td>
+    <td>Dialer &rarr; (manual) &rarr; ARECHS Sales</td>
+    <td style="color:#dc2626">Manual disposition re-entry</td>
+  </tr>
+  <tr>
+    <td>Reply &rarr; Lead</td>
+    <td>ARECHS Outreach &rarr; (read email, manually create) &rarr; ARECHS Sales</td>
+    <td style="color:#dc2626">Manual lead creation</td>
+  </tr>
+  <tr>
+    <td>Close &rarr; Order</td>
+    <td>ARECHS Sales &rarr; (retype everything) &rarr; ARECHS Operations</td>
+    <td style="color:#dc2626">Full re-entry of order data</td>
+  </tr>
+  <tr style="font-weight:700;background:#fef2f2;">
+    <td>Total</td><td>6 system boundaries</td><td>6 manual handoffs, each losing 15-30 min + risk of data errors</td>
+  </tr>
+</table>
+
+<h3>AFTER: Single event bus, zero manual handoffs</h3>
+<table>
+  <tr><th>Flow</th><th>How It Works</th><th>Handoffs</th></tr>
+  <tr>
+    <td>Discovery &rarr; Contact</td>
+    <td>Event: lead_approved &rarr; auto-create SalesContact</td>
+    <td style="color:#059669">Zero (event-driven)</td>
+  </tr>
+  <tr>
+    <td>Contact &rarr; Email</td>
+    <td>Event: contact_created(source=discovery) &rarr; auto-enroll in sequence</td>
+    <td style="color:#059669">Zero</td>
+  </tr>
+  <tr>
+    <td>Email &rarr; Phone</td>
+    <td>Event: sequence_step_no_response &rarr; auto-queue in dialer</td>
+    <td style="color:#059669">Zero</td>
+  </tr>
+  <tr>
+    <td>Phone &rarr; CRM</td>
+    <td>Event: call_completed(disposition) &rarr; auto-create SalesActivity</td>
+    <td style="color:#059669">Zero</td>
+  </tr>
+  <tr>
+    <td>Reply &rarr; Lead</td>
+    <td>Event: reply_classified(human) &rarr; auto-create SalesLead</td>
+    <td style="color:#059669">Zero</td>
+  </tr>
+  <tr>
+    <td>Close &rarr; Order</td>
+    <td>Event: deal_won &rarr; auto-draft DA from quotation line items</td>
+    <td style="color:#059669">Zero</td>
+  </tr>
+  <tr style="font-weight:700;background:#f0fdf4;">
+    <td>Total</td><td>1 event bus, all modules connected</td><td>0 manual handoffs</td>
+  </tr>
+</table>
+
+</body>
+</html>

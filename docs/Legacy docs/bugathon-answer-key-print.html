@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Bugathon Answer Key - ORGANIZER ONLY</title>
+<style>
+  @page { size: A4; margin: 18mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; font-size: 11px; color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 24px; font-weight: 700; margin-bottom: 2px; }
+  .warn { background: #fef2f2; border: 2px solid #dc2626; padding: 10px 14px; margin: 8px 0 18px; font-weight: 600; color: #dc2626; font-size: 13px; text-align: center; }
+  h2 { font-size: 16px; font-weight: 700; margin: 20px 0 10px; padding: 5px 10px; color: #fff; }
+  h2.hard { background: #dc2626; }
+  h2.medium { background: #d97706; }
+  h2.easy { background: #059669; }
+  h2.info { background: #374151; }
+  .bug { margin-bottom: 16px; border: 1px solid #ddd; border-radius: 6px; overflow: hidden; }
+  .bug-header { background: #f9fafb; padding: 8px 12px; border-bottom: 1px solid #ddd; }
+  .bug-id { font-weight: 700; font-size: 14px; }
+  .bug-body { padding: 10px 14px; }
+  .field { margin-bottom: 8px; }
+  .field-label { font-weight: 700; font-size: 10px; text-transform: uppercase; letter-spacing: 0.4px; color: #6b7280; margin-bottom: 2px; }
+  .field-value { font-size: 11.5px; }
+  code { background: #f3f4f6; padding: 1px 5px; border-radius: 3px; font-size: 10px; font-family: 'SF Mono', 'Fira Code', monospace; }
+  .hint-box { background: #fef9c3; border: 1px solid #eab308; padding: 8px 12px; margin-top: 8px; border-radius: 5px; font-size: 12px; }
+  .hint-box strong { color: #854d0e; }
+  .hint-label { font-size: 10px; text-transform: uppercase; font-weight: 700; color: #854d0e; letter-spacing: 0.5px; }
+  .page-break { page-break-before: always; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; }
+  th, td { border: 1px solid #ccc; padding: 5px 8px; text-align: left; font-size: 10.5px; }
+  th { background: #f5f5f5; font-weight: 600; }
+  .how-to { background: #f0fdf4; border: 1px solid #86efac; padding: 10px 14px; margin: 10px 0; border-radius: 6px; font-size: 11.5px; }
+</style>
+</head>
+<body>
+
+<h1>Bugathon Answer Key</h1>
+<div class="warn">FOR THE ORGANIZER / SCORER ONLY -- DO NOT SHARE WITH TEAMS</div>
+
+<div class="how-to">
+  <strong>How to use this document:</strong><br>
+  This lists every bug, what it looks like, and how to verify if a team found it correctly.
+  When a team asks for a <strong>hint</strong>, read them ONLY the yellow hint box text for that bug (costs them 1 point).
+  To verify a team's report, check that their description matches the "What it looks like" section.
+</div>
+
+<table>
+  <tr><th>Difficulty</th><th>How many</th><th>Points each</th><th>Total</th></tr>
+  <tr><td style="background:#fee2e2">Hard</td><td>3 bugs</td><td>5 points</td><td>15</td></tr>
+  <tr><td style="background:#fef3c7">Medium</td><td>4 bugs</td><td>3 points</td><td>12</td></tr>
+  <tr><td style="background:#d1fae5">Easy</td><td>6 bugs</td><td>1 point</td><td>6</td></tr>
+  <tr style="font-weight:700"><td>Total</td><td>13 bugs</td><td></td><td>33 points</td></tr>
+</table>
+
+<!-- ============ HARD ============ -->
+<h2 class="hard">HARD BUGS -- 5 points each</h2>
+<p style="margin:0 0 10px;font-size:11px;color:#666;">These bugs can only be found by running the system and testing with different user accounts. Reading the code alone won't reveal them.</p>
+
+<div class="bug">
+  <div class="bug-header"><span class="bug-id">H1: Approval workflow is stuck forever</span></div>
+  <div class="bug-body">
+    <div class="field">
+      <div class="field-label">What it looks like</div>
+      <div class="field-value">When someone creates a purchase request (called an "indent") and submits it for approval, the person who is supposed to approve it (varun@rmc.in) never sees it in their pending list. The request is permanently stuck. Nobody can approve or reject it.</div>
+    </div>
+    <div class="field">
+      <div class="field-label">Why it happens (for your understanding -- you don't need to explain this)</div>
+      <div class="field-value">The approval system works in steps (step 1, step 2, etc.). When a request is submitted, it starts at step 1. But someone configured the approval steps as step 2 and step 3 instead of step 1 and step 2. So the system looks for a "step 1 approver" but there is no step 1 -- it doesn't exist.</div>
+    </div>
+    <div class="field">
+      <div class="field-label">Where the problem is</div>
+      <div class="field-value">File: <code>backend/seed_test_hierarchy.py</code> around line 350. The indent approval chain has step numbers 2 and 3 instead of 1 and 2.</div>
+    </div>
+    <div class="field">
+      <div class="field-label">How to verify team found it</div>
+      <div class="field-value">Their report should mention the approval chain step numbers being wrong (2,3 instead of 1,2) OR that the seed data has incorrect step ordering. They should show a screenshot of the approval being stuck and then working after the fix.</div>
+    </div>
+    <div class="hint-box">
+      <div class="hint-label">Hint to read aloud (-1 point)</div>
+      <strong>"The approval code itself is working correctly. The problem is in the data that sets up the approval chain. Look at the step numbers."</strong>
+    </div>
+  </div>
+</div>
+
+<div class="bug">
+  <div class="bug-header"><span class="bug-id">H2: One user (Neha) can't do anything -- gets "Forbidden" on everything</span></div>
+  <div class="bug-body">
+    <div class="field">
+      <div class="field-label">What it looks like</div>
+      <div class="field-value">When you login as neha@rmc.in (she's a procurement executive), every single action gives a "403 Forbidden" error. She can't view, create, or do anything. All other users (amit, raj, varun, etc.) work fine.</div>
+    </div>
+    <div class="field">
+      <div class="field-label">Why it happens</div>
+      <div class="field-value">Neha's account is set up with a mismatch. Her "permissions" are linked to Company A (RMCPL), but her "access" is linked to Company B (SCPL). When the system checks "does Neha have permission to do this in her current company?", it finds her permissions are for a different company. So everything is denied.</div>
+    </div>
+    <div class="field">
+      <div class="field-label">Where the problem is</div>
+      <div class="field-value">File: <code>backend/seed_test_hierarchy.py</code> -- after line 251, there's an UPDATE statement that switches Neha's company access from RMCPL to SCPL.</div>
+    </div>
+    <div class="field">
+      <div class="field-label">How to verify team found it</div>
+      <div class="field-value">Their report should mention the mismatch between Neha's org_access (SCPL) and her role's company (RMCPL). They should show Neha getting 403 errors before the fix and working after.</div>
+    </div>
+    <div class="hint-box">
+      <div class="hint-label">Hint to read aloud (-1 point)</div>
+      <strong>"Neha's problem is a data mismatch. Compare which company her login session connects to versus which company her permissions are set up for."</strong>
+    </div>
+  </div>
+</div>
+
+<div class="bug">
+  <div class="bug-header"><span class="bug-id">H3: Regular users see less customer data than they should</span></div>
+  <div class="bug-body">
+    <div class="field">
+      <div class="field-label">What it looks like</div>
+      <div class="field-value">Login as the admin (superadmin) and go to Sales > Contacts. You see customers from both RMCPL and SCPL companies. Now login as priya@rmc.in (a sales manager). She only sees RMCPL customers. The business rule says RMCPL and SCPL share the same customer list -- both users should see the same data.</div>
+    </div>
+    <div class="field">
+      <div class="field-label">Why it happens</div>
+      <div class="field-value">The code that decides "show data from both companies" has an extra check that says "only do this for superadmins." Regular managers and staff are excluded from the shared view, even though the business rule says they should see it too.</div>
+    </div>
+    <div class="field">
+      <div class="field-label">Where the problem is</div>
+      <div class="field-value">File: <code>backend/app/core/dependencies.py</code> around line 207. There's a condition that says <code>and user.is_superadmin</code> which shouldn't be there.</div>
+    </div>
+    <div class="field">
+      <div class="field-label">How to verify team found it</div>
+      <div class="field-value">Their report should mention the superadmin-only restriction on shared masters. They should show priya seeing limited data before the fix and full shared data after.</div>
+    </div>
+    <div class="hint-box">
+      <div class="hint-label">Hint to read aloud (-1 point)</div>
+      <strong>"Login as both the admin and a regular manager. Go to the same contacts page. Compare how much data each one sees. Then look at the code that decides what data to show."</strong>
+    </div>
+  </div>
+</div>
+
+<!-- ============ MEDIUM ============ -->
+<div class="page-break"></div>
+<h2 class="medium">MEDIUM BUGS -- 3 points each</h2>
+<p style="margin:0 0 10px;font-size:11px;color:#666;">The first two will hit teams during setup. The rest require clicking through the app.</p>
+
+<div class="bug">
+  <div class="bug-header"><span class="bug-id">M3: Approved items show RED, rejected items show GREEN (colors swapped)</span></div>
+  <div class="bug-body">
+    <div class="field">
+      <div class="field-label">What it looks like</div>
+      <div class="field-value">On the Procurement > Indents page, the colored status labels are backwards. "Approved" items have red tags (which usually means error/bad) and "Rejected" items have green tags (which usually means success/good).</div>
+    </div>
+    <div class="field">
+      <div class="field-label">Where the problem is</div>
+      <div class="field-value">File: <code>frontend/app/(app)/procurement/indents/page.tsx</code> lines 34-35. The color assignments for "approved" and "rejected" are swapped.</div>
+    </div>
+    <div class="hint-box">
+      <div class="hint-label">Hint to read aloud (-1 point)</div>
+      <strong>"Look at the indents page. Do the colors of the status labels match what you'd expect?"</strong>
+    </div>
+  </div>
+</div>
+
+<div class="bug">
+  <div class="bug-header"><span class="bug-id">M4: Dashboard is completely blank after login</span></div>
+  <div class="bug-body">
+    <div class="field">
+      <div class="field-label">What it looks like</div>
+      <div class="field-value">When you login and land on the home dashboard, all the number cards and pending approvals sections are empty. No error message is shown -- it just looks like there's no data.</div>
+    </div>
+    <div class="field">
+      <div class="field-label">Why it happens</div>
+      <div class="field-value">The frontend is calling a slightly wrong URL for the dashboard data (there's a typo in the web address). The server returns "not found" but the frontend silently ignores the error and shows blank instead.</div>
+    </div>
+    <div class="field">
+      <div class="field-label">Where the problem is</div>
+      <div class="field-value">File: <code>frontend/app/(app)/dashboard/page.tsx</code> -- the API URL has a typo (extra "s" or wrong path).</div>
+    </div>
+    <div class="hint-box">
+      <div class="hint-label">Hint to read aloud (-1 point)</div>
+      <strong>"Open the browser's developer tools (F12), go to the Network tab, and refresh the dashboard. Look for any failed requests shown in red."</strong>
+    </div>
+  </div>
+</div>
+
+<div class="bug">
+  <div class="bug-header"><span class="bug-id">M5: Server crashes when approving something that doesn't exist</span></div>
+  <div class="bug-body">
+    <div class="field">
+      <div class="field-label">What it looks like</div>
+      <div class="field-value">If you try to approve a request using a bad or deleted ID, the server crashes with a "500 Internal Server Error" instead of showing a helpful "not found" message.</div>
+    </div>
+    <div class="field">
+      <div class="field-label">Where the problem is</div>
+      <div class="field-value">File: <code>backend/app/core/services/approval_service.py</code> line 72. Uses a function that crashes when it finds nothing instead of one that returns empty gracefully.</div>
+    </div>
+    <div class="hint-box">
+      <div class="hint-label">Hint to read aloud (-1 point)</div>
+      <strong>"What happens when the system tries to find an approval record that doesn't exist? Does it crash or handle it gracefully?"</strong>
+    </div>
+  </div>
+</div>
+
+<div class="bug">
+  <div class="bug-header"><span class="bug-id">M6: Purchase Orders page crashes or shows missing data</span></div>
+  <div class="bug-body">
+    <div class="field">
+      <div class="field-label">What it looks like</div>
+      <div class="field-value">When you open Procurement > Purchase Orders, the page either crashes completely (500 error) or shows purchase orders with all their item details missing.</div>
+    </div>
+    <div class="field">
+      <div class="field-label">Why it happens</div>
+      <div class="field-value">The backend code that fetches the list of purchase orders forgets to also load the related "items" data. In this type of system (async database), you have to explicitly tell it to load related data upfront -- it can't fetch it later on demand.</div>
+    </div>
+    <div class="field">
+      <div class="field-label">Where the problem is</div>
+      <div class="field-value">File: <code>backend/app/modules/procurement/services.py</code> -- the <code>list_pos()</code> method is missing a "selectinload" option for items.</div>
+    </div>
+    <div class="hint-box">
+      <div class="hint-label">Hint to read aloud (-1 point)</div>
+      <strong>"Compare how the indents list loads its items versus how the purchase orders list does it. One of them is missing something."</strong>
+    </div>
+  </div>
+</div>
+
+<!-- ============ EASY ============ -->
+<div class="page-break"></div>
+<h2 class="easy">EASY BUGS -- 1 point each</h2>
+<p style="margin:0 0 10px;font-size:11px;color:#666;">These are code-level issues. Teams using AI code scanning tools will find these quickly.</p>
+
+<div class="bug">
+  <div class="bug-header"><span class="bug-id">E1: Incorrect timestamp format in quality module (3 places)</span></div>
+  <div class="bug-body">
+    <div class="field-value">File: <code>backend/app/modules/quality/services.py</code> lines 270, 285, 318. Uses an outdated way to get the current time that doesn't include timezone information.</div>
+    <div class="hint-box"><div class="hint-label">Hint</div><strong>"Search the code for 'utcnow' -- it's an outdated function."</strong></div>
+  </div>
+</div>
+
+<div class="bug">
+  <div class="bug-header"><span class="bug-id">E2: Incorrect timestamp format in admin module (2 places)</span></div>
+  <div class="bug-body">
+    <div class="field-value">File: <code>backend/app/modules/admin/router.py</code> lines 705, 710. Same issue as E1 in a different file.</div>
+    <div class="hint-box"><div class="hint-label">Hint</div><strong>"Same issue as E1, different file. Search for 'utcnow' across the whole codebase."</strong></div>
+  </div>
+</div>
+
+<div class="bug">
+  <div class="bug-header"><span class="bug-id">E3: System accepts impossible time values like "99:99"</span></div>
+  <div class="bug-body">
+    <div class="field-value">File: <code>backend/app/modules/production/services.py</code> lines 51-55. A function that parses time strings doesn't check if the hour is 0-23 or minute is 0-59.</div>
+    <div class="hint-box"><div class="hint-label">Hint</div><strong>"Look at the function that converts text like '14:30' into a time. What if someone types '99:99'?"</strong></div>
+  </div>
+</div>
+
+<div class="bug">
+  <div class="bug-header"><span class="bug-id">E4: Timeout safety feature exists but is never turned on</span></div>
+  <div class="bug-body">
+    <div class="field-value">File: <code>backend/app/modules/reporting/text_to_sql.py</code> line 144. A function accepts a "timeout" setting but never actually applies it. Long-running database queries will run forever.</div>
+    <div class="hint-box"><div class="hint-label">Hint</div><strong>"A function accepts a timeout parameter. Trace the code -- is the timeout actually used anywhere?"</strong></div>
+  </div>
+</div>
+
+<div class="bug">
+  <div class="bug-header"><span class="bug-id">E5: Changing filters on page 2 doesn't go back to page 1</span></div>
+  <div class="bug-body">
+    <div class="field-value">Multiple frontend list pages. When you're on page 2 and change a filter or search term, the data reloads but the page stays on 2 instead of resetting to 1. This can show wrong or empty results.</div>
+    <div class="hint-box"><div class="hint-label">Hint</div><strong>"Navigate to page 2 of any list, then change a filter. What page are you on now?"</strong></div>
+  </div>
+</div>
+
+<div class="bug">
+  <div class="bug-header"><span class="bug-id">E6: Vendor list shows blank page when there's an error (no error message)</span></div>
+  <div class="bug-body">
+    <div class="field-value">File: <code>frontend/app/(app)/procurement/vendors/page.tsx</code>. When the vendor data fails to load (e.g., server is down), the page shows a blank list with no error message. The user has no idea what went wrong.</div>
+    <div class="hint-box"><div class="hint-label">Hint</div><strong>"What does the user see if the vendor API call fails? Is there any error message?"</strong></div>
+  </div>
+</div>
+
+<!-- ============ DISCOVERY MAP ============ -->
+<h2 class="info">When Teams Typically Find Each Bug</h2>
+<table>
+  <tr><th>When</th><th>Bugs</th><th>Points</th></tr>
+  <tr><td><strong>First click-through</strong> -- visible immediately in the UI</td><td>M3 (wrong colors), M4 (blank dashboard), E5 (pagination)</td><td>7</td></tr>
+  <tr><td><strong>Testing different users</strong> -- must login as non-admin accounts</td><td>H2 (neha forbidden), H3 (limited data)</td><td>10</td></tr>
+  <tr><td><strong>Testing workflows</strong> -- must create, submit, and try to approve</td><td>H1 (approval stuck)</td><td>5</td></tr>
+  <tr><td><strong>Code scanning</strong> -- reading the code or using AI tools</td><td>M5 (crash), M6 (PO crash), E1-E4, E6</td><td>11</td></tr>
+  <tr style="font-weight:700"><td>Total</td><td>13 bugs</td><td>33</td></tr>
+</table>
+
+</body>
+</html>

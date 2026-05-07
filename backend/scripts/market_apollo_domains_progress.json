@@ -1,0 +1,772 @@
+{
+  "processed": {
+    "ab802c79-4cde-4f97-9ac8-dd9e58d2047d": {
+      "status": "skipped",
+      "name": "76162"
+    },
+    "acb859ff-c22b-47c5-a52f-9a54cfb321af": {
+      "status": "skipped",
+      "name": "83569"
+    },
+    "cf548303-b941-4a14-b923-b03639a40505": {
+      "status": "no_match",
+      "name": "Absorblab"
+    },
+    "445856e2-0535-4d1f-a09d-75f3454c8bb8": {
+      "status": "no_match",
+      "name": "Actavis Elizabeth"
+    },
+    "c91a891d-ae69-4868-9a86-cc8ad041badc": {
+      "status": "no_match",
+      "name": "Actavis Labs FL"
+    },
+    "f2cdcfbd-e2a6-4986-95cf-90f6e17c49e0": {
+      "status": "no_match",
+      "name": "Actavis MID Atlantic"
+    },
+    "c3500892-2ffc-4c3c-9ae1-35b1a4881893": {
+      "status": "no_match",
+      "name": "Aikm Product"
+    },
+    "0137da50-7e55-4fc2-815f-0991ed49b9ee": {
+      "status": "no_match",
+      "name": "Aldama Pharmaceuticals"
+    },
+    "2da625ba-e046-4b67-8f33-f51b28bd5de0": {
+      "status": "no_match",
+      "name": "Altona Cosmetics Technology Sanayi VE Ticaret Anonim Sirketi"
+    },
+    "f56b510f-0a4c-49d0-a3e7-f333ec9bd81e": {
+      "status": "no_match",
+      "name": "Atosafe"
+    },
+    "b1f50d78-921a-4da7-ac73-a5bcdfd88222": {
+      "status": "no_match",
+      "name": "Dongguan Haiyi Cosmetics"
+    },
+    "57b623f0-3d03-4ac4-886b-4569b2af2a78": {
+      "status": "no_match",
+      "name": "Everlaan Organics"
+    },
+    "9813b552-8510-419b-a635-cb78475d06d6": {
+      "status": "no_match",
+      "name": "Excelvision"
+    },
+    "53b0ce09-4942-476c-9a25-a02c39dc4fc0": {
+      "status": "no_match",
+      "name": "Guangdong Bisutang Biotechnology"
+    },
+    "a8b67186-1734-4e99-a136-33497b76fd9f": {
+      "status": "no_match",
+      "name": "Guangdong Meizhiyuan Biotechnology"
+    },
+    "ba55d8f3-6e0a-4f0e-837f-5b08183b56ec": {
+      "status": "no_match",
+      "name": "Guangdong Youbaijia Cosmetic Industry"
+    },
+    "9cf88297-85d0-45d1-b1ae-6938d85daf3f": {
+      "status": "no_match",
+      "name": "Guangzhou Fantesy Biotechnology"
+    },
+    "daccbfda-5616-4d87-af07-d96c77a7df3d": {
+      "status": "no_match",
+      "name": "Guangzhou Jingliang Cosmetics"
+    },
+    "a37e9528-dd36-478f-9f3c-034f8c89e433": {
+      "status": "no_match",
+      "name": "Guangzhou Meijiao Medical Biotechnology"
+    },
+    "3ad6ec05-5f9c-43fb-833e-1a967ce8afa5": {
+      "status": "no_match",
+      "name": "Guangzhou Meixi Biotechnology"
+    },
+    "53511e89-27bf-41e7-8467-268664ba4ff9": {
+      "status": "no_match",
+      "name": "Guangzhou Renuma Medical Systems"
+    },
+    "5dafba1d-a4f3-4ff6-b0b5-69f3cd5c991a": {
+      "status": "no_match",
+      "name": "Guangzhou Sanshisan Cosmetics"
+    },
+    "b62b4629-6435-4a96-8dbf-134b794dd426": {
+      "status": "no_match",
+      "name": "Guangzhou Tinsun Biotechnology"
+    },
+    "2df29a60-e2b9-4bdc-b4ba-1401933c2980": {
+      "status": "no_match",
+      "name": "Guangzhou Yueyou Biological Technology"
+    },
+    "42bb9abb-a11f-4c0a-8401-2a1cd32aad0c": {
+      "status": "no_match",
+      "name": "Guchutang Biotechnology"
+    },
+    "ef449958-73ef-4ad7-9c0e-4ff29d14f5fc": {
+      "status": "no_match",
+      "name": "Have & BE"
+    },
+    "bfc1e461-9e0b-456a-a4ca-fd42e966c311": {
+      "status": "no_match",
+      "name": "Hubei Redrui Building Materials"
+    },
+    "6df2defe-46b0-4aa0-8a8c-0c58ce422f65": {
+      "status": "no_match",
+      "name": "Jiangxi Zhongletang Pharmaceuticals"
+    },
+    "2b738513-ab36-467a-9dd4-b16ad4464bea": {
+      "status": "no_match",
+      "name": "Jiashen Trading"
+    },
+    "13db20f7-5737-4fe4-a891-6312617d668d": {
+      "status": "no_match",
+      "name": "Meda Pharms"
+    },
+    "5f0b71ba-eb7d-433e-bb58-a8ff94c44a16": {
+      "status": "no_match",
+      "name": "MY Imports USA"
+    },
+    "5121e303-394c-40b0-b41d-82362a23e22d": {
+      "status": "no_match",
+      "name": "Physicians Science & Nature"
+    },
+    "215709c5-0c4d-4438-ab90-b37d2da23fec": {
+      "status": "no_match",
+      "name": "Rexall Sundown"
+    },
+    "4600aa97-21d0-48fa-9fa5-173c76cabda1": {
+      "status": "matched",
+      "name": "Salon Commodities",
+      "domain": "cmdty.co",
+      "apollo_name": "Salon Commodities",
+      "score": 1.0
+    },
+    "ef427b65-f2c9-4da0-a9c6-91e31edcaa1a": {
+      "status": "no_match",
+      "name": "Shantou Qiwei Industry"
+    },
+    "8e7ad52b-3b04-4111-bee5-ae1a69e9a45e": {
+      "status": "no_match",
+      "name": "Shengnan Cosmetics"
+    },
+    "4164c24b-eb2e-41ca-9188-dfb032c3906a": {
+      "status": "no_match",
+      "name": "Shenzhen Benliju Bio-Tech"
+    },
+    "3f7d9be9-9a84-46c8-bdf0-cef2a4ab2e6f": {
+      "status": "no_match",
+      "name": "Shenzhen Hengkaifeng Commerce Trade"
+    },
+    "7d5dd927-d815-4556-9b95-bc5829c6cfcc": {
+      "status": "no_match",
+      "name": "Shenzhen Yangan Technology"
+    },
+    "e8ebafc5-a25b-4429-91bb-4661d5d6b46d": {
+      "status": "no_match",
+      "name": "St. Mary'S Medical Park Pharmacy"
+    },
+    "5380db26-041e-41c1-9f1f-2ace9a184094": {
+      "status": "no_match",
+      "name": "TAN Alize Kozmetik VE Temizlik Urunleri Sanayi VE Ticaret Anonim Sirketi"
+    },
+    "c8ec5a70-dd10-4d4d-a103-84bb60d50f68": {
+      "status": "matched",
+      "name": "TEC Laboratories",
+      "domain": "atlinc.com",
+      "apollo_name": "Aero Tec Laboratories, Inc.",
+      "score": 0.8047619047619048
+    },
+    "f15104d2-b7dc-464c-93d0-2c6d106c1827": {
+      "status": "no_match",
+      "name": "THE University OF Utah DBA Cyclotron Radiochemistry LAB Huntsman Cancer Institute"
+    },
+    "fc139f0c-8ec1-49c9-8df2-b7e4071b2a92": {
+      "status": "matched",
+      "name": "Triple A Supplies",
+      "domain": "rmacsupplies.com",
+      "apollo_name": "Triple A Supplies Solution..",
+      "score": 0.7615384615384615
+    },
+    "abf6dd48-28b7-448e-bae6-c31caab92cc7": {
+      "status": "matched",
+      "name": "Tween Brands",
+      "domain": "justiceretail.com",
+      "apollo_name": "Tween Brands, Inc.",
+      "score": 1.0
+    },
+    "45cb01ab-421d-4696-a899-3be2c0e682e7": {
+      "status": "matched",
+      "name": "Valu Merch",
+      "domain": "randrequipment.net",
+      "apollo_name": "Valu Merchandisers Co",
+      "score": 0.7222222222222222
+    },
+    "ae43a50b-9942-41eb-a457-5c0833250a8c": {
+      "status": "matched",
+      "name": "Valu Merchandiser",
+      "domain": "randrequipment.net",
+      "apollo_name": "Valu Merchandisers Co",
+      "score": 0.8777777777777778
+    },
+    "4e35aa5f-ebed-4e58-9c0b-c8b9c5a95915": {
+      "status": "matched",
+      "name": "Valu Merchandisers",
+      "domain": "randrequipment.net",
+      "apollo_name": "Valu Merchandisers Co",
+      "score": 1.0
+    },
+    "6b913a9b-ccd9-4b9d-9e0f-2a1f79ff603c": {
+      "status": "matched",
+      "name": "Vanish Skincare",
+      "domain": "vanishskincare.com",
+      "apollo_name": "Vanish Skincare",
+      "score": 1.0
+    },
+    "48a7138a-3872-41d6-a653-a92b7b25759b": {
+      "status": "no_match",
+      "name": "Vantage Specialty Ingredients"
+    },
+    "301a03ae-d88a-41fa-a6a1-c69bac0ee195": {
+      "status": "matched",
+      "name": "Vege Labs",
+      "domain": "vegelabs.com",
+      "apollo_name": "Vege Labs",
+      "score": 1.0
+    },
+    "4d41a90a-dba2-4b2a-b08a-442c3852d7a3": {
+      "status": "no_match",
+      "name": "Velovita"
+    },
+    "e2d6fe19-8b83-4a77-884e-5feecce32bca": {
+      "status": "matched",
+      "name": "Ventura",
+      "domain": "venturafoods.com",
+      "apollo_name": "Ventura Foods",
+      "score": 0.7153846153846154
+    },
+    "e762b14f-e40e-4c20-a37b-8027c1f22a7d": {
+      "status": "matched",
+      "name": "Verb Products",
+      "domain": "verbproducts.com",
+      "apollo_name": "Verb Products",
+      "score": 1.0
+    },
+    "3a881b9e-2fce-49c4-ad5f-f2b5d15f268c": {
+      "status": "matched",
+      "name": "Veridian Healthcare",
+      "domain": "veridianhealthcare.com",
+      "apollo_name": "Veridian Healthcare, LLC",
+      "score": 1.0
+    },
+    "bcd2ce8b-8f1f-4ea7-9b0f-a2a9b2f192bb": {
+      "status": "matched",
+      "name": "Vertex Pharmaceuticals",
+      "domain": "vrtx.com",
+      "apollo_name": "Vertex Pharmaceuticals",
+      "score": 1.0
+    },
+    "b4c1c16d-9b89-4874-904b-9ef92f9a679a": {
+      "status": "matched",
+      "name": "Vespyr Brands",
+      "domain": "vespyrbrands.com",
+      "apollo_name": "Vespyr Brands",
+      "score": 1.0
+    },
+    "996cf040-5662-4c5d-8443-593568d90209": {
+      "status": "no_match",
+      "name": "Viatris Specialty"
+    },
+    "02671c9f-863b-4fc0-b838-5fda539a7e7c": {
+      "status": "matched",
+      "name": "Vi-Jon",
+      "domain": "vijon.com",
+      "apollo_name": "Vi-Jon",
+      "score": 1.0
+    },
+    "50382d4e-2391-44f2-839b-9bc861945843": {
+      "status": "matched",
+      "name": "VI JON",
+      "domain": "vijon.com",
+      "apollo_name": "Vi-Jon",
+      "score": 1.0
+    },
+    "15008c4b-7983-4871-b1b5-169e20b5bfe3": {
+      "status": "matched",
+      "name": "Village Pharma",
+      "domain": "villagepharmacytn.com",
+      "apollo_name": "VILLAGE PHARMACY",
+      "score": 0.8500000000000001
+    },
+    "4e8fa381-d429-4279-8861-1ef8eae1e530": {
+      "status": "no_match",
+      "name": "Violacare"
+    },
+    "2e2557b8-20a6-46a2-bd96-a6f7003990cd": {
+      "status": "matched",
+      "name": "Viona Pharmaceuticals",
+      "domain": "vionausa.com",
+      "apollo_name": "Viona Pharmaceuticals Inc.",
+      "score": 1.0
+    },
+    "abd25c54-cd53-4cb7-a808-123c9609aca0": {
+      "status": "matched",
+      "name": "Virginia Dare Extract",
+      "domain": "virginiadare.com",
+      "apollo_name": "Virginia Dare Extract Co.",
+      "score": 1.0
+    },
+    "8612aeb1-0992-497d-9359-fa155c925106": {
+      "status": "matched",
+      "name": "Visor Skincare",
+      "domain": "visorskincare.com",
+      "apollo_name": "Visor Skincare",
+      "score": 1.0
+    },
+    "e231799c-5448-40c6-a183-a86f7913e830": {
+      "status": "matched",
+      "name": "Vitality Works",
+      "domain": "vitalityworks.com",
+      "apollo_name": "Vitality Works, Inc",
+      "score": 1.0
+    },
+    "05f74d17-2ad0-476c-af17-823ba26e38b4": {
+      "status": "matched",
+      "name": "Vitality Works",
+      "domain": "vitalityworks.com",
+      "apollo_name": "Vitality Works, Inc",
+      "score": 1.0
+    },
+    "c1ee33bf-bfba-4347-b82b-7a07754a0af2": {
+      "status": "matched",
+      "name": "Vitane Pharmaceuticals",
+      "domain": "vitanecontractpacks.com",
+      "apollo_name": "Vitane Pharmaceuticals",
+      "score": 1.0
+    },
+    "015aa44c-55f2-4ba6-8b4d-7b73863f2925": {
+      "status": "matched",
+      "name": "Vitruvias Therap",
+      "domain": "vitruvias.com",
+      "apollo_name": "Vitruvias Therapeutics, Inc.",
+      "score": 0.790909090909091
+    },
+    "eaf38f74-f779-4eae-8942-28ad067718a3": {
+      "status": "no_match",
+      "name": "Vivant Pharmaceuticals"
+    },
+    "3e3379f9-c2bf-44b9-a8e4-032fdfa22db7": {
+      "status": "matched",
+      "name": "Vive Health",
+      "domain": "vivehealth.com",
+      "apollo_name": "Vive Health",
+      "score": 1.0
+    },
+    "5580a226-68c8-4280-8fe5-b68d3f3f24d8": {
+      "status": "no_match",
+      "name": "Vivier Pharma"
+    },
+    "f0368114-717b-4be7-90e5-de3190cb04d7": {
+      "status": "no_match",
+      "name": "Vivunt Pharma"
+    },
+    "d027d5ec-e700-4728-9ccd-d8b6549fed05": {
+      "status": "no_match",
+      "name": "Viwit Pharm"
+    },
+    "e7f312b0-b25e-4190-ab99-326230ce0b0d": {
+      "status": "matched",
+      "name": "VON Drehle",
+      "domain": "vondrehle.com",
+      "apollo_name": "von Drehle Corporation",
+      "score": 1.0
+    },
+    "2633e198-d46f-434d-a61b-42073d5e59ba": {
+      "status": "no_match",
+      "name": "Vyteris"
+    },
+    "69fed3b6-0475-4065-9ec1-ba635d3cf0cd": {
+      "status": "no_match",
+      "name": "Wal-Mart"
+    },
+    "2286c2f9-ad20-48c2-906b-dbdbf9f77be7": {
+      "status": "no_match",
+      "name": "Wal-Mart Stores"
+    },
+    "97b224ed-b666-4638-9d27-52d8272d5881": {
+      "status": "matched",
+      "name": "Warner Chilcott",
+      "domain": "crx.com",
+      "apollo_name": "Warner Chilcott",
+      "score": 1.0
+    },
+    "5826cc2c-d272-4852-9418-7a87675fd8a5": {
+      "status": "matched",
+      "name": "Wasatch Product Development",
+      "domain": "asatchlabs.com",
+      "apollo_name": "Wasatch Product Development, LLC",
+      "score": 1.0
+    },
+    "26e96ef1-bd33-41dc-8b1d-8bf389fe6ad6": {
+      "status": "matched",
+      "name": "Water-Jel Technologies",
+      "domain": "aterjel.com",
+      "apollo_name": "Water-Jel Technologies",
+      "score": 1.0
+    },
+    "1ee049be-c47d-479e-b0a7-f0ed4ae7a735": {
+      "status": "matched",
+      "name": "Watson Labs",
+      "domain": "atsonactionlabs.com",
+      "apollo_name": "Watson Action Labs",
+      "score": 0.8166666666666667
+    },
+    "abe16abf-a148-428a-8a24-bc00a648f366": {
+      "status": "matched",
+      "name": "Weeks & LEO",
+      "domain": "eeksleo.com",
+      "apollo_name": "Weeks & Leo",
+      "score": 1.0
+    },
+    "5e5df5cf-6049-4f4a-8e88-e3245b9e182a": {
+      "status": "no_match",
+      "name": "Weeks & LEO Compnay"
+    },
+    "420a266d-4bad-490d-8c66-9d9fdd85b33d": {
+      "status": "matched",
+      "name": "Wegmans Food Markets",
+      "domain": "egmans.com",
+      "apollo_name": "Wegmans Food Markets",
+      "score": 1.0
+    },
+    "31a80053-f553-440e-94bc-bbec85b61832": {
+      "status": "no_match",
+      "name": "Well Body Concepts"
+    },
+    "90da52a7-7caf-4e76-9758-9a6181703608": {
+      "status": "no_match",
+      "name": "Wellmetech Pharmaceutical SDN BHD"
+    },
+    "08d48b96-fd3b-481d-8fdc-4baad4d33dbf": {
+      "status": "no_match",
+      "name": "Wellspring Pharmaceutical"
+    },
+    "0567eb49-c27b-4b70-8b1a-5dd198ce3b4d": {
+      "status": "matched",
+      "name": "Western Chemical",
+      "domain": "rchem.com",
+      "apollo_name": "Western Reserve Chemical Corporation",
+      "score": 0.8166666666666667
+    },
+    "ad7b571a-ee59-4016-97a2-21ce6e94114d": {
+      "status": "matched",
+      "name": "Westlake HB Pharma",
+      "domain": "estlakehbpharma.com",
+      "apollo_name": "Westlake HB Pharma",
+      "score": 1.0
+    },
+    "6c67678e-b14a-4e50-92ac-3769dcb250ec": {
+      "status": "matched",
+      "name": "Westlake Pharma",
+      "domain": "estlakepharmacyut.com",
+      "apollo_name": "Westlake Pharmacy",
+      "score": 0.8529411764705883
+    },
+    "817e8346-2249-4227-ad83-53aaee6818a2": {
+      "status": "matched",
+      "name": "Westminster Pharmaceuticals",
+      "domain": "prx.com",
+      "apollo_name": "Westminster Pharmaceuticals, LLC",
+      "score": 1.0
+    },
+    "a532395b-1734-4ec1-9392-85a7d915ee8a": {
+      "status": "no_match",
+      "name": "West Ward"
+    },
+    "7ff75acf-77f7-4865-8930-39e92f6dad9c": {
+      "status": "no_match",
+      "name": "West-Ward Pharms INT"
+    },
+    "19a7c2d5-9e3b-4408-b351-6be18eba03a3": {
+      "status": "matched",
+      "name": "Whisk Products",
+      "domain": "hiskproducts.com",
+      "apollo_name": "Whisk Products Inc.",
+      "score": 1.0
+    },
+    "b428198f-87fb-4dda-8cf3-8220fc0e67ba": {
+      "status": "no_match",
+      "name": "Whitestone Products"
+    },
+    "abf8910f-14ee-416f-b6be-03383ea170ef": {
+      "status": "no_match",
+      "name": "Whole GAS Technologies"
+    },
+    "3ce9685e-8c2c-430b-93ef-2bf7a2f67d21": {
+      "status": "no_match",
+      "name": "Wicsun Trading"
+    },
+    "5643e340-eba9-4199-8da2-e5880cd96ada": {
+      "status": "no_match",
+      "name": "Wilc Healthcare"
+    },
+    "48a3d916-a3c2-4769-bb0b-3dbe16745e6d": {
+      "status": "no_match",
+      "name": "Wildman Business"
+    },
+    "287c507d-0ea0-4f43-9bed-d92cfc52ee8a": {
+      "status": "matched",
+      "name": "Wilshire Pharmaceuticals",
+      "domain": "ilshirerx.com",
+      "apollo_name": "Wilshire Pharmaceuticals, Inc.",
+      "score": 1.0
+    },
+    "f59c741e-2c40-4810-b740-340ee346e7bd": {
+      "status": "matched",
+      "name": "Winco Foods",
+      "domain": "incofoods.com",
+      "apollo_name": "WinCo Foods",
+      "score": 1.0
+    },
+    "083c2959-fdcf-4602-b524-77d2c7e7acf8": {
+      "status": "no_match",
+      "name": "Winder Laboratories"
+    },
+    "eb08f935-c468-4bf1-9c72-38cd39c421ca": {
+      "status": "no_match",
+      "name": "Wisconsin Pharmacal"
+    },
+    "82ca3ea3-6aec-448b-a941-1529ba8214e0": {
+      "status": "matched",
+      "name": "Wixon",
+      "domain": "ixon.com",
+      "apollo_name": "Wixon",
+      "score": 1.0
+    },
+    "24d2ab19-cd5c-4d96-b528-aa5be550329f": {
+      "status": "matched",
+      "name": "Womens Choice Pharmaceuticals",
+      "domain": "cpharma.com",
+      "apollo_name": "Womens Choice Pharmaceuticals",
+      "score": 1.0
+    },
+    "0773f3bc-6086-468d-9f9a-539170d82fb0": {
+      "status": "no_match",
+      "name": "Wong TO Yick Wood Lock Ointment"
+    },
+    "4e198193-aaef-49ca-b288-71b0df6e7e2e": {
+      "status": "no_match",
+      "name": "Worklifebrands"
+    },
+    "a4d1e025-2010-4ea0-8c4b-ab87b224d3eb": {
+      "status": "no_match",
+      "name": "W.S. Badger Company"
+    },
+    "86fe3254-fc24-4e99-9b3b-72c0917aec12": {
+      "status": "matched",
+      "name": "Wyeth Ayerst",
+      "domain": "yethlab.ca",
+      "apollo_name": "Wyeth-ayerst Research",
+      "score": 0.7285714285714285
+    },
+    "1bebd8c9-c70d-44bb-935b-efb2f080b84b": {
+      "status": "no_match",
+      "name": "Wyeth Biopharma Division OF Wyeth Pharmaceuticals"
+    },
+    "d7c31a3a-d081-438d-b10a-c467735f144b": {
+      "status": "matched",
+      "name": "Wynnpharm",
+      "domain": "ynnpharm.com",
+      "apollo_name": "WYNNPHARM Inc.",
+      "score": 1.0
+    },
+    "7561254f-13de-41f3-a59a-689a4b0bf7e5": {
+      "status": "matched",
+      "name": "Xanodyne Pharm",
+      "domain": "xanodyne.com",
+      "apollo_name": "Xanodyne Pharmaceuticals",
+      "score": 0.7333333333333334
+    },
+    "ad737bbd-d777-4ee4-8be2-efe73e29668f": {
+      "status": "no_match",
+      "name": "Xellia Pharmaceuticals APS"
+    },
+    "fd8c44fc-2307-4843-9906-292e98013a82": {
+      "status": "no_match",
+      "name": "Xellia Pharmaceuticals USA"
+    },
+    "e0382038-c094-462d-9003-0d0321fc52f5": {
+      "status": "no_match",
+      "name": "Xgen Pharms"
+    },
+    "d2480fe0-d9f4-46a8-bb06-8242a8100846": {
+      "status": "no_match",
+      "name": "YB Chemia"
+    },
+    "8c18157a-bc26-4ef8-a5c8-a41246a93b81": {
+      "status": "no_match",
+      "name": "YD BIO USA"
+    },
+    "4e2baa13-4fd3-429b-bc92-a3f40b74a475": {
+      "status": "matched",
+      "name": "YES TO",
+      "domain": "yesto.com",
+      "apollo_name": "Yes To, Inc",
+      "score": 1.0
+    },
+    "19de7a36-bf61-4b92-b061-8e6e44172d5e": {
+      "status": "no_match",
+      "name": "Yichang Sanxia Pharmaceutical"
+    },
+    "c36775a3-1c2a-4245-b3a7-c7c61633647f": {
+      "status": "no_match",
+      "name": "Yidu Huayang Chemical"
+    },
+    "1e28329c-098a-488f-a6da-99be3c2aff9c": {
+      "status": "no_match",
+      "name": "Yiling"
+    },
+    "2f6840db-12b0-42c9-af07-62a84fcbb2a9": {
+      "status": "no_match",
+      "name": "Yitongbada International Trade"
+    },
+    "f6e5111d-55b7-49c8-98d1-7f19adc0ebe1": {
+      "status": "no_match",
+      "name": "Yitongbada Trade"
+    },
+    "17b01140-ae62-4f37-85f7-d3a07660bbf3": {
+      "status": "no_match",
+      "name": "Yiwu Ori-Power Medtech"
+    },
+    "9d9c717b-b23f-42ca-a208-e8799a0172e4": {
+      "status": "no_match",
+      "name": "Yiwu Yangjie Daily Chemicals"
+    },
+    "ff27d805-5d1a-4e1d-bba5-3e012dd6f27c": {
+      "status": "no_match",
+      "name": "Your Military Exchanges"
+    },
+    "56f1d379-d4d9-44b5-9736-3d2ff16e33f9": {
+      "status": "no_match",
+      "name": "Yunnan Baiyao"
+    },
+    "7c60dd09-d80d-4d7d-a5c6-630d2985824f": {
+      "status": "no_match",
+      "name": "Yusef Manufacturing Laboratories"
+    },
+    "f574ef84-89a8-41b5-9bf3-ee365cef871c": {
+      "status": "no_match",
+      "name": "Yyba"
+    },
+    "92db4971-d28e-41ec-ab9d-b03656fb0e23": {
+      "status": "no_match",
+      "name": "Zenskin"
+    },
+    "018481d4-8a71-4ed7-85d7-392535c89f63": {
+      "status": "matched",
+      "name": "ZEP",
+      "domain": "zep.com",
+      "apollo_name": "Zep Inc.",
+      "score": 1.0
+    },
+    "7790c08b-f0d1-42a9-8040-df8bdd1f005d": {
+      "status": "no_match",
+      "name": "Zero Flakes Given"
+    },
+    "d2b1675c-cae9-4803-a185-4d32bb1b2b20": {
+      "status": "no_match",
+      "name": "Zhejiang Ayan Biotech"
+    },
+    "de425aa8-27ab-4954-86ea-a75feab050c5": {
+      "status": "no_match",
+      "name": "Zhejiang Dingtai Pharmaceutical"
+    },
+    "a04f83b1-36fd-4231-a82f-d4f094a0519c": {
+      "status": "no_match",
+      "name": "Zhejiang Eshine Cosmetic"
+    },
+    "d715cbf9-1860-4098-a15a-96776726f2e5": {
+      "status": "no_match",
+      "name": "Zhejiang Guoyao Jingyue Aerosol"
+    },
+    "509b96c4-de1f-49c5-afe6-3c5a97aa9001": {
+      "status": "no_match",
+      "name": "Zhejiang Haizhou Pharmaceutical"
+    },
+    "600c6be1-8909-4b6a-8343-f19771e4135f": {
+      "status": "no_match",
+      "name": "Zhejiang Jingwei Pharmaceutical"
+    },
+    "7f61995d-8080-4735-8ffc-7dcca8199725": {
+      "status": "no_match",
+      "name": "Zhejiang Shenying Technology , Jiaojiang Branch"
+    },
+    "9c51d347-9a99-4b6f-a825-211aaff4d247": {
+      "status": "no_match",
+      "name": "Zhengzhou Hangrui Network Technology"
+    },
+    "78702c27-dcd7-4be2-b24c-b0e82f305ba8": {
+      "status": "no_match",
+      "name": "Zhengzhou Miaoqi Medical Technology"
+    },
+    "d00be842-4e5e-446f-8a62-8ba8e2daf19e": {
+      "status": "no_match",
+      "name": "Zhengzhou Miaoqi Pharmaceutical Technology"
+    },
+    "eae86ec7-b870-43b1-ab12-936105897622": {
+      "status": "no_match",
+      "name": "Zhenping Renren Industry"
+    },
+    "59b6a7af-e439-4975-b7bb-d7d361129a32": {
+      "status": "matched",
+      "name": "Zoetis",
+      "domain": "zoetis.com",
+      "apollo_name": "Zoetis",
+      "score": 1.0
+    },
+    "612ae1ed-f4b6-4be5-9307-4fdd74902551": {
+      "status": "matched",
+      "name": "ZO Skin Health",
+      "domain": "zoskinhealth.com",
+      "apollo_name": "ZO Skin Health, Inc.",
+      "score": 1.0
+    },
+    "82d3452a-4c1f-46cf-bd1c-c5842ce20f90": {
+      "status": "no_match",
+      "name": "Zoviro"
+    },
+    "39737ac1-7538-4430-9493-30ba5920a77b": {
+      "status": "matched",
+      "name": "Zurex Pharma",
+      "domain": "zurexpharma.com",
+      "apollo_name": "Zurex Pharma",
+      "score": 1.0
+    },
+    "2584ab01-b930-4910-9669-a21104b71542": {
+      "status": "no_match",
+      "name": "Zydus Lifesciences"
+    },
+    "d326514a-b460-462e-ba00-0f634d876cd1": {
+      "status": "no_match",
+      "name": "Zydus Lifesciences Global FZE"
+    },
+    "3e22ee94-78fa-425f-80c2-61681b383c4e": {
+      "status": "matched",
+      "name": "Zydus Pharmaceuticals",
+      "domain": "zydususa.com",
+      "apollo_name": "Zydus Pharmaceuticals (USA) Inc.",
+      "score": 1.0
+    },
+    "602b07bd-c19e-497c-b86e-e2187d56be5c": {
+      "status": "matched",
+      "name": "Zydus Pharmaceuticals USA",
+      "domain": "zydususa.com",
+      "apollo_name": "Zydus Pharmaceuticals (USA) Inc.",
+      "score": 1.0
+    }
+  },
+  "stats": {
+    "searched": 152,
+    "matched": 51,
+    "no_match": 99,
+    "skipped": 2,
+    "errors": 0
+  }
+}
